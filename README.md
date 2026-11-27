@@ -10,7 +10,7 @@
 ## Study Scope & Architecture
 
 This static web application hosts the two-round expert instrument for:
-> *"Spatial Multi-Criteria Evaluation of Transit-Oriented Development Suitability Within the NSCR–LRT-1 Blumentritt Interchange Catchment Across Tondo and Santa Cruz, Manila"*
+> *"Spatial Multi-Criteria Evaluation of Transit-Oriented Development Suitability Within the NSCR–LRT-1 Blumentritt Catchment Across Tondo and Santa Cruz, Manila"*
 
 - **Catchment & Grid:** 400 m core (~50.27 ha) and 800 m walking catchment (~201.06 ha) partitioned into `n = 52` uniform `200 m × 200 m` blocks (`PRS92 / EPSG:3123`) across Eastern Tondo District II (`n1 = 25`) and Santa Cruz District III (`n2 = 27`).
 - **Strict Scope (Node Value + Place Value ONLY):** Evaluates **8 physical-spatial indicators** (`NV-C1`–`NV-C4` and `PV-C1`–`PV-C4`) using Mogul (2019) calibrated `3–1–0` thresholds, an automatic **Access Veto** (`NV-C3 < 1.20 m = 0`), and an automatic **Safety Veto** (`PV-C4 > 25.0% flooded ≥ 0.50 m = 0`). **Market Potential items are strictly excluded.**

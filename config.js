@@ -17,7 +17,9 @@
   "use strict";
 
   const DEFAULT_APPS_SCRIPT_URL =
-    "https://script.google.com/macros/s/REPLACE_WITH_DEPLOYED_APPS_SCRIPT_ID/exec";
+    "https://script.google.com/macros/s/AKfycbxOEkDhLY0lcglqN1BYy7iPaubV1O-WK1vrQsX5lTIyzf6_b-BabKkTBkgB_VPm1004sA/exec";
+
+  const SITE_BASE_URL = "https://jeffgiduquio-dot.github.io/blumentritt-tod-survey/";
 
   // Linked to private Google Spreadsheet from sheets_metadata.json (owner-only RA 10173 access)
   const SPREADSHEET_ID = "1fb_-KE84tiO_NItvxJnVnMejAgkx10ecxwsGE8njmkI";
@@ -53,7 +55,7 @@
     studentEmail: "giduquioje@students.national-u.edu.ph",
     adviserName: "Ar. JemnerEy B. Co, UAP, RMP, SO2, MMEnP",
     title:
-      "Spatial Multi-Criteria Evaluation of Transit-Oriented Development Suitability Within the NSCR–LRT-1 Blumentritt Interchange Catchment Across Tondo and Santa Cruz, Manila",
+      "Spatial Multi-Criteria Evaluation of Transit-Oriented Development Suitability Within the NSCR–LRT-1 Blumentritt Catchment Across Tondo and Santa Cruz, Manila",
     catchment: {
       coreMeters: 400,
       catchmentMeters: 800,
@@ -228,6 +230,7 @@
   return {
     APPS_SCRIPT_WEBAPP_URL,
     IS_PLACEHOLDER_ENDPOINT,
+    SITE_BASE_URL,
     SPREADSHEET_ID,
     SPREADSHEET_URL,
     STUDY,
