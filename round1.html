@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Round 1 Delphi Survey | Blumentritt TOD Suitability</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nu-header">
+    <div class="nu-header-inner">
+      <div class="nu-brand">
+        <div class="nu-crest" aria-hidden="true">
+          <svg width="38" height="38" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 6L54 14V31C54 44.5 44.6 54.4 32 58C19.4 54.4 10 44.5 10 31V14L32 6Z" fill="#122542" stroke="#C59B27" stroke-width="3.5"/>
+            <path d="M22 42V22H27.5L36.5 34.5V22H42V42H36.5L27.5 29.5V42H22Z" fill="#C59B27"/>
+          </svg>
+        </div>
+        <div>
+          <div class="nu-brand-kicker">National University – Manila &bull; CAPSB &bull; BS Architecture (ADSGN9AS)</div>
+          <h1>Round 1 Delphi Survey: Indicator Relevance &amp; 3–1–0 Threshold Screening</h1>
+          <div class="nu-brand-meta">
+            Student: <strong>Jonas Jeff Eta Giduquio</strong> (2022-104446) &bull;
+            Adviser: <strong>Ar. JemnerEy B. Co, UAP, RMP, SO2, MMEnP</strong>
+          </div>
+        </div>
+      </div>
+      <nav class="nu-header-nav" aria-label="Survey Navigation">
+        <a class="nav-pill" id="nav-hub" href="index.html">Study Hub</a>
+        <a class="nav-pill active" href="round1.html">Round 1 (Delphi)</a>
+        <a class="nav-pill" id="nav-r2" href="round2.html">Round 2 (Stability &amp; AHP)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card" style="padding:0.9rem 1.25rem;">
+      <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.86rem; font-weight:700; color:var(--nu-navy);">
+        <span id="r1-progress-label">Completion Progress: 0 / 22 required items answered</span>
+        <span class="badge badge-gold">Node Value + Place Value Only</span>
+      </div>
+      <div class="progress-wrap"><div class="progress-fill" id="r1-progress-bar"></div></div>
+    </div>
+
+    <form id="round1-form" novalidate>
+      <!-- SECTION 1: RA 10173 INFORMED CONSENT GATE -->
+      <section class="card card-accent" id="sec-consent">
+        <span class="step-chip">Section 1 of 5</span>
+        <h2 class="section-title" style="margin-top:0.4rem;">Study Brief &amp; Informed Consent (Republic Act No. 10173)</h2>
+        <p class="section-subtitle">
+          In compliance with <strong>Republic Act No. 10173 (Philippine Data Privacy Act of 2012 — NPC Sections 11, 12, 13, and 16)</strong>,
+          please review the data protection disclosures below before proceeding:
+        </p>
+
+        <div class="alert alert-info" style="font-size:0.9rem;">
+          <ul style="margin:0; padding-left:1.2rem;">
+            <li><strong>Data Scope &amp; Purpose:</strong> Collects your professional discipline, credential type, practice tenure, Round 1 indicator relevance &amp; threshold assessments, and optional Round 2 follow-up contact strictly for this academic BS Architecture thesis.</li>
+            <li><strong>Anonymization (<code>EXP-01</code>–<code>EXP-15</code>):</strong> Your ratings are indexed under an anonymous panelist code; your identity and individual scores are never shared with other panelists or published.</li>
+            <li><strong>Aggregate Reporting &amp; Post-Defense Disposal:</strong> Results are reported solely in aggregate (Mean, Median, IQR, IRA, and group AHP weights). Confidential email addresses used for Round 2 matching will be permanently deleted after final thesis defense.</li>
+            <li><strong>Voluntary Participation &amp; Data Subject Rights:</strong> You may decline or withdraw at any time without penalty, or request access, correction, or erasure via <a href="mailto:giduquioje@students.national-u.edu.ph">giduquioje@students.national-u.edu.ph</a>. Complaints may also be lodged with the National Privacy Commission (<a href="mailto:info@privacy.gov.ph">info@privacy.gov.ph</a>).</li>
+          </ul>
+        </div>
+
+        <div class="form-group" id="group-consent">
+          <label class="form-label">Informed Consent Declaration <span class="req">*</span></label>
+          <div class="choice-list">
+            <label class="choice-item">
+              <input type="radio" name="Consent" value="I have read the study brief and voluntarily consent to participate under Republic Act No. 10173 protections." required />
+              <span><strong>I consent:</strong> I have read the study brief and voluntarily consent to participate under Republic Act No. 10173 protections.</span>
+            </label>
+            <label class="choice-item">
+              <input type="radio" name="Consent" value="I decline to participate." />
+              <span><strong>I decline:</strong> I decline to participate (exits immediately without submitting any data).</span>
+            </label>
+          </div>
+          <div class="error-msg hidden" id="err-consent">Please select your consent choice.</div>
+        </div>
+      </section>
+
+      <!-- Polite Exit Card if Declined -->
+      <section class="card card-gold hidden" id="decline-exit-card">
+        <h2 class="section-title">Thank You for Your Time</h2>
+        <p>
+          You selected <strong>"I decline to participate."</strong> No responses or personal data have been recorded or transmitted.
+          If you wish to review the study overview or revisit later, you may return to the Study Hub.
+        </p>
+        <a id="exit-hub-link" href="index.html" class="btn btn-outline">Return to Study Hub</a>
+      </section>
+
+      <!-- Main Survey Body (Shown after consent or hidden only when declined) -->
+      <div id="r1-body">
+        <!-- SECTION 2: EXPERT PROFILE & ELIGIBILITY -->
+        <section class="card card-accent" id="sec-profile">
+          <span class="step-chip">Section 2 of 5</span>
+          <h2 class="section-title" style="margin-top:0.4rem;">Expert Profile &amp; Eligibility Verification</h2>
+          <p class="section-subtitle">
+            Target panel: <strong>N = 9 to 15 experts</strong> across five physical built-environment disciplines
+            (strictly Node Value + Place Value; zero Market Potential items).
+          </p>
+
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label" for="Expert_Code">Assigned Anonymous Panelist Code (Optional)</label>
+              <select id="Expert_Code" name="Expert_Code">
+                <option value="">-- Optional / Not yet assigned --</option>
+              </select>
+              <p class="form-help">Select <code>EXP-01</code> to <code>EXP-15</code> if provided in your formal invitation, or leave blank if unassigned.</p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="Email_Confidential">Confidential Email for Round 2 Matching (Optional)</label>
+              <input type="email" id="Email_Confidential" name="Email_Confidential" placeholder="Optional: name@organization.ph" autocomplete="email" />
+              <p class="form-help">Stored strictly in a private column for sending your Round 2 summary; never published or shared.</p>
+            </div>
+          </div>
+
+          <div class="form-group" id="group-discipline">
+            <label class="form-label">Primary Professional Discipline <span class="req">*</span></label>
+            <p class="form-help">Select the discipline that best represents your core practice or academic specialization.</p>
+            <div class="choice-list" id="discipline-list"></div>
+            <div class="error-msg hidden" id="err-discipline">Please select your primary professional discipline.</div>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-group" id="group-license">
+              <label class="form-label" for="License_Credential">Active Professional Credential / License Type <span class="req">*</span></label>
+              <input type="text" id="License_Credential" name="License_Credential" placeholder="e.g., UAP Registered &amp; Licensed Architect, Licensed EnP, Civil/Transport Engineer" required />
+              <p class="form-help">State your license/credential type without writing your full name.</p>
+              <div class="error-msg hidden" id="err-license">Please state your professional credential or license type.</div>
+            </div>
+
+            <div class="form-group" id="group-years">
+              <label class="form-label">Years of Relevant Practice / Research Experience <span class="req">*</span></label>
+              <div class="choice-list" id="years-list"></div>
+              <div class="error-msg hidden" id="err-years">Please select your years of experience.</div>
+            </div>
+          </div>
+
+          <div class="form-group" id="group-metro">
+            <label class="form-label">Metro Manila &amp; Blumentritt Technical Experience <span class="req">*</span></label>
+            <p class="form-help">Select all areas where you have direct technical or local involvement (at least one).</p>
+            <div class="choice-list" id="metro-list"></div>
+            <div class="error-msg hidden" id="err-metro">Please select at least one relevant experience area.</div>
+          </div>
+
+          <div class="form-group" id="group-familiarity">
+            <label class="form-label">Familiarity with Blumentritt Interchange / Inner-Manila Rail &amp; Streetscape <span class="req">*</span></label>
+            <p class="form-help">1 = Very low familiarity (general Metro Manila context) &bull; 5 = Extensive direct familiarity with Blumentritt / Tondo–Santa Cruz</p>
+            <div class="likert-row" id="familiarity-pills"></div>
+            <div class="error-msg hidden" id="err-familiarity">Please rate your familiarity from 1 to 5.</div>
+          </div>
+        </section>
+
+        <!-- SECTION 3: NODE VALUE INDICATORS -->
+        <section class="card card-accent" id="sec-nv">
+          <span class="step-chip">Section 3 of 5</span>
+          <h2 class="section-title" style="margin-top:0.4rem;">Node Value Candidate Indicators (NV-C1 to NV-C4)</h2>
+          <p class="section-subtitle">
+            Node Value measures how easily commuters reach and transfer through the Blumentritt rail hub across each 200 m &times; 200 m block.
+            Delphi screening rule: an indicator advances when Round 1 achieves <strong>Panel Mean &ge; 3.50 AND IQR &le; 1.00</strong>.
+          </p>
+          <div id="nv-indicators-container"></div>
+        </section>
+
+        <!-- SECTION 4: PLACE VALUE INDICATORS -->
+        <section class="card card-accent" id="sec-pv">
+          <span class="step-chip">Section 4 of 5</span>
+          <h2 class="section-title" style="margin-top:0.4rem;">Place Value Candidate Indicators (PV-C1 to PV-C4)</h2>
+          <p class="section-subtitle">
+            Place Value measures street-level livability, pedestrian vitality, urban cooling/perviousness, and monsoon flood safety across each 200 m &times; 200 m block.
+          </p>
+          <div id="pv-indicators-container"></div>
+        </section>
+
+        <!-- SECTION 5: VETO AGREEMENT, OPEN CHECK & ROUND 2 OPT-IN -->
+        <section class="card card-accent" id="sec-veto">
+          <span class="step-chip">Section 5 of 5</span>
+          <h2 class="section-title" style="margin-top:0.4rem;">Safety &amp; Access Veto Agreement, Open Check &amp; Round 2 Opt-In</h2>
+          <p class="section-subtitle">
+            Because weighted averages can let rail closeness mask severe street hazards, this methodology applies a non-compensatory
+            <strong>Access Veto</strong> (<code>NV-C3 &lt; 1.20 m = 0</code>) and <strong>Safety Veto</strong> (<code>PV-C4 &gt; 25.0% flooded &ge; 0.50 m = 0</code>):
+            any triggered block is automatically flagged as <em>Deficit-Attributed</em> regardless of composite score.
+          </p>
+
+          <div class="grid-2">
+            <div class="indicator-card" id="group-access-veto">
+              <div class="indicator-header">
+                <span class="indicator-code-title">Access Veto Agreement (NV-C3)</span>
+                <span class="badge badge-veto">Access Veto</span>
+              </div>
+              <p style="font-size:0.89rem; margin:0.25rem 0 0.65rem;">
+                Rate agreement with automatically flagging any block whose Clear Sidewalk Width drops below <strong>1.20 m</strong> (<code>Score = 0</code>). <span class="req">*</span>
+              </p>
+              <div class="likert-row" id="access-veto-pills"></div>
+              <div class="error-msg hidden" id="err-access-veto">Please rate your agreement (1–5).</div>
+            </div>
+
+            <div class="indicator-card" id="group-safety-veto">
+              <div class="indicator-header">
+                <span class="indicator-code-title">Safety Veto Agreement (PV-C4)</span>
+                <span class="badge badge-veto">Safety Veto</span>
+              </div>
+              <p style="font-size:0.89rem; margin:0.25rem 0 0.65rem;">
+                Rate agreement with automatically flagging any block where <strong>&gt; 25.0%</strong> of walkable area floods <strong>&ge; 0.50 m</strong> (UP-NOAH 5-yr/25-yr). <span class="req">*</span>
+              </p>
+              <div class="likert-row" id="safety-veto-pills"></div>
+              <div class="error-msg hidden" id="err-safety-veto">Please rate your agreement (1–5).</div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="Veto_Comment">Optional Comments on the Access Veto or Safety Veto Rules</label>
+            <textarea id="Veto_Comment" name="Veto_Comment" rows="2" placeholder="Optional: share any practical caveat or architectural design implication for Blumentritt."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="Missing_Indicators_Comment">
+              Are any critical, observable Blumentritt Node Value or Place Value indicators missing from this 8-indicator architectural suite?
+            </label>
+            <p class="form-help">
+              Note: Market Potential / real estate valuation indicators are intentionally reserved for future multidisciplinary 3V studies beyond this 2-month BS Architecture scope.
+              Suggest only physical street, transfer, or environmental indicators observable within the 200 m &times; 200 m grid.
+            </p>
+            <textarea id="Missing_Indicators_Comment" name="Missing_Indicators_Comment" rows="3" placeholder="Optional: list any missing observable street, transfer, or environmental indicator."></textarea>
+          </div>
+
+          <div class="form-group" id="group-optin">
+            <label class="form-label">Round 2 Participation Opt-In (Delphi Stability + Saaty AHP Weighting) <span class="req">*</span></label>
+            <div class="choice-list">
+              <label class="choice-item">
+                <input type="radio" name="R2_OptIn" value="Yes — I agree to participate in Round 2 (Delphi Stability + AHP Weighting)" required />
+                <span>Yes — I agree to participate in Round 2 (Delphi Consensus Stability + 13-pair Saaty AHP Weighting).</span>
+              </label>
+              <label class="choice-item">
+                <input type="radio" name="R2_OptIn" value="No / Undecided at this time" />
+                <span>No / Undecided at this time.</span>
+              </label>
+            </div>
+            <div class="error-msg hidden" id="err-optin">Please indicate your Round 2 opt-in preference.</div>
+          </div>
+
+          <div id="r1-submit-error" class="alert alert-error hidden"></div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center; justify-content:space-between; margin-top:1rem;">
+            <span style="font-size:0.86rem; color:var(--text-muted);">
+              Upon submission, you will receive an instant confirmation receipt plus 1-click JSON &amp; CSV backups.
+            </span>
+            <button type="submit" id="r1-submit-btn" class="btn btn-primary">
+              Submit Round 1 Evaluation
+            </button>
+          </div>
+        </section>
+      </div>
+    </form>
+
+    <!-- Confirmation Receipt Card -->
+    <section class="card card-accent hidden" id="r1-receipt-card">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem;">
+        <h2 class="section-title" style="margin:0;">Round 1 Submission Receipt</h2>
+        <span class="badge badge-pass" id="r1-receipt-badge">Recorded</span>
+      </div>
+      <div id="r1-receipt-status" class="alert alert-success" style="margin-top:0.85rem;"></div>
+      <div id="r1-receipt-summary" style="margin-bottom:1rem;"></div>
+
+      <div class="no-print" style="display:flex; flex-wrap:wrap; gap:0.65rem;">
+        <button type="button" id="r1-dl-json" class="btn btn-primary btn-sm">Download JSON Backup</button>
+        <button type="button" id="r1-dl-csv" class="btn btn-outline btn-sm">Download CSV Backup</button>
+        <button type="button" onclick="window.print()" class="btn btn-outline btn-sm">Print Receipt</button>
+        <a id="r1-to-r2-btn" href="round2.html" class="btn btn-gold btn-sm">Proceed to Round 2 &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    National University – Manila &bull; College of Architecture, Planning, and Sustainable Built Environment &bull;
+    Republic Act No. 10173 Compliant &bull; Blumentritt Interchange TOD Suitability Study
+  </footer>
+
+  <script src="config.js"></script>
+  <script>
+    (function () {
+      const cfg = window.SURVEY_CONFIG;
+
+      // Preserve ?endpoint= across links
+      document.getElementById("nav-hub").href = cfg.buildLinkWithEndpoint("index.html");
+      document.getElementById("nav-r2").href = cfg.buildLinkWithEndpoint("round2.html");
+      document.getElementById("exit-hub-link").href = cfg.buildLinkWithEndpoint("index.html");
+      document.getElementById("r1-to-r2-btn").href = cfg.buildLinkWithEndpoint("round2.html");
+
+      // Populate EXP-01..EXP-15 select
+      const expSelect = document.getElementById("Expert_Code");
+      cfg.EXP_CODES.forEach((code) => {
+        const opt = document.createElement("option");
+        opt.value = code;
+        opt.textContent = code;
+        expSelect.appendChild(opt);
+      });
+
+      // Populate Disciplines
+      const discList = document.getElementById("discipline-list");
+      cfg.DISCIPLINES.forEach((disc) => {
+        const lbl = document.createElement("label");
+        lbl.className = "choice-item";
+        lbl.innerHTML = `<input type="radio" name="Discipline" value="${disc.replace(/"/g, "&quot;")}" required /><span>${disc}</span>`;
+        discList.appendChild(lbl);
+      });
+
+      // Populate Years of Experience
+      const yearsList = document.getElementById("years-list");
+      cfg.YEARS_EXPERIENCE_OPTIONS.forEach((opt) => {
+        const lbl = document.createElement("label");
+        lbl.className = "choice-item";
+        lbl.innerHTML = `<input type="radio" name="Years_Exp" value="${opt.value}" required /><span>${opt.label}</span>`;
+        yearsList.appendChild(lbl);
+      });
+
+      // Populate Metro Manila Experience Checkboxes
+      const metroList = document.getElementById("metro-list");
+      cfg.METRO_MANILA_EXPERIENCE_OPTIONS.forEach((opt) => {
+        const lbl = document.createElement("label");
+        lbl.className = "choice-item";
+        lbl.innerHTML = `<input type="checkbox" name="Metro_Manila_Exp" value="${opt.replace(/"/g, "&quot;")}" /><span>${opt}</span>`;
+        metroList.appendChild(lbl);
+      });
+
+      // State storage for pill inputs
+      const state = {
+        Familiarity_Blumentritt: null,
+        Access_Veto_Agree: null,
+        Safety_Veto_Agree: null,
+        indicators: {},
+      };
+
+      const LIKERT_CAPS = {
+        1: "Irrelevant",
+        2: "Low",
+        3: "Moderate",
+        4: "High",
+        5: "Essential",
+      };
+
+      const AGREE_CAPS = {
+        1: "Strongly Disagree",
+        2: "Disagree",
+        3: "Neutral",
+        4: "Agree",
+        5: "Strongly Agree",
+      };
+
+      const FAM_CAPS = {
+        1: "Very Low",
+        2: "Low",
+        3: "Moderate",
+        4: "High",
+        5: "Extensive",
+      };
+
+      function buildLikertPills(container, captions, onSelect) {
+        for (let v = 1; v <= 5; v++) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "likert-pill";
+          btn.dataset.value = String(v);
+          btn.innerHTML = `<span class="num">${v}</span><span class="cap">${captions[v]}</span>`;
+          btn.addEventListener("click", () => {
+            Array.from(container.children).forEach((c) => c.classList.remove("active"));
+            btn.classList.add("active");
+            onSelect(v);
+            updateProgress();
+          });
+          container.appendChild(btn);
+        }
+      }
+
+      buildLikertPills(document.getElementById("familiarity-pills"), FAM_CAPS, (v) => {
+        state.Familiarity_Blumentritt = v;
+        document.getElementById("err-familiarity").classList.add("hidden");
+      });
+
+      buildLikertPills(document.getElementById("access-veto-pills"), AGREE_CAPS, (v) => {
+        state.Access_Veto_Agree = v;
+        document.getElementById("err-access-veto").classList.add("hidden");
+      });
+
+      buildLikertPills(document.getElementById("safety-veto-pills"), AGREE_CAPS, (v) => {
+        state.Safety_Veto_Agree = v;
+        document.getElementById("err-safety-veto").classList.add("hidden");
+      });
+
+      // Build all 8 indicator cards
+      const nvContainer = document.getElementById("nv-indicators-container");
+      const pvContainer = document.getElementById("pv-indicators-container");
+
+      cfg.INDICATORS.forEach((ind) => {
+        const keyPrefix = ind.code.replace("-", "_"); // NV_C1 .. PV_C4
+        state.indicators[keyPrefix] = { rel: null, thresh: null };
+
+        const card = document.createElement("div");
+        card.className = "indicator-card";
+        card.id = `card-${keyPrefix}`;
+
+        const vetoBadge = ind.veto
+          ? `<span class="badge badge-veto">${ind.veto}</span>`
+          : "";
+
+        card.innerHTML = `
+          <div class="indicator-header">
+            <div class="indicator-code-title">${ind.code}: ${ind.name}</div>
+            <div>
+              <span class="badge badge-navy">${ind.axis}</span>
+              ${vetoBadge}
+            </div>
+          </div>
+          <p style="margin:0.3rem 0; font-size:0.91rem;">
+            <strong>Blumentritt Meaning:</strong> ${ind.plainMeaning}
+            <span style="color:var(--text-muted);"><em>Example:</em> ${ind.blumentrittExample}</span>
+          </p>
+          <div class="threshold-box">
+            <strong>Proposed Mogul (2019) 3–1–0 Thresholds:</strong> ${ind.thresholdsText}
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">1. Relevance Rating (1 = Completely Irrelevant to 5 = Critically Essential) <span class="req">*</span></label>
+            <div class="likert-row" id="rel-pills-${keyPrefix}"></div>
+            <div class="error-msg hidden" id="err-rel-${keyPrefix}">Please rate ${ind.code} relevance (1–5).</div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">2. Are the proposed 3–1–0 thresholds appropriate for Blumentritt? <span class="req">*</span></label>
+            <div class="choice-list">
+              <label class="choice-item">
+                <input type="radio" name="${keyPrefix}_Thresh" value="Appropriate as proposed" />
+                <span>Appropriate as proposed</span>
+              </label>
+              <label class="choice-item">
+                <input type="radio" name="${keyPrefix}_Thresh" value="Needs minor adjustment" />
+                <span>Needs minor adjustment</span>
+              </label>
+              <label class="choice-item">
+                <input type="radio" name="${keyPrefix}_Thresh" value="Not appropriate" />
+                <span>Not appropriate</span>
+              </label>
+            </div>
+            <div class="error-msg hidden" id="err-thresh-${keyPrefix}">Please assess the 3–1–0 thresholds for ${ind.code}.</div>
+          </div>
+
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label" for="${keyPrefix}_Note">3. Optional Comment or Threshold Suggestion</label>
+            <input type="text" id="${keyPrefix}_Note" name="${keyPrefix}_Note" placeholder="Optional: note any Blumentritt field nuance or suggested cutoff." />
+          </div>
+        `;
+
+        const targetContainer = ind.axisShort === "NV" ? nvContainer : pvContainer;
+        targetContainer.appendChild(card);
+
+        const pillContainer = document.getElementById(`rel-pills-${keyPrefix}`);
+        buildLikertPills(pillContainer, LIKERT_CAPS, (v) => {
+          state.indicators[keyPrefix].rel = v;
+          document.getElementById(`err-rel-${keyPrefix}`).classList.add("hidden");
+        });
+
+        card.querySelectorAll(`input[name="${keyPrefix}_Thresh"]`).forEach((radio) => {
+          radio.addEventListener("change", () => {
+            state.indicators[keyPrefix].thresh = radio.value;
+            document.getElementById(`err-thresh-${keyPrefix}`).classList.add("hidden");
+            updateProgress();
+          });
+        });
+      });
+
+      // Highlight selected radio/checkbox choice cards & handle Consent Gate branching
+      document.getElementById("round1-form").addEventListener("change", (e) => {
+        const input = e.target;
+        if (input.type === "radio") {
+          document.querySelectorAll(`input[name="${input.name}"]`).forEach((r) => {
+            r.closest(".choice-item")?.classList.toggle("selected", r.checked);
+          });
+        } else if (input.type === "checkbox") {
+          input.closest(".choice-item")?.classList.toggle("selected", input.checked);
+        }
+
+        if (input.name === "Consent") {
+          const declined = input.value === "I decline to participate.";
+          document.getElementById("r1-body").classList.toggle("hidden", declined);
+          document.getElementById("decline-exit-card").classList.toggle("hidden", !declined);
+          document.getElementById("err-consent").classList.add("hidden");
+        }
+        updateProgress();
+      });
+
+      function updateProgress() {
+        let answered = 0;
+        const total = 24; // Consent(1) + Discipline(1) + License(1) + Years(1) + Metro(1) + Familiarity(1) + 8*2(16) + AccessVeto(1) + SafetyVeto(1) + OptIn(1) => actually 25, let's compute exact!
+        const form = document.getElementById("round1-form");
+        const consentVal = form.querySelector('input[name="Consent"]:checked')?.value;
+        if (consentVal) answered++;
+        if (form.querySelector('input[name="Discipline"]:checked')) answered++;
+        if (document.getElementById("License_Credential").value.trim()) answered++;
+        if (form.querySelector('input[name="Years_Exp"]:checked')) answered++;
+        if (form.querySelectorAll('input[name="Metro_Manila_Exp"]:checked').length > 0) answered++;
+        if (state.Familiarity_Blumentritt !== null) answered++;
+        Object.values(state.indicators).forEach((ind) => {
+          if (ind.rel !== null) answered++;
+          if (ind.thresh !== null) answered++;
+        });
+        if (state.Access_Veto_Agree !== null) answered++;
+        if (state.Safety_Veto_Agree !== null) answered++;
+        if (form.querySelector('input[name="R2_OptIn"]:checked')) answered++;
+
+        const realTotal = 25;
+        const pct = Math.round((answered / realTotal) * 100);
+        document.getElementById("r1-progress-label").textContent =
+          `Completion Progress: ${answered} / ${realTotal} required items answered (${pct}%)`;
+        document.getElementById("r1-progress-bar").style.width = `${pct}%`;
+      }
+
+      updateProgress();
+
+      // Validation & Submission
+      let lastSubmissionPayload = null;
+
+      function validateForm() {
+        const form = document.getElementById("round1-form");
+        let firstErrorEl = null;
+
+        function markErr(errId, targetEl, show) {
+          const el = document.getElementById(errId);
+          if (el) el.classList.toggle("hidden", !show);
+          if (show && !firstErrorEl) {
+            firstErrorEl = targetEl || el;
+          }
+        }
+
+        const consent = form.querySelector('input[name="Consent"]:checked')?.value || "";
+        markErr("err-consent", document.getElementById("group-consent"), !consent);
+
+        if (consent === "I decline to participate.") {
+          return { valid: false, declined: true };
+        }
+
+        const discipline = form.querySelector('input[name="Discipline"]:checked')?.value || "";
+        markErr("err-discipline", document.getElementById("group-discipline"), !discipline);
+
+        const license = document.getElementById("License_Credential").value.trim();
+        markErr("err-license", document.getElementById("group-license"), !license);
+
+        const years = form.querySelector('input[name="Years_Exp"]:checked')?.value || "";
+        markErr("err-years", document.getElementById("group-years"), !years);
+
+        const metroChecked = Array.from(form.querySelectorAll('input[name="Metro_Manila_Exp"]:checked')).map((c) => c.value);
+        markErr("err-metro", document.getElementById("group-metro"), metroChecked.length === 0);
+
+        markErr("err-familiarity", document.getElementById("group-familiarity"), state.Familiarity_Blumentritt === null);
+
+        Object.keys(state.indicators).forEach((kp) => {
+          const ind = state.indicators[kp];
+          markErr(`err-rel-${kp}`, document.getElementById(`card-${kp}`), ind.rel === null);
+          markErr(`err-thresh-${kp}`, document.getElementById(`card-${kp}`), ind.thresh === null);
+        });
+
+        markErr("err-access-veto", document.getElementById("group-access-veto"), state.Access_Veto_Agree === null);
+        markErr("err-safety-veto", document.getElementById("group-safety-veto"), state.Safety_Veto_Agree === null);
+
+        const optin = form.querySelector('input[name="R2_OptIn"]:checked')?.value || "";
+        markErr("err-optin", document.getElementById("group-optin"), !optin);
+
+        if (firstErrorEl) {
+          firstErrorEl.scrollIntoView({ behavior: "smooth", block: "center" });
+          return { valid: false, declined: false };
+        }
+
+        return { valid: true, declined: false };
+      }
+
+      function buildPayload() {
+        const form = document.getElementById("round1-form");
+        const expRaw = document.getElementById("Expert_Code").value.trim();
+        const expCode = expRaw || "UNASSIGNED";
+        const metroList = Array.from(form.querySelectorAll('input[name="Metro_Manila_Exp"]:checked')).map((c) => c.value);
+        const accessV = state.Access_Veto_Agree;
+        const safetyV = state.Safety_Veto_Agree;
+        const combinedVeto = Number(((accessV + safetyV) / 2).toFixed(2));
+
+        const payload = {
+          round: "round1",
+          Timestamp: new Date().toISOString(),
+          Expert_Code: expCode,
+          Consent: form.querySelector('input[name="Consent"]:checked').value,
+          Discipline: form.querySelector('input[name="Discipline"]:checked').value,
+          License_Credential: document.getElementById("License_Credential").value.trim(),
+          Years_Exp: form.querySelector('input[name="Years_Exp"]:checked').value,
+          Metro_Manila_Exp: metroList.join(" | "),
+          Familiarity_Blumentritt: state.Familiarity_Blumentritt,
+        };
+
+        Object.keys(state.indicators).forEach((kp) => {
+          payload[`${kp}_Rel`] = state.indicators[kp].rel;
+          payload[`${kp}_Thresh`] = state.indicators[kp].thresh;
+          payload[`${kp}_Note`] = document.getElementById(`${kp}_Note`).value.trim();
+        });
+
+        payload.Access_Veto_Agree = accessV;
+        payload.Safety_Veto_Agree = safetyV;
+        payload.Veto_Agree = combinedVeto;
+        payload.Veto_Comment = document.getElementById("Veto_Comment").value.trim();
+        payload.Missing_Indicators_Comment = document.getElementById("Missing_Indicators_Comment").value.trim();
+        payload.R2_OptIn = form.querySelector('input[name="R2_OptIn"]:checked').value;
+        payload.Email_Confidential = document.getElementById("Email_Confidential").value.trim();
+
+        return payload;
+      }
+
+      function downloadBlob(filename, content, mimeType) {
+        const blob = new Blob([content], { type: mimeType });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }
+
+      function payloadToCsv(obj) {
+        const keys = Object.keys(obj);
+        const esc = (v) => {
+          const s = String(v ?? "");
+          return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+        };
+        return keys.map(esc).join(",") + "\r\n" + keys.map((k) => esc(obj[k])).join(",") + "\r\n";
+      }
+
+      function showReceipt(payload, deliveryStatus) {
+        lastSubmissionPayload = payload;
+        document.getElementById("round1-form").classList.add("hidden");
+        const receipt = document.getElementById("r1-receipt-card");
+        receipt.classList.remove("hidden");
+
+        const badge = document.getElementById("r1-receipt-badge");
+        const statusEl = document.getElementById("r1-receipt-status");
+
+        if (deliveryStatus.synced) {
+          badge.className = "badge badge-pass";
+          badge.textContent = "Submitted to Live Sheet";
+          statusEl.className = "alert alert-success";
+          statusEl.innerHTML =
+            `<strong>Thank you!</strong> Your Round 1 evaluation for code <code>${payload.Expert_Code}</code> was recorded at ` +
+            `<code>${payload.Timestamp}</code>. Please optionally save a JSON/CSV receipt below for your records.`;
+        } else {
+          badge.className = "badge badge-warn";
+          badge.textContent = "Saved Locally — Download Backup";
+          statusEl.className = "alert alert-warn";
+          statusEl.innerHTML =
+            `<strong>Local Receipt Generated (${deliveryStatus.reason}).</strong> ` +
+            `Please click <strong>Download JSON Backup</strong> or <strong>Download CSV Backup</strong> below and send it to ` +
+            `<a href="mailto:giduquioje@students.national-u.edu.ph">giduquioje@students.national-u.edu.ph</a> if live syncing is not yet enabled.`;
+        }
+
+        const rows = cfg.INDICATORS.map((ind) => {
+          const kp = ind.code.replace("-", "_");
+          return `<tr>
+            <td><strong>${ind.code}</strong>: ${ind.name}</td>
+            <td><strong>${payload[`${kp}_Rel`]} / 5</strong></td>
+            <td>${payload[`${kp}_Thresh`]}</td>
+            <td>${payload[`${kp}_Note`] || "—"}</td>
+          </tr>`;
+        }).join("");
+
+        document.getElementById("r1-receipt-summary").innerHTML = `
+          <div class="wsdot-table-wrap">
+            <table class="wsdot-table">
+              <thead>
+                <tr><th>Indicator</th><th>Relevance</th><th>3–1–0 Thresholds</th><th>Note</th></tr>
+              </thead>
+              <tbody>${rows}</tbody>
+            </table>
+          </div>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-top:0.65rem;">
+            <strong>Expert Code:</strong> ${payload.Expert_Code} &bull;
+            <strong>Discipline:</strong> ${payload.Discipline} &bull;
+            <strong>Access Veto:</strong> ${payload.Access_Veto_Agree}/5 &bull;
+            <strong>Safety Veto:</strong> ${payload.Safety_Veto_Agree}/5
+          </p>
+        `;
+
+        receipt.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      document.getElementById("r1-dl-json").addEventListener("click", () => {
+        if (!lastSubmissionPayload) return;
+        downloadBlob(
+          `Blumentritt_TOD_Round1_${lastSubmissionPayload.Expert_Code}_${Date.now()}.json`,
+          JSON.stringify(lastSubmissionPayload, null, 2),
+          "application/json"
+        );
+      });
+
+      document.getElementById("r1-dl-csv").addEventListener("click", () => {
+        if (!lastSubmissionPayload) return;
+        downloadBlob(
+          `Blumentritt_TOD_Round1_${lastSubmissionPayload.Expert_Code}_${Date.now()}.csv`,
+          payloadToCsv(lastSubmissionPayload),
+          "text/csv;charset=utf-8"
+        );
+      });
+
+      document.getElementById("round1-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const errBanner = document.getElementById("r1-submit-error");
+        errBanner.classList.add("hidden");
+
+        const check = validateForm();
+        if (!check.valid) {
+          if (!check.declined) {
+            errBanner.textContent = "Please complete all highlighted required fields before submitting.";
+            errBanner.classList.remove("hidden");
+          }
+          return;
+        }
+
+        const payload = buildPayload();
+        const btn = document.getElementById("r1-submit-btn");
+        btn.disabled = true;
+        btn.textContent = "Submitting...";
+
+        if (cfg.IS_PLACEHOLDER_ENDPOINT) {
+          showReceipt(payload, { synced: false, reason: "Endpoint placeholder in config.js" });
+          return;
+        }
+
+        try {
+          const resp = await fetch(cfg.APPS_SCRIPT_WEBAPP_URL, {
+            method: "POST",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(payload),
+          });
+          if (!resp.ok) {
+            throw new Error(`HTTP ${resp.status}`);
+          }
+          const data = await resp.json().catch(() => ({ ok: true }));
+          if (data && data.ok === false) {
+            throw new Error(data.error || "Apps Script returned error");
+          }
+          showReceipt(payload, { synced: true });
+        } catch (err) {
+          showReceipt(payload, { synced: false, reason: `Network/endpoint unavailable: ${err.message}` });
+        } finally {
+          btn.disabled = false;
+          btn.textContent = "Submit Round 1 Evaluation";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

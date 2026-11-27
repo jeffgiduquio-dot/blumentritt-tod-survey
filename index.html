@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blumentritt Interchange TOD Survey | National University – Manila</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nu-header">
+    <div class="nu-header-inner">
+      <div class="nu-brand">
+        <div class="nu-crest" aria-hidden="true">
+          <svg width="38" height="38" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 6L54 14V31C54 44.5 44.6 54.4 32 58C19.4 54.4 10 44.5 10 31V14L32 6Z" fill="#122542" stroke="#C59B27" stroke-width="3.5"/>
+            <path d="M22 42V22H27.5L36.5 34.5V22H42V42H36.5L27.5 29.5V42H22Z" fill="#C59B27"/>
+          </svg>
+        </div>
+        <div>
+          <div class="nu-brand-kicker">National University – Manila &bull; College of Architecture, Planning, and Sustainable Built Environment</div>
+          <h1>Blumentritt Interchange TOD Suitability Expert Survey</h1>
+          <div class="nu-brand-meta">
+            BS Architecture (ADSGN9AS) &bull; Researcher: <strong>Jonas Jeff Eta Giduquio</strong> (Student No. 2022-104446) &bull;
+            Adviser: <strong>Ar. JemnerEy B. Co, UAP, RMP, SO2, MMEnP</strong>
+          </div>
+        </div>
+      </div>
+      <nav class="nu-header-nav" aria-label="Survey Navigation">
+        <a class="nav-pill active" href="index.html">Study Hub</a>
+        <a class="nav-pill" id="nav-r1" href="round1.html">Round 1 (Delphi)</a>
+        <a class="nav-pill" id="nav-r2" href="round2.html">Round 2 (Stability &amp; AHP)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="endpoint-banner" class="alert alert-info hidden"></div>
+
+    <!-- Thesis & Blumentritt Context Card -->
+    <section class="card card-accent">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.75rem; margin-bottom:0.75rem;">
+        <div>
+          <span class="step-chip">Study Overview</span>
+          <h2 class="section-title" style="margin-top:0.45rem;">
+            Spatial Multi-Criteria Evaluation of Transit-Oriented Development Suitability Within the NSCR–LRT-1 Blumentritt Interchange Catchment Across Tondo and Santa Cruz, Manila
+          </h2>
+        </div>
+        <span class="badge badge-gold">Target Submission: March 2027</span>
+      </div>
+
+      <p>
+        Thank you for sharing your expertise in Philippine architecture, urban planning, rail transport, Manila zoning, or flood resilience.
+        This two-round expert instrument validates the physical-spatial indicators and priority weights used to evaluate street-level
+        <strong>Transit-Oriented Development (TOD) suitability</strong> around the emerging
+        <strong>NSCR–LRT-1 Blumentritt Interchange</strong>.
+      </p>
+
+      <div class="grid-4" style="margin:1rem 0;">
+        <div class="stat-tile">
+          <div class="stat-tile-label">Walking Catchment</div>
+          <div class="stat-tile-value">400 m &amp; 800 m</div>
+          <div class="stat-tile-sub">5-min core (~50.27 ha) &amp; 10-min zone (~201.06 ha)</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-tile-label">Uniform Spatial Grid</div>
+          <div class="stat-tile-value">n = 52 Blocks</div>
+          <div class="stat-tile-sub">200 m &times; 200 m cells in PRS92 / EPSG:3123</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-tile-label">Cross-District Split</div>
+          <div class="stat-tile-value">25 vs. 27</div>
+          <div class="stat-tile-sub">Eastern Tondo Dist. II (n=25) &bull; Santa Cruz Dist. III (n=27)</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-tile-label">Interchange Hardware</div>
+          <div class="stat-tile-value">LRT-1 + NSCR</div>
+          <div class="stat-tile-sub">Operational LRT-1 + 4-storey NSCR + 50 m skybridge</div>
+        </div>
+      </div>
+
+      <div class="card card-gold" style="margin-bottom:0;">
+        <strong>Strict Architectural Scope (Node Value + Place Value ONLY — Zero Market Potential Items):</strong>
+        To keep this BS Architecture thesis focused and observable within a 2-month field window, evaluation is strictly limited to
+        <strong>8 physical-spatial indicators</strong> across <strong>Node Value (NV-C1 to NV-C4)</strong> and
+        <strong>Place Value (PV-C1 to PV-C4)</strong>. Real estate and Market Potential variables (such as land value uplift or FAR bonus capacity)
+        are intentionally excluded and reserved for future multidisciplinary 3V studies.
+      </div>
+    </section>
+
+    <!-- Launch Round 1 / Round 2 Cards -->
+    <section class="grid-2" aria-label="Survey Rounds">
+      <article class="card card-accent" style="display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.5rem;">
+            <span class="step-chip">Phase 1 &bull; ~10 Minutes</span>
+            <span class="badge badge-navy">Mean &ge; 3.50 &amp; IQR &le; 1.00</span>
+          </div>
+          <h3 class="section-title">Round 1: Delphi Relevance &amp; 3-1-0 Threshold Screening</h3>
+          <p class="section-subtitle">
+            Rate the relevance (1–5) of all 8 candidate indicators, verify Mogul (2019) calibrated <code>3–1–0</code> thresholds,
+            review the non-compensatory Access &amp; Safety Veto rules, and flag any missing observable street indicators.
+          </p>
+        </div>
+        <div>
+          <a id="cta-r1" href="round1.html" class="btn btn-primary" style="width:100%;">
+            Launch Round 1 Questionnaire &rarr;
+          </a>
+        </div>
+      </article>
+
+      <article class="card card-accent" style="display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.5rem;">
+            <span class="step-chip" style="background:var(--nu-gold-dark);">Phase 2 &bull; ~12–15 Minutes</span>
+            <span class="badge badge-pass">IRA &ge; 0.40 &amp; Live CR &lt; 0.10</span>
+          </div>
+          <h3 class="section-title">Round 2: Consensus Stability &amp; Interactive Saaty 1–9 AHP</h3>
+          <p class="section-subtitle">
+            Review anonymous Round 1 panel statistics side by side, confirm or refine your Round 2 score, and complete
+            13 pairwise comparisons (1 Macro + 6 Node + 6 Place) with a live consistency coach ensuring <code>CR &lt; 0.10</code>.
+          </p>
+        </div>
+        <div>
+          <a id="cta-r2" href="round2.html" class="btn btn-gold" style="width:100%;">
+            Launch Round 2 &amp; AHP Calculator &rarr;
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <!-- 8 Candidate Indicators Summary -->
+    <section class="card">
+      <h2 class="section-title">8 Candidate Physical-Spatial Indicators (Mogul 3–1–0 Scoring)</h2>
+      <p class="section-subtitle">
+        Each 200 m &times; 200 m block scores <strong>3</strong> (Optimal), <strong>1</strong> (Transitional), or <strong>0</strong> (Severe Deficit).
+        Two non-compensatory vetoes prevent high rail proximity from masking impassable sidewalks or knee-deep monsoon flooding.
+      </p>
+      <div class="grid-2" id="indicator-preview-grid"></div>
+    </section>
+
+    <!-- RA 10173 Privacy & Ethics Card -->
+    <section class="card card-navy-tint">
+      <h2 class="section-title">Republic Act No. 10173 (Philippine Data Privacy Act of 2012) Safeguards</h2>
+      <ul style="margin:0.4rem 0 0; padding-left:1.25rem; font-size:0.93rem;">
+        <li><strong>Anonymous Panel Coding:</strong> Experts are indexed strictly via assigned codes (<code>EXP-01</code> to <code>EXP-15</code>).</li>
+        <li><strong>Confidential Contact Handling:</strong> Any email optionally supplied for Round 2 matching is stored privately and never exposed in public summaries or thesis tables.</li>
+        <li><strong>Aggregate Reporting &amp; Post-Defense Disposal:</strong> Only aggregate panel statistics and priority weights are published; raw contact logs are disposed of after final thesis defense.</li>
+        <li><strong>Voluntary Participation &amp; NPC Rights:</strong> You may decline, skip optional comments, or withdraw at any time without penalty. Data privacy inquiries may be directed to <a href="mailto:giduquioje@students.national-u.edu.ph">giduquioje@students.national-u.edu.ph</a> or the National Privacy Commission (<a href="mailto:info@privacy.gov.ph">info@privacy.gov.ph</a>).</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    National University – Manila &bull; College of Architecture, Planning, and Sustainable Built Environment &bull;
+    BS Architecture Thesis (ADSGN9AS) &bull; Jonas Jeff Eta Giduquio (2022-104446) &bull; Adviser: Ar. JemnerEy B. Co, UAP, RMP, SO2, MMEnP
+  </footer>
+
+  <script src="config.js"></script>
+  <script>
+    (function () {
+      const cfg = window.SURVEY_CONFIG;
+
+      // Preserve ?endpoint= across navigation links
+      ["nav-r1", "cta-r1"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = cfg.buildLinkWithEndpoint("round1.html");
+      });
+      ["nav-r2", "cta-r2"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = cfg.buildLinkWithEndpoint("round2.html");
+      });
+
+      const banner = document.getElementById("endpoint-banner");
+      if (banner) {
+        if (!cfg.IS_PLACEHOLDER_ENDPOINT) {
+          banner.classList.remove("hidden");
+          banner.innerHTML =
+            "<strong>Live Google Sheets Bridge Active:</strong> Submissions route directly to the private thesis workbook (<code>" +
+            cfg.APPS_SCRIPT_WEBAPP_URL.replace(/</g, "&lt;") +
+            "</code>).";
+        } else {
+          banner.classList.remove("hidden");
+          banner.classList.remove("alert-info");
+          banner.classList.add("alert-warn");
+          banner.innerHTML =
+            "<strong>Offline / Local Backup Mode:</strong> The Google Apps Script endpoint in <code>config.js</code> is still set to its placeholder. You can complete either round right now and download your verified JSON/CSV receipt, or pass <code>?endpoint=YOUR_EXEC_URL</code> to test live submission.";
+        }
+      }
+
+      const grid = document.getElementById("indicator-preview-grid");
+      if (grid) {
+        const nv = cfg.INDICATORS.filter((i) => i.axisShort === "NV");
+        const pv = cfg.INDICATORS.filter((i) => i.axisShort === "PV");
+
+        function renderGroup(title, list) {
+          const box = document.createElement("div");
+          box.className = "stat-tile";
+          box.style.background = "#ffffff";
+          box.innerHTML =
+            `<h3 style="margin:0 0 0.6rem; color:var(--nu-navy); font-size:1rem;">${title}</h3>` +
+            list
+              .map((ind) => {
+                const vetoBadge = ind.veto
+                  ? `<span class="badge badge-veto" style="margin-left:0.35rem;">${ind.veto}</span>`
+                  : "";
+                return `
+                  <div style="padding:0.5rem 0; border-top:1px solid var(--border);">
+                    <div style="font-weight:700; font-size:0.92rem;">
+                      <span style="color:var(--nu-navy);">${ind.code}</span>: ${ind.name}${vetoBadge}
+                    </div>
+                    <div style="font-size:0.81rem; color:var(--text-muted); margin-top:0.15rem;">
+                      ${ind.thresholdsShort}
+                    </div>
+                  </div>
+                `;
+              })
+              .join("");
+          return box;
+        }
+
+        grid.appendChild(renderGroup("Node Value Axis (NV-C1 to NV-C4)", nv));
+        grid.appendChild(renderGroup("Place Value Axis (PV-C1 to PV-C4)", pv));
+      }
+    })();
+  </script>
+</body>
+</html>

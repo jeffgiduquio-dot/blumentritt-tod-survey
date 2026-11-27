@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Round 2 Delphi Stability &amp; AHP | Blumentritt TOD Suitability</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nu-header">
+    <div class="nu-header-inner">
+      <div class="nu-brand">
+        <div class="nu-crest" aria-hidden="true">
+          <svg width="38" height="38" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 6L54 14V31C54 44.5 44.6 54.4 32 58C19.4 54.4 10 44.5 10 31V14L32 6Z" fill="#122542" stroke="#C59B27" stroke-width="3.5"/>
+            <path d="M22 42V22H27.5L36.5 34.5V22H42V42H36.5L27.5 29.5V42H22Z" fill="#C59B27"/>
+          </svg>
+        </div>
+        <div>
+          <div class="nu-brand-kicker">National University – Manila &bull; CAPSB &bull; BS Architecture (ADSGN9AS)</div>
+          <h1>Round 2: Delphi Consensus Stability &amp; Interactive Saaty 1–9 AHP</h1>
+          <div class="nu-brand-meta">
+            Student: <strong>Jonas Jeff Eta Giduquio</strong> (2022-104446) &bull;
+            Adviser: <strong>Ar. JemnerEy B. Co, UAP, RMP, SO2, MMEnP</strong>
+          </div>
+        </div>
+      </div>
+      <nav class="nu-header-nav" aria-label="Survey Navigation">
+        <a class="nav-pill" id="nav-hub" href="index.html">Study Hub</a>
+        <a class="nav-pill" id="nav-r1" href="round1.html">Round 1 (Delphi)</a>
+        <a class="nav-pill active" href="round2.html">Round 2 (Stability &amp; AHP)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card" style="padding:0.9rem 1.25rem;">
+      <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.86rem; font-weight:700; color:var(--nu-navy);">
+        <span id="r2-progress-label">Completion Progress: 0 / 23 required items answered</span>
+        <span class="badge badge-gold">Node Value + Place Value Only (13 AHP Pairs)</span>
+      </div>
+      <div class="progress-wrap"><div class="progress-fill" id="r2-progress-bar"></div></div>
+    </div>
+
+    <form id="round2-form" novalidate>
+      <!-- SECTION 1: PANELIST CODE & RA 10173 CONFIRMATION -->
+      <section class="card card-accent" id="sec-r2-consent">
+        <span class="step-chip">Section 1 &bull; Panelist Verification</span>
+        <h2 class="section-title" style="margin-top:0.4rem;">Anonymous Expert Code &amp; RA 10173 Confirmation</h2>
+        <p class="section-subtitle">
+          Enter your assigned anonymous panelist code (<code>EXP-01</code> to <code>EXP-15</code>) so your Round 1 and Round 2 responses link confidentially.
+        </p>
+
+        <div class="grid-2">
+          <div class="form-group" id="group-r2-expcode">
+            <label class="form-label" for="Expert_Code">Assigned Anonymous Panelist Code <span class="req">*</span></label>
+            <select id="Expert_Code" name="Expert_Code" required>
+              <option value="">-- Select your EXP-01 to EXP-15 code --</option>
+            </select>
+            <p class="form-help">Do not enter your full name; use only your assigned EXP code.</p>
+            <div class="error-msg hidden" id="err-r2-expcode">Please select your assigned Expert Code.</div>
+          </div>
+
+          <div class="form-group" id="group-r2-consent">
+            <label class="form-label">Round 2 Voluntary Participation (RA 10173) <span class="req">*</span></label>
+            <div class="choice-list">
+              <label class="choice-item">
+                <input type="radio" name="Consent_R2" value="I confirm continued voluntary participation under Republic Act No. 10173 protections." required />
+                <span>I confirm continued voluntary participation under Republic Act No. 10173 protections.</span>
+              </label>
+              <label class="choice-item">
+                <input type="radio" name="Consent_R2" value="I wish to withdraw from Round 2." />
+                <span>I wish to withdraw from Round 2 (exits without submitting).</span>
+              </label>
+            </div>
+            <div class="error-msg hidden" id="err-r2-consent">Please confirm your Round 2 participation status.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Polite Withdraw Card -->
+      <section class="card card-gold hidden" id="r2-withdraw-card">
+        <h2 class="section-title">Round 2 Participation Withdrawn</h2>
+        <p>
+          You chose to withdraw from Round 2. No data has been submitted. Thank you for your earlier contribution to the Blumentritt TOD study.
+        </p>
+        <a id="r2-exit-hub" href="index.html" class="btn btn-outline">Return to Study Hub</a>
+      </section>
+
+      <div id="r2-body">
+        <!-- PART A: DELPHI CONSENSUS STABILITY -->
+        <section class="card card-accent" id="sec-part-a">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+            <span class="step-chip">Part A &bull; Delphi Consensus Stability (IRA<sub>j</sub> &ge; 0.40)</span>
+            <span class="badge badge-navy" id="r1-fetch-badge">Loading Round 1 Summary...</span>
+          </div>
+          <h2 class="section-title" style="margin-top:0.45rem;">Review Anonymous Round 1 Summary &amp; Confirm/Refine Ratings</h2>
+          <p class="section-subtitle">
+            Review the anonymous Round 1 panel statistics alongside each indicator (WSDOT 925.1 side-by-side layout), then select your confirmed or revised
+            Round 2 rating (<code>1 = Completely Irrelevant</code> to <code>5 = Critically Essential</code>). If you revise your rating or sit outside the Round 1 IQR,
+            please add a brief 1-line rationale.
+          </p>
+
+          <div class="wsdot-table-wrap">
+            <table class="wsdot-table">
+              <thead>
+                <tr>
+                  <th style="min-width:230px;">Indicator &amp; Mogul 3–1–0 Thresholds</th>
+                  <th style="min-width:210px;">Anonymous Round 1 Panel Stats</th>
+                  <th style="min-width:270px;">Your Round 2 Rating (1–5) &amp; Rationale</th>
+                </tr>
+              </thead>
+              <tbody id="wsdot-tbody"></tbody>
+            </table>
+          </div>
+          <div class="error-msg hidden" id="err-part-a">Please select a Round 2 rating (1–5) for all 8 indicators above.</div>
+        </section>
+
+        <!-- PART B: SAATY 1-9 AHP GUIDE & INTERACTIVE PAIRWISE -->
+        <section class="card card-accent" id="sec-part-b-guide">
+          <span class="step-chip">Part B &bull; Two-Axis Saaty 1–9 AHP (13 Pairs)</span>
+          <h2 class="section-title" style="margin-top:0.45rem;">Plain-English Saaty 1–9 Guide &amp; Blumentritt Worked Example</h2>
+
+          <div class="grid-2">
+            <div class="alert alert-info" style="margin-bottom:0;">
+              <strong>How the Bidirectional Selector Works:</strong>
+              <ul style="margin:0.35rem 0 0; padding-left:1.2rem; font-size:0.89rem;">
+                <li>Click <strong>1</strong> (center) if both criteria contribute equally.</li>
+                <li>Click <strong>3, 5, 7, or 9 on the LEFT</strong> if the <strong>left criterion (Navy)</strong> is Moderately, Strongly, Very Strongly, or Extremely more important.</li>
+                <li>Click <strong>3, 5, 7, or 9 on the RIGHT</strong> if the <strong>right criterion (Gold)</strong> is Moderately, Strongly, Very Strongly, or Extremely more important.</li>
+                <li><strong>Transitivity Tip:</strong> If <code>A &gt; B</code> and <code>B &gt; C</code>, keep <code>A &gt; C</code> so your Consistency Ratio stays <strong>CR &lt; 0.10</strong>.</li>
+              </ul>
+            </div>
+
+            <div class="card card-gold" style="margin-bottom:0;">
+              <strong>Blumentritt Worked Example (NV-C3 vs. NV-C2):</strong>
+              <p style="font-size:0.89rem; margin:0.35rem 0 0.55rem;">
+                Suppose you compare <strong>NV-C3 (Clear Sidewalk Width &ge; 1.80 m)</strong> against <strong>NV-C2 (Feeder Stop Density)</strong>.
+                If unobstructed sidewalks past Blumentritt Public Market are <em>Strongly more important</em> than adding jeepney stops, select
+                <strong>5 on the NV-C3 side</strong> (stored as <code>a_ij = 5</code>). If feeder bays are <em>Moderately more important</em>, select
+                <strong>3 on the NV-C2 side</strong> (stored as <code>1/3</code>).
+              </p>
+              <button type="button" id="toggle-intermediate-btn" class="btn btn-outline btn-sm">
+                Show intermediate scale values (8, 6, 4, 2)
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- PART B1: MACRO (1 PAIR) -->
+        <section class="card card-accent" id="sec-macro">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+            <span class="step-chip">Part B1 &bull; Macro Axis (1 Pair, m = 2)</span>
+            <span class="badge badge-pass" id="macro-cr-badge">CR = 0.0000 (Automatic)</span>
+          </div>
+          <h2 class="section-title" style="margin-top:0.45rem;">Node Value vs. Place Value</h2>
+          <p class="section-subtitle">
+            At the NSCR–LRT-1 Blumentritt Interchange, which dimension should carry greater weight in the composite TOD Suitability Index (TSI<sub>i</sub>)?
+          </p>
+
+          <div id="macro-pairs-container"></div>
+
+          <div class="cr-panel cr-pass" id="macro-live-panel">
+            <div class="cr-metrics">
+              <strong>Live Macro Axis Priority Weights</strong>
+              <span class="badge badge-pass">m = 2 &bull; RI<sub>2</sub> = 0.00 &bull; CR = 0.0000</span>
+            </div>
+            <div id="macro-bars">
+              <div style="font-size:0.86rem; color:var(--text-muted);">Select the Macro comparison above to preview W<sub>NV</sub> vs. W<sub>PV</sub>.</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PART B2: NODE VALUE CLUSTER (6 PAIRS) -->
+        <section class="card card-accent" id="sec-node-ahp">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+            <span class="step-chip">Part B2 &bull; Node Value Cluster (6 Pairs, m = 4, RI<sub>4</sub> = 0.90)</span>
+            <span class="badge badge-navy" id="node-answered-badge">0 / 6 pairs answered</span>
+          </div>
+          <h2 class="section-title" style="margin-top:0.45rem;">Node Value Pairwise Comparisons (NV-C1 to NV-C4)</h2>
+          <p class="section-subtitle">
+            Compare the four transit &amp; pedestrian access indicators. Live consistency checks ensure <strong>CR &lt; 0.10</strong>.
+          </p>
+
+          <div id="node-pairs-container"></div>
+
+          <div class="cr-panel" id="node-cr-panel">
+            <div class="cr-metrics">
+              <div>
+                <strong>Node Value Live Consistency &amp; Local Weights</strong>
+                <div style="font-size:0.84rem; color:var(--text-muted);" id="node-cr-metrics-text">
+                  Complete all 6 Node Value pairs to compute &lambda;<sub>max</sub>, CI, and CR.
+                </div>
+              </div>
+              <span class="badge badge-navy" id="node-cr-badge">Pending (0 / 6)</span>
+            </div>
+            <div id="node-coach-box" class="alert alert-warn hidden" style="margin-bottom:0.75rem;"></div>
+            <div id="node-bars"></div>
+          </div>
+        </section>
+
+        <!-- PART B3: PLACE VALUE CLUSTER (6 PAIRS) -->
+        <section class="card card-accent" id="sec-place-ahp">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+            <span class="step-chip">Part B3 &bull; Place Value Cluster (6 Pairs, m = 4, RI<sub>4</sub> = 0.90)</span>
+            <span class="badge badge-navy" id="place-answered-badge">0 / 6 pairs answered</span>
+          </div>
+          <h2 class="section-title" style="margin-top:0.45rem;">Place Value Pairwise Comparisons (PV-C1 to PV-C4)</h2>
+          <p class="section-subtitle">
+            Compare the four urban place quality and monsoon flood safety indicators. Live consistency checks ensure <strong>CR &lt; 0.10</strong>.
+          </p>
+
+          <div id="place-pairs-container"></div>
+
+          <div class="cr-panel" id="place-cr-panel">
+            <div class="cr-metrics">
+              <div>
+                <strong>Place Value Live Consistency &amp; Local Weights</strong>
+                <div style="font-size:0.84rem; color:var(--text-muted);" id="place-cr-metrics-text">
+                  Complete all 6 Place Value pairs to compute &lambda;<sub>max</sub>, CI, and CR.
+                </div>
+              </div>
+              <span class="badge badge-navy" id="place-cr-badge">Pending (0 / 6)</span>
+            </div>
+            <div id="place-coach-box" class="alert alert-warn hidden" style="margin-bottom:0.75rem;"></div>
+            <div id="place-bars"></div>
+          </div>
+        </section>
+
+        <!-- GLOBAL PRIORITY PREVIEW + PART C -->
+        <section class="card card-accent" id="sec-part-c">
+          <span class="step-chip">Part C &bull; Global Weight Preview &amp; Design Priorities</span>
+          <h2 class="section-title" style="margin-top:0.45rem;">Composite Two-Axis Global Weights &amp; Blumentritt Design Priorities</h2>
+
+          <div class="cr-panel" id="global-preview-panel">
+            <div class="cr-metrics">
+              <strong>Live Global Priority Weights Across All 8 Indicators (Sum = 100.00%)</strong>
+              <span class="badge badge-navy" id="global-status-badge">Awaiting 13 Pairs</span>
+            </div>
+            <div id="global-bars">
+              <div style="font-size:0.86rem; color:var(--text-muted);">Complete Macro (1), Node (6), and Place (6) comparisons to preview your full 8-indicator priority profile.</div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="Design_Priorities">
+              Optional Blumentritt Architectural &amp; Streetscape Intervention Priorities
+            </label>
+            <p class="form-help">
+              Share which physical street, skybridge transfer, BP 344 PWD access, or flood-resilience upgrades you consider most urgent for Tondo &amp; Santa Cruz blocks around Blumentritt Interchange.
+            </p>
+            <textarea id="Design_Priorities" name="Design_Priorities" rows="3" placeholder="Optional: e.g., unobstructed Blumentritt Market pedestrian arcade, covered BP 344 skybridge lift/ramp links, permeable pocket buffers along Old Antipolo St."></textarea>
+          </div>
+
+          <div id="r2-submit-error" class="alert alert-error hidden"></div>
+
+          <div id="r2-cr-confirm-box" class="alert alert-warn hidden">
+            <strong>Consistency Check Notice (CR &ge; 0.10):</strong>
+            <span id="r2-cr-confirm-text"></span>
+            <div style="margin-top:0.65rem; display:flex; flex-wrap:wrap; gap:0.5rem;">
+              <button type="button" id="r2-review-inconsistent-btn" class="btn btn-primary btn-sm">Jump to Highlighted Pair</button>
+              <button type="button" id="r2-force-submit-btn" class="btn btn-outline btn-sm">Submit Anyway (Flagged for Review)</button>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center; justify-content:space-between; margin-top:1rem;">
+            <span style="font-size:0.86rem; color:var(--text-muted);">
+              Exact numeric Saaty ratios (<code>a_ij</code>) and client CR checks are transmitted for auditability.
+            </span>
+            <button type="submit" id="r2-submit-btn" class="btn btn-gold">
+              Submit Round 2 &amp; AHP Weights
+            </button>
+          </div>
+        </section>
+      </div>
+    </form>
+
+    <!-- Round 2 Confirmation Receipt -->
+    <section class="card card-accent hidden" id="r2-receipt-card">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem;">
+        <h2 class="section-title" style="margin:0;">Round 2 &amp; AHP Submission Receipt</h2>
+        <span class="badge badge-pass" id="r2-receipt-badge">Recorded</span>
+      </div>
+      <div id="r2-receipt-status" class="alert alert-success" style="margin-top:0.85rem;"></div>
+      <div id="r2-receipt-summary" style="margin-bottom:1rem;"></div>
+
+      <div class="no-print" style="display:flex; flex-wrap:wrap; gap:0.65rem;">
+        <button type="button" id="r2-dl-json" class="btn btn-primary btn-sm">Download JSON Backup</button>
+        <button type="button" id="r2-dl-csv" class="btn btn-outline btn-sm">Download CSV Backup</button>
+        <button type="button" onclick="window.print()" class="btn btn-outline btn-sm">Print Receipt</button>
+        <a id="r2-home-btn" href="index.html" class="btn btn-gold btn-sm">Return to Study Hub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    National University – Manila &bull; College of Architecture, Planning, and Sustainable Built Environment &bull;
+    Two-Axis Saaty AHP Engine (RI<sub>4</sub> = 0.90, CR &lt; 0.10) &bull; Republic Act No. 10173 Compliant
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="ahp-engine.js"></script>
+  <script>
+    (function () {
+      const cfg = window.SURVEY_CONFIG;
+      const ahp = window.BlumentrittAHP;
+
+      document.getElementById("nav-hub").href = cfg.buildLinkWithEndpoint("index.html");
+      document.getElementById("nav-r1").href = cfg.buildLinkWithEndpoint("round1.html");
+      document.getElementById("r2-exit-hub").href = cfg.buildLinkWithEndpoint("index.html");
+      document.getElementById("r2-home-btn").href = cfg.buildLinkWithEndpoint("index.html");
+
+      // Populate EXP-01..EXP-15
+      const expSelect = document.getElementById("Expert_Code");
+      cfg.EXP_CODES.forEach((code) => {
+        const opt = document.createElement("option");
+        opt.value = code;
+        opt.textContent = code;
+        expSelect.appendChild(opt);
+      });
+
+      const indByCode = Object.fromEntries(cfg.INDICATORS.map((i) => [i.code, i]));
+
+      const state = {
+        r2Ratings: {},      // NV_C1 -> 1..5
+        r2Notes: {},        // NV_C1 -> string
+        showIntermediate: false,
+        macro: {},          // NV_vs_PV -> number
+        node: {},           // NV-C1_vs_NV-C2 -> number
+        place: {},          // PV-C1_vs_PV-C2 -> number
+        latestEvaluation: null,
+      };
+
+      // Build WSDOT 925.1 side-by-side table for Part A
+      const wsdotBody = document.getElementById("wsdot-tbody");
+      cfg.INDICATORS.forEach((ind) => {
+        const kp = ind.code.replace("-", "_");
+        state.r2Ratings[kp] = null;
+        state.r2Notes[kp] = "";
+
+        const tr = document.createElement("tr");
+        const vetoBadge = ind.veto ? ` <span class="badge badge-veto">${ind.veto}</span>` : "";
+
+        tr.innerHTML = `
+          <td>
+            <div style="font-weight:700; color:var(--nu-navy);">${ind.code}: ${ind.name}${vetoBadge}</div>
+            <div style="font-size:0.8rem; color:var(--text-muted); margin-top:0.2rem;">${ind.thresholdsShort}</div>
+          </td>
+          <td id="r1-stats-cell-${ind.code}">
+            <span class="badge badge-warn">Pending Round 1 Summary</span>
+          </td>
+          <td>
+            <div class="likert-row" id="r2-pills-${kp}" style="margin-top:0; margin-bottom:0.45rem;"></div>
+            <input type="text" id="r2-note-${kp}" placeholder="Optional 1-line note (if revised or outside R1 IQR)" style="padding:0.42rem 0.6rem; font-size:0.83rem;" />
+          </td>
+        `;
+        wsdotBody.appendChild(tr);
+
+        const pillRow = document.getElementById(`r2-pills-${kp}`);
+        for (let v = 1; v <= 5; v++) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "likert-pill";
+          btn.style.minHeight = "40px";
+          btn.innerHTML = `<span class="num">${v}</span>`;
+          btn.addEventListener("click", () => {
+            Array.from(pillRow.children).forEach((c) => c.classList.remove("active"));
+            btn.classList.add("active");
+            state.r2Ratings[kp] = v;
+            document.getElementById("err-part-a").classList.add("hidden");
+            updateProgress();
+          });
+          pillRow.appendChild(btn);
+        }
+
+        document.getElementById(`r2-note-${kp}`).addEventListener("input", (e) => {
+          state.r2Notes[kp] = e.target.value;
+        });
+      });
+
+      // Fetch live Round 1 anonymous summary (?action=r1_stats)
+      async function loadRound1Stats() {
+        const badge = document.getElementById("r1-fetch-badge");
+        if (cfg.IS_PLACEHOLDER_ENDPOINT) {
+          badge.className = "badge badge-warn";
+          badge.textContent = "Pending Round 1 Summary (Local Mode)";
+          return;
+        }
+        const sep = cfg.APPS_SCRIPT_WEBAPP_URL.includes("?") ? "&" : "?";
+        const url = `${cfg.APPS_SCRIPT_WEBAPP_URL}${sep}action=r1_stats`;
+
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 7000);
+        try {
+          const resp = await fetch(url, { method: "GET", signal: controller.signal });
+          clearTimeout(timer);
+          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+          const data = await resp.json();
+
+          // Normalize array or object map
+          const statsMap = {};
+          const rawStats = data.stats || data.indicators || data.data || data;
+          if (Array.isArray(rawStats)) {
+            rawStats.forEach((row) => {
+              const code = row.code || row.indicator || row.Code;
+              if (code) statsMap[code.replace("_", "-")] = row;
+            });
+          } else if (rawStats && typeof rawStats === "object") {
+            Object.entries(rawStats).forEach(([k, val]) => {
+              statsMap[k.replace("_", "-")] = val;
+            });
+          }
+
+          let populatedCount = 0;
+          cfg.INDICATORS.forEach((ind) => {
+            const st = statsMap[ind.code];
+            const cell = document.getElementById(`r1-stats-cell-${ind.code}`);
+            if (!st || !st.n || Number(st.n) === 0) {
+              cell.innerHTML = `<span class="badge badge-warn">Pending Round 1 Summary</span>`;
+              return;
+            }
+            populatedCount++;
+            const meanStr = Number(st.mean).toFixed(2);
+            const medStr = Number(st.median).toFixed(2);
+            const iqrStr = Number(st.iqr).toFixed(2);
+            const dec = st.decision || st.status || (Number(st.mean) >= 3.5 && Number(st.iqr) <= 1.0 ? "RETAIN" : "REVIEW");
+            const decClass = dec === "RETAIN" ? "badge-pass" : "badge-warn";
+            cell.innerHTML = `
+              <div class="r1-stats-grid">
+                <span class="r1-stat-pill">N=${st.n}</span>
+                <span class="r1-stat-pill">Mean ${meanStr}</span>
+                <span class="r1-stat-pill">Med ${medStr}</span>
+                <span class="r1-stat-pill">IQR ${iqrStr}</span>
+                <span class="badge ${decClass}">${dec}</span>
+              </div>
+            `;
+          });
+
+          if (populatedCount > 0) {
+            badge.className = "badge badge-pass";
+            badge.textContent = `Live Round 1 Stats Loaded (${populatedCount}/8)`;
+          } else {
+            badge.className = "badge badge-warn";
+            badge.textContent = "Pending Round 1 Summary (0 R1 rows)";
+          }
+        } catch (_err) {
+          clearTimeout(timer);
+          badge.className = "badge badge-warn";
+          badge.textContent = "Pending Round 1 Summary (Offline Fallback)";
+        }
+      }
+
+      loadRound1Stats();
+
+      // Saaty Bidirectional Selector Buttons:
+      // Left favors A (9..2), Center = 1 (Equal), Right favors B (1/2..1/9)
+      const SCALE_BUTTONS = [
+        { label: "9", val: 9, side: "side-a", intermediate: false },
+        { label: "8", val: 8, side: "side-a", intermediate: true },
+        { label: "7", val: 7, side: "side-a", intermediate: false },
+        { label: "6", val: 6, side: "side-a", intermediate: true },
+        { label: "5", val: 5, side: "side-a", intermediate: false },
+        { label: "4", val: 4, side: "side-a", intermediate: true },
+        { label: "3", val: 3, side: "side-a", intermediate: false },
+        { label: "2", val: 2, side: "side-a", intermediate: true },
+        { label: "1", val: 1, side: "side-eq", intermediate: false },
+        { label: "2", val: 1 / 2, side: "side-b", intermediate: true },
+        { label: "3", val: 1 / 3, side: "side-b", intermediate: false },
+        { label: "4", val: 1 / 4, side: "side-b", intermediate: true },
+        { label: "5", val: 1 / 5, side: "side-b", intermediate: false },
+        { label: "6", val: 1 / 6, side: "side-b", intermediate: true },
+        { label: "7", val: 1 / 7, side: "side-b", intermediate: false },
+        { label: "8", val: 1 / 8, side: "side-b", intermediate: true },
+        { label: "9", val: 1 / 9, side: "side-b", intermediate: false },
+      ];
+
+      function renderPairCards(containerId, clusterKey, pairs, labelFn) {
+        const container = document.getElementById(containerId);
+        pairs.forEach(([a, b], idx) => {
+          const pairKey = `${a}_vs_${b}`;
+          const infoA = labelFn(a);
+          const infoB = labelFn(b);
+
+          const card = document.createElement("div");
+          card.className = "ahp-pair-card";
+          card.id = `pair-card-${pairKey}`;
+
+          card.innerHTML = `
+            <div class="ahp-pair-header">
+              <strong style="color:var(--nu-navy); font-size:0.92rem;">Pair ${idx + 1} of ${pairs.length}: ${a} vs. ${b}</strong>
+              <span class="badge badge-warn hidden" id="flag-badge-${pairKey}">Review for CR &lt; 0.10</span>
+            </div>
+            <div class="ahp-pair-sides">
+              <div class="ahp-side ahp-side-left">
+                <strong>${infoA.title}</strong>
+                <div style="font-size:0.79rem; color:var(--text-muted);">${infoA.sub}</div>
+              </div>
+              <div class="ahp-vs">vs.</div>
+              <div class="ahp-side ahp-side-right">
+                <strong>${infoB.title}</strong>
+                <div style="font-size:0.79rem; color:var(--text-muted);">${infoB.sub}</div>
+              </div>
+            </div>
+            <div class="saaty-scale-bar" id="scale-bar-${pairKey}"></div>
+            <div class="saaty-selection-readout" id="readout-${pairKey}">Not yet selected</div>
+          `;
+
+          container.appendChild(card);
+
+          const bar = document.getElementById(`scale-bar-${pairKey}`);
+          SCALE_BUTTONS.forEach((sb) => {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = `saaty-btn ${sb.side}${sb.intermediate ? " is-intermediate hidden-int" : ""}`;
+            btn.textContent = sb.label;
+            btn.title = sb.val === 1 ? "Equally important" : sb.val > 1 ? `${a} is ${sb.label}x more important` : `${b} is ${sb.label}x more important`;
+            btn.addEventListener("click", () => {
+              Array.from(bar.children).forEach((c) => c.classList.remove("active"));
+              btn.classList.add("active");
+              state[clusterKey][pairKey] = sb.val;
+              document.getElementById(`readout-${pairKey}`).textContent = ahp.formatSaatyRatio(sb.val, a, b);
+              recalculateAHP();
+              updateProgress();
+            });
+            bar.appendChild(btn);
+          });
+        });
+      }
+
+      renderPairCards("macro-pairs-container", "macro", ahp.MACRO_PAIRS, (code) =>
+        code === "NV"
+          ? { title: "Node Value (NV)", sub: "Rail walking access, PUJ/tricycle feeders, ≥ 1.80 m sidewalks, BP 344 lifts/ramps" }
+          : { title: "Place Value (PV)", sub: "Land-use mix, active shopfronts, open/pervious space, monsoon flood safety" }
+      );
+
+      renderPairCards("node-pairs-container", "node", ahp.NV_PAIRS, (code) => ({
+        title: `${code}: ${indByCode[code].name}`,
+        sub: indByCode[code].thresholdsShort,
+      }));
+
+      renderPairCards("place-pairs-container", "place", ahp.PV_PAIRS, (code) => ({
+        title: `${code}: ${indByCode[code].name}`,
+        sub: indByCode[code].thresholdsShort,
+      }));
+
+      // Intermediate values toggle (8, 6, 4, 2)
+      document.getElementById("toggle-intermediate-btn").addEventListener("click", (e) => {
+        state.showIntermediate = !state.showIntermediate;
+        document.querySelectorAll(".saaty-btn.is-intermediate").forEach((b) => {
+          b.classList.toggle("hidden-int", !state.showIntermediate);
+        });
+        e.target.textContent = state.showIntermediate
+          ? "Hide intermediate values (show 9–7–5–3–1 only)"
+          : "Show intermediate scale values (8, 6, 4, 2)";
+      });
+
+      function renderWeightBars(containerId, items, weightsMap, labelFn) {
+        const el = document.getElementById(containerId);
+        el.innerHTML = items
+          .map((code) => {
+            const pct = (weightsMap[code] * 100).toFixed(2);
+            return `
+              <div class="weight-bar-row">
+                <span style="font-weight:700; color:var(--nu-navy);">${labelFn(code)}</span>
+                <div class="weight-bar-track"><div class="weight-bar-fill" style="width:${pct}%"></div></div>
+                <span style="font-weight:700; text-align:right;">${pct}%</span>
+              </div>
+            `;
+          })
+          .join("");
+      }
+
+      function updateClusterPanel(prefix, clusterItems, clusterPairs, pairMap) {
+        const answered = Object.keys(pairMap).length;
+        const badgeAns = document.getElementById(`${prefix}-answered-badge`);
+        if (badgeAns) badgeAns.textContent = `${answered} / ${clusterPairs.length} pairs answered`;
+
+        // Clear pair highlights first
+        clusterPairs.forEach(([a, b]) => {
+          const pk = `${a}_vs_${b}`;
+          document.getElementById(`pair-card-${pk}`)?.classList.remove("pair-flagged");
+          document.getElementById(`flag-badge-${pk}`)?.classList.add("hidden");
+        });
+
+        if (answered < clusterPairs.length) {
+          document.getElementById(`${prefix}-cr-panel`).className = "cr-panel";
+          document.getElementById(`${prefix}-cr-badge`).className = "badge badge-navy";
+          document.getElementById(`${prefix}-cr-badge`).textContent = `Pending (${answered} / ${clusterPairs.length})`;
+          document.getElementById(`${prefix}-coach-box`).classList.add("hidden");
+          return null;
+        }
+
+        const res = ahp.evaluateCluster(clusterItems, clusterPairs, pairMap);
+        const panel = document.getElementById(`${prefix}-cr-panel`);
+        const badge = document.getElementById(`${prefix}-cr-badge`);
+        const metricsText = document.getElementById(`${prefix}-cr-metrics-text`);
+        const coachBox = document.getElementById(`${prefix}-coach-box`);
+
+        metricsText.innerHTML = `&lambda;<sub>max</sub> = <strong>${res.lambdaMax.toFixed(4)}</strong> &bull; CI = <strong>${res.ci.toFixed(4)}</strong> &bull; RI<sub>4</sub> = 0.90 &bull; CR = <strong>${res.cr.toFixed(4)}</strong>`;
+
+        if (res.consistent) {
+          panel.className = "cr-panel cr-pass";
+          badge.className = "badge badge-pass";
+          badge.textContent = `Consistent: CR = ${res.cr.toFixed(4)} < 0.10`;
+          coachBox.classList.add("hidden");
+        } else {
+          panel.className = "cr-panel cr-fail";
+          badge.className = "badge badge-fail";
+          badge.textContent = `Inconsistent: CR = ${res.cr.toFixed(4)} >= 0.10`;
+          coachBox.classList.remove("hidden");
+          coachBox.innerHTML = `<strong>Consistency Coach:</strong> ${res.diagnosis.message}`;
+          if (res.diagnosis.worstPairKey) {
+            document.getElementById(`pair-card-${res.diagnosis.worstPairKey}`)?.classList.add("pair-flagged");
+            document.getElementById(`flag-badge-${res.diagnosis.worstPairKey}`)?.classList.remove("hidden");
+          }
+        }
+
+        renderWeightBars(`${prefix}-bars`, clusterItems, res.weightsMap, (c) => `${c} (${indByCode[c].name.split(" ")[0]})`);
+        return res;
+      }
+
+      function recalculateAHP() {
+        let macroRes = null;
+        if (Object.keys(state.macro).length === 1) {
+          macroRes = ahp.evaluateCluster(ahp.MACRO_CODES, ahp.MACRO_PAIRS, state.macro);
+          renderWeightBars("macro-bars", ahp.MACRO_CODES, macroRes.weightsMap, (c) =>
+            c === "NV" ? "Node Value (W_NV)" : "Place Value (W_PV)"
+          );
+        }
+
+        const nodeRes = updateClusterPanel("node", ahp.NV_CODES, ahp.NV_PAIRS, state.node);
+        const placeRes = updateClusterPanel("place", ahp.PV_CODES, ahp.PV_PAIRS, state.place);
+
+        const globalBadge = document.getElementById("global-status-badge");
+        if (macroRes && nodeRes && placeRes) {
+          const full = ahp.computeTwoAxisWeights(state.macro, state.node, state.place);
+          state.latestEvaluation = full;
+          const allCodes = [...ahp.NV_CODES, ...ahp.PV_CODES];
+          renderWeightBars("global-bars", allCodes, full.globalWeights, (c) => `${c}: ${indByCode[c].name.slice(0, 18)}`);
+          if (full.allConsistent) {
+            globalBadge.className = "badge badge-pass";
+            globalBadge.textContent = "All Clusters Consistent (CR < 0.10)";
+          } else {
+            globalBadge.className = "badge badge-warn";
+            globalBadge.textContent = "Review Flagged Cluster (CR >= 0.10)";
+          }
+        } else {
+          state.latestEvaluation = null;
+          globalBadge.className = "badge badge-navy";
+          const totalAnswered =
+            Object.keys(state.macro).length +
+            Object.keys(state.node).length +
+            Object.keys(state.place).length;
+          globalBadge.textContent = `${totalAnswered} / 13 Pairs Answered`;
+        }
+      }
+
+      // Consent Gate & Progress
+      document.getElementById("round2-form").addEventListener("change", (e) => {
+        const input = e.target;
+        if (input.type === "radio") {
+          document.querySelectorAll(`input[name="${input.name}"]`).forEach((r) => {
+            r.closest(".choice-item")?.classList.toggle("selected", r.checked);
+          });
+        }
+        if (input.name === "Consent_R2") {
+          const withdraw = input.value === "I wish to withdraw from Round 2.";
+          document.getElementById("r2-body").classList.toggle("hidden", withdraw);
+          document.getElementById("r2-withdraw-card").classList.toggle("hidden", !withdraw);
+          document.getElementById("err-r2-consent").classList.add("hidden");
+        }
+        if (input.id === "Expert_Code" && input.value) {
+          document.getElementById("err-r2-expcode").classList.add("hidden");
+        }
+        updateProgress();
+      });
+
+      function updateProgress() {
+        let answered = 0;
+        const total = 23; // ExpCode(1) + ConsentR2(1) + 8 Part A + 13 Part B
+        if (document.getElementById("Expert_Code").value) answered++;
+        if (document.querySelector('input[name="Consent_R2"]:checked')) answered++;
+        answered += Object.values(state.r2Ratings).filter((v) => v !== null).length;
+        answered += Object.keys(state.macro).length + Object.keys(state.node).length + Object.keys(state.place).length;
+        const pct = Math.round((answered / total) * 100);
+        document.getElementById("r2-progress-label").textContent =
+          `Completion Progress: ${answered} / ${total} required items answered (${pct}%)`;
+        document.getElementById("r2-progress-bar").style.width = `${pct}%`;
+      }
+
+      updateProgress();
+
+      // Validation & Payload Builder
+      let lastR2Payload = null;
+
+      function validateRound2() {
+        let firstErr = null;
+        const expCode = document.getElementById("Expert_Code").value;
+        const consent = document.querySelector('input[name="Consent_R2"]:checked')?.value || "";
+
+        document.getElementById("err-r2-expcode").classList.toggle("hidden", Boolean(expCode));
+        document.getElementById("err-r2-consent").classList.toggle("hidden", Boolean(consent));
+
+        if (!expCode) firstErr = firstErr || document.getElementById("group-r2-expcode");
+        if (!consent) firstErr = firstErr || document.getElementById("group-r2-consent");
+
+        if (consent === "I wish to withdraw from Round 2.") {
+          return { valid: false, withdrawn: true };
+        }
+
+        const missingPartA = Object.values(state.r2Ratings).some((v) => v === null);
+        document.getElementById("err-part-a").classList.toggle("hidden", !missingPartA);
+        if (missingPartA) firstErr = firstErr || document.getElementById("sec-part-a");
+
+        if (Object.keys(state.macro).length < 1) {
+          firstErr = firstErr || document.getElementById("sec-macro");
+        }
+        if (Object.keys(state.node).length < 6) {
+          firstErr = firstErr || document.getElementById("sec-node-ahp");
+        }
+        if (Object.keys(state.place).length < 6) {
+          firstErr = firstErr || document.getElementById("sec-place-ahp");
+        }
+
+        if (firstErr) {
+          firstErr.scrollIntoView({ behavior: "smooth", block: "center" });
+          return { valid: false, withdrawn: false };
+        }
+        return { valid: true, withdrawn: false };
+      }
+
+      function buildR2Payload() {
+        const evalRes = state.latestEvaluation || ahp.computeTwoAxisWeights(state.macro, state.node, state.place);
+        const notesParts = [];
+        cfg.INDICATORS.forEach((ind) => {
+          const kp = ind.code.replace("-", "_");
+          const txt = state.r2Notes[kp].trim();
+          if (txt) notesParts.push(`${ind.code}: ${txt}`);
+        });
+
+        const round6 = (n) => Number(n.toFixed(6));
+        const crNode = round6(evalRes.node.cr);
+        const crPlace = round6(evalRes.place.cr);
+        const crStatus = evalRes.allConsistent ? "PASS (CR < 0.10)" : "FLAG (CR >= 0.10)";
+
+        const payload = {
+          round: "round2",
+          Timestamp: new Date().toISOString(),
+          Expert_Code: document.getElementById("Expert_Code").value,
+          Consent: document.querySelector('input[name="Consent_R2"]:checked').value,
+          NV_C1_R2: state.r2Ratings.NV_C1,
+          NV_C2_R2: state.r2Ratings.NV_C2,
+          NV_C3_R2: state.r2Ratings.NV_C3,
+          NV_C4_R2: state.r2Ratings.NV_C4,
+          PV_C1_R2: state.r2Ratings.PV_C1,
+          PV_C2_R2: state.r2Ratings.PV_C2,
+          PV_C3_R2: state.r2Ratings.PV_C3,
+          PV_C4_R2: state.r2Ratings.PV_C4,
+          R2_Justification: notesParts.join(" | "),
+          AHP_MACRO_NV_PV: round6(state.macro["NV_vs_PV"]),
+          AHP_NV_C1_C2: round6(state.node["NV-C1_vs_NV-C2"]),
+          AHP_NV_C1_C3: round6(state.node["NV-C1_vs_NV-C3"]),
+          AHP_NV_C1_C4: round6(state.node["NV-C1_vs_NV-C4"]),
+          AHP_NV_C2_C3: round6(state.node["NV-C2_vs_NV-C3"]),
+          AHP_NV_C2_C4: round6(state.node["NV-C2_vs_NV-C4"]),
+          AHP_NV_C3_C4: round6(state.node["NV-C3_vs_NV-C4"]),
+          AHP_PV_C1_C2: round6(state.place["PV-C1_vs_PV-C2"]),
+          AHP_PV_C1_C3: round6(state.place["PV-C1_vs_PV-C3"]),
+          AHP_PV_C1_C4: round6(state.place["PV-C1_vs_PV-C4"]),
+          AHP_PV_C2_C3: round6(state.place["PV-C2_vs_PV-C3"]),
+          AHP_PV_C2_C4: round6(state.place["PV-C2_vs_PV-C4"]),
+          AHP_PV_C3_C4: round6(state.place["PV-C3_vs_PV-C4"]),
+          Client_CR_Node: crNode,
+          Client_CR_Place: crPlace,
+          Client_CR_Status: crStatus,
+          Design_Priorities: document.getElementById("Design_Priorities").value.trim(),
+        };
+
+        return { payload, evalRes };
+      }
+
+      function downloadBlob(filename, content, mimeType) {
+        const blob = new Blob([content], { type: mimeType });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }
+
+      function payloadToCsv(obj) {
+        const keys = Object.keys(obj);
+        const esc = (v) => {
+          const s = String(v ?? "");
+          return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+        };
+        return keys.map(esc).join(",") + "\r\n" + keys.map((k) => esc(obj[k])).join(",") + "\r\n";
+      }
+
+      function showR2Receipt(payload, evalRes, deliveryStatus) {
+        lastR2Payload = { ...payload, Global_Weights: evalRes.globalWeights };
+        document.getElementById("round2-form").classList.add("hidden");
+        const card = document.getElementById("r2-receipt-card");
+        card.classList.remove("hidden");
+
+        const badge = document.getElementById("r2-receipt-badge");
+        const statusEl = document.getElementById("r2-receipt-status");
+        if (deliveryStatus.synced) {
+          badge.className = "badge badge-pass";
+          badge.textContent = "Submitted to Live Sheet";
+          statusEl.className = "alert alert-success";
+          statusEl.innerHTML =
+            `<strong>Thank you!</strong> Round 2 stability ratings &amp; Saaty AHP weights for <code>${payload.Expert_Code}</code> were recorded at ` +
+            `<code>${payload.Timestamp}</code>.`;
+        } else {
+          badge.className = "badge badge-warn";
+          badge.textContent = "Saved Locally — Download Backup";
+          statusEl.className = "alert alert-warn";
+          statusEl.innerHTML =
+            `<strong>Local Receipt Generated (${deliveryStatus.reason}).</strong> ` +
+            `Please download your JSON or CSV backup below and send it to ` +
+            `<a href="mailto:giduquioje@students.national-u.edu.ph">giduquioje@students.national-u.edu.ph</a>.`;
+        }
+
+        const rows = cfg.INDICATORS.map((ind) => {
+          const kp = ind.code.replace("-", "_");
+          const gw = (evalRes.globalWeights[ind.code] * 100).toFixed(2);
+          return `<tr>
+            <td><strong>${ind.code}</strong>: ${ind.name}</td>
+            <td><strong>${payload[`${kp}_R2`]} / 5</strong></td>
+            <td>${gw}%</td>
+          </tr>`;
+        }).join("");
+
+        document.getElementById("r2-receipt-summary").innerHTML = `
+          <div class="alert alert-info" style="margin-bottom:0.85rem;">
+            <strong>Consistency Summary:</strong>
+            Macro CR = <code>0.0000</code> &bull;
+            Node CR = <code>${payload.Client_CR_Node.toFixed(4)}</code> &bull;
+            Place CR = <code>${payload.Client_CR_Place.toFixed(4)}</code> &bull;
+            Status: <strong>${payload.Client_CR_Status}</strong>
+          </div>
+          <div class="wsdot-table-wrap">
+            <table class="wsdot-table">
+              <thead><tr><th>Indicator</th><th>Round 2 Rating</th><th>Your Global AHP Weight</th></tr></thead>
+              <tbody>${rows}</tbody>
+            </table>
+          </div>
+        `;
+
+        card.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      document.getElementById("r2-dl-json").addEventListener("click", () => {
+        if (!lastR2Payload) return;
+        downloadBlob(
+          `Blumentritt_TOD_Round2_AHP_${lastR2Payload.Expert_Code}_${Date.now()}.json`,
+          JSON.stringify(lastR2Payload, null, 2),
+          "application/json"
+        );
+      });
+
+      document.getElementById("r2-dl-csv").addEventListener("click", () => {
+        if (!lastR2Payload) return;
+        const flat = { ...lastR2Payload };
+        delete flat.Global_Weights;
+        downloadBlob(
+          `Blumentritt_TOD_Round2_AHP_${lastR2Payload.Expert_Code}_${Date.now()}.csv`,
+          payloadToCsv(flat),
+          "text/csv;charset=utf-8"
+        );
+      });
+
+      async function transmitRound2() {
+        const { payload, evalRes } = buildR2Payload();
+        const btn = document.getElementById("r2-submit-btn");
+        btn.disabled = true;
+        btn.textContent = "Submitting...";
+
+        if (cfg.IS_PLACEHOLDER_ENDPOINT) {
+          showR2Receipt(payload, evalRes, { synced: false, reason: "Endpoint placeholder in config.js" });
+          return;
+        }
+
+        try {
+          const resp = await fetch(cfg.APPS_SCRIPT_WEBAPP_URL, {
+            method: "POST",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(payload),
+          });
+          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+          const data = await resp.json().catch(() => ({ ok: true }));
+          if (data && data.ok === false) throw new Error(data.error || "Apps Script returned error");
+          showR2Receipt(payload, evalRes, { synced: true });
+        } catch (err) {
+          showR2Receipt(payload, evalRes, { synced: false, reason: `Network/endpoint unavailable: ${err.message}` });
+        } finally {
+          btn.disabled = false;
+          btn.textContent = "Submit Round 2 & AHP Weights";
+        }
+      }
+
+      document.getElementById("r2-review-inconsistent-btn").addEventListener("click", () => {
+        const flagged = document.querySelector(".ahp-pair-card.pair-flagged");
+        if (flagged) flagged.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+
+      document.getElementById("r2-force-submit-btn").addEventListener("click", () => {
+        document.getElementById("r2-cr-confirm-box").classList.add("hidden");
+        transmitRound2();
+      });
+
+      document.getElementById("round2-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const errBox = document.getElementById("r2-submit-error");
+        const confirmBox = document.getElementById("r2-cr-confirm-box");
+        errBox.classList.add("hidden");
+        confirmBox.classList.add("hidden");
+
+        const check = validateRound2();
+        if (!check.valid) {
+          if (!check.withdrawn) {
+            errBox.textContent = "Please complete all required fields: Expert Code, RA 10173 confirmation, all 8 Part A ratings, and all 13 AHP pairwise comparisons.";
+            errBox.classList.remove("hidden");
+          }
+          return;
+        }
+
+        const evalRes = state.latestEvaluation || ahp.computeTwoAxisWeights(state.macro, state.node, state.place);
+        if (!evalRes.allConsistent) {
+          const msgs = [];
+          if (!evalRes.node.consistent) msgs.push(`Node Value CR = ${evalRes.node.cr.toFixed(4)} (>= 0.10)`);
+          if (!evalRes.place.consistent) msgs.push(`Place Value CR = ${evalRes.place.cr.toFixed(4)} (>= 0.10)`);
+          document.getElementById("r2-cr-confirm-text").textContent =
+            `${msgs.join(" and ")}. Under Saaty AHP methodology, responses with CR >= 0.10 are flagged before group geometric-mean aggregation. Would you like to adjust the highlighted pair(s) first?`;
+          confirmBox.classList.remove("hidden");
+          confirmBox.scrollIntoView({ behavior: "smooth", block: "center" });
+          return;
+        }
+
+        transmitRound2();
+      });
+    })();
+  </script>
+</body>
+</html>
