@@ -3,44 +3,81 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Round 1 Delphi Survey | Blumentritt TOD Suitability</title>
+  <title>Round 1 Survey: Criteria &amp; Cutoffs | Blumentritt TOD Catchment</title>
+  <link rel="icon" type="image/png" href="assets/nu-manila-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="nu-header">
+  <header class="nu-header hero-r1">
     <div class="nu-header-inner">
       <div class="nu-brand">
-        <div class="nu-crest" aria-hidden="true">
-          <svg width="38" height="38" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M32 6L54 14V31C54 44.5 44.6 54.4 32 58C19.4 54.4 10 44.5 10 31V14L32 6Z" fill="#122542" stroke="#C59B27" stroke-width="3.5"/>
-            <path d="M22 42V22H27.5L36.5 34.5V22H42V42H36.5L27.5 29.5V42H22Z" fill="#C59B27"/>
-          </svg>
+        <div class="nu-crest">
+          <img src="assets/nu-manila-logo.png" alt="National University – Manila Logo" class="nu-logo-img" />
         </div>
         <div>
           <div class="nu-brand-kicker">National University – Manila &bull; CAPSB &bull; BS Architecture (ADSGN9AS)</div>
-          <h1>Round 1 Delphi Survey: Indicator Relevance &amp; 3–1–0 Threshold Screening</h1>
+          <h1>Round 1: Candidate Criteria &amp; 3–1–0 Block Cutoff Review</h1>
           <div class="nu-brand-meta">
-            Student: <strong>Jonas Jeff Eta Giduquio</strong> (2022-104446) &bull;
-            Adviser: <strong>Ar. JemnerEy B. Co, UAP, RMP, SO2, MMEnP</strong>
+            Researcher: <strong>Jonas Jeff Eta Giduquio</strong> (2022-104446) &bull;
+            Adviser: <strong>Ar. Jemnerey B. Co, UAP, RMP, SO2, MMEnP</strong>
           </div>
         </div>
       </div>
       <nav class="nu-header-nav" aria-label="Survey Navigation">
         <a class="nav-pill" id="nav-hub" href="index.html">Study Hub</a>
-        <a class="nav-pill active" href="round1.html">Round 1 (Delphi)</a>
-        <a class="nav-pill" id="nav-r2" href="round2.html">Round 2 (Stability &amp; AHP)</a>
+        <a class="nav-pill active" href="round1.html">Round 1 (Review)</a>
+        <a class="nav-pill" id="nav-r2" href="round2.html">Round 2 (Weights)</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
     <div class="card" style="padding:0.9rem 1.25rem;">
-      <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.86rem; font-weight:700; color:var(--nu-navy);">
-        <span id="r1-progress-label">Completion Progress: 0 / 22 required items answered</span>
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; font-size:0.86rem; font-weight:700; color:var(--nu-navy);">
+        <span id="r1-progress-label">Completion Progress: 0 / 25 required items answered</span>
         <span class="badge badge-gold">Node Value + Place Value Only</span>
       </div>
       <div class="progress-wrap"><div class="progress-fill" id="r1-progress-bar"></div></div>
     </div>
+
+    <details class="card context-brief" open>
+      <summary>
+        <span>Blumentritt Study Context &amp; Round 1 Answering Guide (Read First)</span>
+        <span class="context-toggle-hint">Show / Hide Brief</span>
+      </summary>
+      <div class="context-brief-body">
+        <p style="margin-top:0; font-size:0.92rem;">
+          <strong>Study Title:</strong> Spatial Multi-Criteria Evaluation of Transit-Oriented Development Suitability Within the NSCR–LRT-1 Blumentritt Catchment Across Tondo and Santa Cruz, Manila.
+        </p>
+        <div class="grid-2">
+          <div class="rationale-box node-card">
+            <h3>What Is Happening in Blumentritt</h3>
+            <p>
+              Pairing the existing <strong>LRT-1 Blumentritt Station</strong> with the new elevated <strong>4-storey NSCR station</strong>
+              and a <strong>50 m pedestrian skybridge</strong> makes this crossing one of Manila's busiest future rail hubs—yet dense streets across
+              <strong>Eastern Tondo (25 blocks)</strong> and <strong>Santa Cruz (27 blocks)</strong> face narrow sidewalks, missing PWD links, scarce open space, and monsoon flooding.
+            </p>
+          </div>
+          <div class="rationale-box place-card">
+            <h3>Why 200 m &times; 200 m Blocks &amp; 3–1–0 Scoring</h3>
+            <p>
+              The <strong>800 m walking zone</strong> is divided into <strong>52 micro-scale 200 m &times; 200 m blocks</strong> so local street bottlenecks are never hidden inside broad district averages. Each block receives a simple <strong>3</strong> (Optimal), <strong>1</strong> (Needs Upgrade), or <strong>0</strong> (Severe Deficit) score per criterion.
+            </p>
+          </div>
+        </div>
+        <div class="context-guide-box">
+          <strong>How to Guide Your Round 1 Answers:</strong>
+          <ul style="margin:0.3rem 0 0; padding-left:1.2rem;">
+            <li><strong>1. Relevance (1–5):</strong> Rate how essential each physical criterion is for judging whether a Blumentritt block is ready for walkable TOD.</li>
+            <li><strong>2. Cutoff Reality Check (3–1–0):</strong> Tell us if the proposed distance, width, mix, or flood cutoffs fit real Manila street conditions—or suggest a better cutoff in the optional note.</li>
+            <li><strong>3. Safety Safeguards:</strong> Confirm whether impassable sidewalks (&lt; 1.20 m) and knee-deep floods (&ge; 0.50 m over &gt; 25% of streets) should automatically flag a block as unsafe regardless of rail proximity.</li>
+          </ul>
+        </div>
+      </div>
+    </details>
 
     <form id="round1-form" novalidate>
       <!-- SECTION 1: RA 10173 INFORMED CONSENT GATE -->
@@ -273,7 +310,7 @@
 
   <footer class="footer">
     National University – Manila &bull; College of Architecture, Planning, and Sustainable Built Environment &bull;
-    Republic Act No. 10173 Compliant &bull; Blumentritt Interchange TOD Suitability Study
+    Republic Act No. 10173 Compliant &bull; Blumentritt Catchment TOD Suitability Study
   </footer>
 
   <script src="config.js"></script>
@@ -396,7 +433,7 @@
         state.indicators[keyPrefix] = { rel: null, thresh: null };
 
         const card = document.createElement("div");
-        card.className = "indicator-card";
+        card.className = `indicator-card axis-${ind.axisShort.toLowerCase()}`;
         card.id = `card-${keyPrefix}`;
 
         const vetoBadge = ind.veto
@@ -412,11 +449,11 @@
             </div>
           </div>
           <p style="margin:0.3rem 0; font-size:0.91rem;">
-            <strong>Blumentritt Meaning:</strong> ${ind.plainMeaning}
-            <span style="color:var(--text-muted);"><em>Example:</em> ${ind.blumentrittExample}</span>
+            <strong>What It Measures at Blumentritt:</strong> ${ind.plainMeaning}
+            <span style="color:var(--text-muted);"><em>Site Example:</em> ${ind.blumentrittExample}</span>
           </p>
           <div class="threshold-box">
-            <strong>Proposed Mogul (2019) 3–1–0 Thresholds:</strong> ${ind.thresholdsText}
+            <strong>Proposed 3–1–0 Cutoffs (3 = Optimal, 1 = Needs Upgrade, 0 = Severe Deficit):</strong> ${ind.thresholdsText}
           </div>
 
           <div class="form-group">
@@ -642,7 +679,7 @@
 
         if (deliveryStatus.synced) {
           badge.className = "badge badge-pass";
-          badge.textContent = "Submitted to Live Sheet";
+          badge.textContent = "Response Recorded";
           statusEl.className = "alert alert-success";
           statusEl.innerHTML =
             `<strong>Thank you!</strong> Your Round 1 evaluation for code <code>${payload.Expert_Code}</code> was recorded at ` +

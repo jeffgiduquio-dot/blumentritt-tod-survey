@@ -3,44 +3,80 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Round 2 Delphi Stability &amp; AHP | Blumentritt TOD Suitability</title>
+  <title>Round 2 Consensus &amp; Priority Weights | Blumentritt TOD Catchment</title>
+  <link rel="icon" type="image/png" href="assets/nu-manila-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="nu-header">
+  <header class="nu-header hero-r2">
     <div class="nu-header-inner">
       <div class="nu-brand">
-        <div class="nu-crest" aria-hidden="true">
-          <svg width="38" height="38" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M32 6L54 14V31C54 44.5 44.6 54.4 32 58C19.4 54.4 10 44.5 10 31V14L32 6Z" fill="#122542" stroke="#C59B27" stroke-width="3.5"/>
-            <path d="M22 42V22H27.5L36.5 34.5V22H42V42H36.5L27.5 29.5V42H22Z" fill="#C59B27"/>
-          </svg>
+        <div class="nu-crest">
+          <img src="assets/nu-manila-logo.png" alt="National University – Manila Logo" class="nu-logo-img" />
         </div>
         <div>
           <div class="nu-brand-kicker">National University – Manila &bull; CAPSB &bull; BS Architecture (ADSGN9AS)</div>
-          <h1>Round 2: Delphi Consensus Stability &amp; Interactive Saaty 1–9 AHP</h1>
+          <h1>Round 2: Group Consensus Check &amp; Priority Weighting</h1>
           <div class="nu-brand-meta">
-            Student: <strong>Jonas Jeff Eta Giduquio</strong> (2022-104446) &bull;
-            Adviser: <strong>Ar. JemnerEy B. Co, UAP, RMP, SO2, MMEnP</strong>
+            Researcher: <strong>Jonas Jeff Eta Giduquio</strong> (2022-104446) &bull;
+            Adviser: <strong>Ar. Jemnerey B. Co, UAP, RMP, SO2, MMEnP</strong>
           </div>
         </div>
       </div>
       <nav class="nu-header-nav" aria-label="Survey Navigation">
         <a class="nav-pill" id="nav-hub" href="index.html">Study Hub</a>
-        <a class="nav-pill" id="nav-r1" href="round1.html">Round 1 (Delphi)</a>
-        <a class="nav-pill active" href="round2.html">Round 2 (Stability &amp; AHP)</a>
+        <a class="nav-pill" id="nav-r1" href="round1.html">Round 1 (Review)</a>
+        <a class="nav-pill active" href="round2.html">Round 2 (Weights)</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
     <div class="card" style="padding:0.9rem 1.25rem;">
-      <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.86rem; font-weight:700; color:var(--nu-navy);">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; font-size:0.86rem; font-weight:700; color:var(--nu-navy);">
         <span id="r2-progress-label">Completion Progress: 0 / 23 required items answered</span>
-        <span class="badge badge-gold">Node Value + Place Value Only (13 AHP Pairs)</span>
+        <span class="badge badge-gold">Node Value + Place Value Only (13 Comparisons)</span>
       </div>
       <div class="progress-wrap"><div class="progress-fill" id="r2-progress-bar"></div></div>
     </div>
+
+    <details class="card context-brief" open>
+      <summary>
+        <span>Blumentritt Study Context &amp; Round 2 Weighting Guide (Read First)</span>
+        <span class="context-toggle-hint">Show / Hide Brief</span>
+      </summary>
+      <div class="context-brief-body">
+        <p style="margin-top:0; font-size:0.92rem;">
+          <strong>Study Title:</strong> Spatial Multi-Criteria Evaluation of Transit-Oriented Development Suitability Within the NSCR–LRT-1 Blumentritt Catchment Across Tondo and Santa Cruz, Manila.
+        </p>
+        <div class="grid-2">
+          <div class="rationale-box node-card">
+            <h3>The Blumentritt Setting</h3>
+            <p>
+              With the <strong>4-storey NSCR elevated station</strong> and <strong>50 m skybridge</strong> connecting to <strong>LRT-1 Blumentritt</strong>,
+              this thesis evaluates <strong>52 micro-scale blocks (200 m &times; 200 m)</strong> inside an <strong>800 m walking zone</strong> across Eastern Tondo (25 blocks) and Santa Cruz (27 blocks).
+            </p>
+          </div>
+          <div class="rationale-box place-card">
+            <h3>What Round 2 Computes</h3>
+            <p>
+              Round 2 confirms panel stability on our <strong>8 Node &amp; Place criteria</strong> and asks you to decide their relative importance weights for Blumentritt's composite <strong>TOD Suitability Index</strong>.
+            </p>
+          </div>
+        </div>
+        <div class="context-guide-box">
+          <strong>How to Answer Round 2 Easily:</strong>
+          <ul style="margin:0.3rem 0 0; padding-left:1.2rem;">
+            <li><strong>Part A (Review &amp; Confirm):</strong> Check the anonymous Round 1 panel scores beside each criterion, then confirm or adjust your 1–5 rating.</li>
+            <li><strong>Part B (13 Side-by-Side Comparisons):</strong> For each pair, ask: <em>"For a typical block within 400–800 m of Blumentritt stations, which factor is more critical for safe, walkable TOD?"</em> Click <strong>1</strong> if equal, or <strong>3 / 5 / 7 / 9</strong> toward whichever side matters more.</li>
+            <li><strong>Built-in Consistency Check:</strong> A live badge ensures your pairwise logic stays consistent (<code>CR &lt; 0.10</code>) and highlights any pair to double-check before you submit.</li>
+          </ul>
+        </div>
+      </div>
+    </details>
 
     <form id="round2-form" novalidate>
       <!-- SECTION 1: PANELIST CODE & RA 10173 CONFIRMATION -->
@@ -91,23 +127,22 @@
         <!-- PART A: DELPHI CONSENSUS STABILITY -->
         <section class="card card-accent" id="sec-part-a">
           <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
-            <span class="step-chip">Part A &bull; Delphi Consensus Stability (IRA<sub>j</sub> &ge; 0.40)</span>
+            <span class="step-chip">Part A &bull; Group Summary Check (Round 2 Stability)</span>
             <span class="badge badge-navy" id="r1-fetch-badge">Loading Round 1 Summary...</span>
           </div>
-          <h2 class="section-title" style="margin-top:0.45rem;">Review Anonymous Round 1 Summary &amp; Confirm/Refine Ratings</h2>
+          <h2 class="section-title" style="margin-top:0.45rem;">Review Anonymous Round 1 Panel Results &amp; Confirm/Refine Ratings</h2>
           <p class="section-subtitle">
-            Review the anonymous Round 1 panel statistics alongside each indicator (WSDOT 925.1 side-by-side layout), then select your confirmed or revised
-            Round 2 rating (<code>1 = Completely Irrelevant</code> to <code>5 = Critically Essential</code>). If you revise your rating or sit outside the Round 1 IQR,
-            please add a brief 1-line rationale.
+            Review how the whole expert panel rated each criterion in Round 1 (average, midpoint, and spread), then confirm or refine your own
+            Round 2 rating (<code>1 = Not Essential</code> to <code>5 = Critically Essential</code>). If you change your mind or differ from the group range, add a short 1-line note.
           </p>
 
           <div class="wsdot-table-wrap">
             <table class="wsdot-table">
               <thead>
                 <tr>
-                  <th style="min-width:230px;">Indicator &amp; Mogul 3–1–0 Thresholds</th>
-                  <th style="min-width:210px;">Anonymous Round 1 Panel Stats</th>
-                  <th style="min-width:270px;">Your Round 2 Rating (1–5) &amp; Rationale</th>
+                  <th style="min-width:230px;">Criterion &amp; 3–1–0 Block Cutoffs</th>
+                  <th style="min-width:210px;">Anonymous Round 1 Group Stats</th>
+                  <th style="min-width:270px;">Your Round 2 Rating (1–5) &amp; Note</th>
                 </tr>
               </thead>
               <tbody id="wsdot-tbody"></tbody>
@@ -155,7 +190,7 @@
           </div>
           <h2 class="section-title" style="margin-top:0.45rem;">Node Value vs. Place Value</h2>
           <p class="section-subtitle">
-            At the NSCR–LRT-1 Blumentritt Interchange, which dimension should carry greater weight in the composite TOD Suitability Index (TSI<sub>i</sub>)?
+            Across the NSCR–LRT-1 Blumentritt Catchment (Tondo and Santa Cruz), which broad dimension should carry more weight in the composite TOD Suitability Index (TSI<sub>i</sub>)?
           </p>
 
           <div id="macro-pairs-container"></div>
@@ -810,7 +845,7 @@
         const statusEl = document.getElementById("r2-receipt-status");
         if (deliveryStatus.synced) {
           badge.className = "badge badge-pass";
-          badge.textContent = "Submitted to Live Sheet";
+          badge.textContent = "Response Recorded";
           statusEl.className = "alert alert-success";
           statusEl.innerHTML =
             `<strong>Thank you!</strong> Round 2 stability ratings &amp; Saaty AHP weights for <code>${payload.Expert_Code}</code> were recorded at ` +
