@@ -2,7 +2,7 @@
 
 **Institution:** National University – Manila, College of Architecture, Planning, and Sustainable Built Environment (BS Architecture — `ADSGN9AS`)  
 **Student Researcher:** Jonas Jeff Eta Giduquio (Student No. `2022-104446`, `giduquioje@students.national-u.edu.ph`)  
-**Thesis Adviser:** Ar. JemnerEy B. Co, UAP, RMP, SO2, MMEnP  
+**Thesis Adviser:** Ar. Jemnerey B. Co, UAP, RMP, SO2, MMEnP  
 **Target Submission:** March 2027  
 
 ---
@@ -13,7 +13,7 @@ This static web application hosts the two-round expert instrument for:
 > *"Spatial Multi-Criteria Evaluation of Transit-Oriented Development Suitability Within the NSCR–LRT-1 Blumentritt Catchment Across Tondo and Santa Cruz, Manila"*
 
 - **Catchment & Grid:** 400 m core (~50.27 ha) and 800 m walking catchment (~201.06 ha) partitioned into `n = 52` uniform `200 m × 200 m` blocks (`PRS92 / EPSG:3123`) across Eastern Tondo District II (`n1 = 25`) and Santa Cruz District III (`n2 = 27`).
-- **Strict Scope (Node Value + Place Value ONLY):** Evaluates **8 physical-spatial indicators** (`NV-C1`–`NV-C4` and `PV-C1`–`PV-C4`) using Mogul (2019) calibrated `3–1–0` thresholds, an automatic **Access Veto** (`NV-C3 < 1.20 m = 0`), and an automatic **Safety Veto** (`PV-C4 > 25.0% flooded ≥ 0.50 m = 0`). **Market Potential items are strictly excluded.**
+- **Physical Built-Environment Scope (Node Value + Place Value):** Evaluates **8 observable physical-spatial indicators** (`NV-C1`–`NV-C4` and `PV-C1`–`PV-C4`) using calibrated `3–1–0` block thresholds, an automatic **Access Veto** (`NV-C3 < 1.20 m = 0`), and an automatic **Safety Veto** (`PV-C4 > 25.0% flooded ≥ 0.50 m = 0`).
 - **RA 10173 Compliance:** Built-in Republic Act No. 10173 (Philippine Data Privacy Act of 2012) informed consent gate, anonymous panelist coding (`EXP-01`–`EXP-15`), zero public PII exposure, and post-defense disposal disclosures.
 
 ---
@@ -27,7 +27,7 @@ This static web application hosts the two-round expert instrument for:
 | `round2.html` | Round 2 Delphi stability (`IRA_j >= 0.40`) side-by-side WSDOT 925.1 table (`?action=r1_stats`) + interactive 13-pair Saaty `1–9` AHP (`Macro`, `Node`, `Place`) with live `CR < 0.10` coach + JSON/CSV backup. |
 | `ahp-engine.js` | Pure-JS Saaty AHP principal eigenvector & Perron-Frobenius `lambda_max` solver (`RI_4 = 0.90`, `CR < 0.10`), inconsistency triad/pair coach, and Delphi stats matching `delphi_ahp_calculator.py`. |
 | `config.js` | Study metadata, 8 indicator definitions, and Apps Script Web App URL with `?endpoint=<URL>` query parameter override. |
-| `styles.css` | Mobile-responsive NU Navy (`#1B365D`) & NU Gold (`#C59B27`) academic theme with print-friendly receipts. |
+| `styles.css` | Precision NU Manila Obsidian-Navy (`#0B0F24`), Royal Blue (`#353F96`), Gold (`#C9A936`), and Clinical White (`#FFFFFF`) design system (`Inter` + `JetBrains Mono`) with print-friendly receipts. |
 | `Code.gs` | Google Apps Script bridge (`doPost` + `doGet?action=r1_stats`) connected to the private Google Sheet (`Blumentritt_TOD_Delphi_AHP_Live_Dashboard`). |
 | `SETUP_GUIDE.md` | Step-by-step deployment guide for Google Apps Script, GitHub Pages, and QR code regeneration. |
 

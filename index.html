@@ -7,11 +7,11 @@
   <link rel="icon" type="image/png" href="assets/nu-manila-logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-  <header class="site-nav">
+<body data-theme="light">
+  <header class="site-nav nav-over-dark" id="site-nav">
     <div class="site-nav-inner">
       <a href="index.html" class="site-brand">
         <img src="assets/nu-manila-logo.png" alt="National University – Manila" class="site-brand-logo" />
@@ -35,7 +35,7 @@
     <div class="nav-progress-track" aria-hidden="true"><div class="nav-progress-fill" id="hub-scroll-fill"></div></div>
   </header>
 
-  <aside class="section-rail no-print" aria-label="Section Navigation">
+  <aside class="section-rail on-dark no-print" id="hub-section-rail" aria-label="Section Navigation">
     <a class="rail-node is-active" href="#overview" data-section="overview">
       <span class="rail-label">01 Overview</span>
       <span class="rail-tick" aria-hidden="true"></span>
@@ -58,7 +58,7 @@
     </a>
   </aside>
 
-  <div class="hub-arrow-dock no-print" role="navigation" aria-label="Section Step Controls">
+  <div class="hub-arrow-dock on-dark no-print" id="hub-arrow-dock" role="navigation" aria-label="Section Step Controls">
     <button type="button" class="hub-arrow-btn btn-arrow-up" id="hub-prev-btn" aria-label="Previous section or back to top" title="Previous section" disabled>
       <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10L8 5.5L12.5 10"/></svg>
     </button>
@@ -69,25 +69,26 @@
   </div>
 
   <main>
-    <!-- 50/50 Split Architectural Hero -->
-    <section class="split-hero" aria-label="Study Introduction">
-      <div class="split-hero-copy">
-        <div class="split-hero-copy-inner">
+    <!-- Full-Bleed Cinematic Hero (Obsidian-Navy) -->
+    <section class="cinematic-hero" id="hero" data-theme="dark" aria-label="Study Introduction">
+      <img class="cinematic-hero-bg" src="assets/bg-blumentritt-lrt1.jpg" alt="Elevated LRT-1 Blumentritt Station along Rizal Avenue between Tondo and Santa Cruz, Manila" />
+      <div class="cinematic-hero-inner">
+        <div class="cinematic-hero-copy">
+          <div class="hero-eyebrow">NSCR–LRT-1 BLUMENTRITT CATCHMENT &middot; MANILA</div>
           <h1>Blumentritt Catchment TOD Suitability Study</h1>
-          <div class="hero-rule" aria-hidden="true"></div>
-          <p class="split-hero-subtitle">
+          <p class="cinematic-hero-subtitle">
             Spatial Multi-Criteria Evaluation of Transit-Oriented Development Suitability Within the NSCR–LRT-1 Blumentritt Catchment Across Tondo and Santa Cruz, Manila
           </p>
-          <div class="split-hero-meta">
+          <div class="cinematic-hero-meta">
             BS Architecture Thesis (ADSGN9AS) &middot; College of Architecture, Planning, and Sustainable Built Environment<br />
             Researcher: Jonas Jeff Eta Giduquio (2022-104446) &middot; Adviser: Ar. Jemnerey B. Co, UAP, RMP, SO2, MMEnP
           </div>
-          <div class="split-hero-actions">
-            <a class="hero-btn-rect btn-arrow-next" href="#participate">
+          <div class="cinematic-hero-actions">
+            <a class="pill-cta-light btn-arrow-next" href="#participate">
               <span>Go to Questionnaires</span>
               <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8h9"/><path d="M8.5 4l4 4-4 4"/></svg>
             </a>
-            <a class="hero-link-quiet btn-arrow-down" href="#overview">
+            <a class="hero-link-underlined btn-arrow-down" href="#overview">
               <span>Explore the Study</span>
               <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6L8 10.5L12.5 6"/></svg>
             </a>
@@ -95,21 +96,38 @@
         </div>
       </div>
 
-      <div class="split-hero-media">
-        <img src="assets/bg-blumentritt-lrt1.jpg" alt="Elevated LRT-1 Blumentritt Station along Rizal Avenue between Tondo and Santa Cruz, Manila" />
-        <div class="split-hero-caption">
-          LRT-1 Blumentritt Station on Rizal Avenue, anchoring daily pedestrian and jeepney movement between Eastern Tondo and Santa Cruz.
+      <div class="hero-telemetry-strip" aria-label="Catchment Technical Specifications">
+        <div class="hero-telemetry-inner">
+          <div class="hero-telemetry-item">
+            <span class="hero-telemetry-label">Walking Radius</span>
+            <span class="hero-telemetry-val">400m / 800m Catchment</span>
+          </div>
+          <div class="hero-telemetry-item">
+            <span class="hero-telemetry-label">Spatial Resolution</span>
+            <span class="hero-telemetry-val">52 Grid Blocks (200m &times; 200m)</span>
+          </div>
+          <div class="hero-telemetry-item">
+            <span class="hero-telemetry-label">Built-Environment Scope</span>
+            <span class="hero-telemetry-val">8 Node + Place Criteria</span>
+          </div>
+          <div class="hero-telemetry-item">
+            <span class="hero-telemetry-label">Expert Validation</span>
+            <span class="hero-telemetry-val">2-Round Delphi &amp; AHP</span>
+          </div>
         </div>
       </div>
+      <div id="hero-sentinel" aria-hidden="true" style="position:absolute; bottom:0; left:0; width:100%; height:1px; pointer-events:none;"></div>
     </section>
 
-    <!-- 01 / Why Blumentritt (Warm Limestone) -->
-    <section class="band band-limestone" id="overview">
+    <!-- 01 / Why Blumentritt (Clinical White) -->
+    <section class="band band-white" id="overview" data-theme="light">
       <div class="band-inner">
-        <div class="editorial-split">
-          <div class="section-index">01 / Why Blumentritt</div>
-          <div class="editorial-prose">
+        <div class="nl-split">
+          <div class="nl-split-left">
+            <div class="section-index">01 / Why Blumentritt</div>
             <h2>Stations alone do not build a walkable neighborhood</h2>
+          </div>
+          <div class="nl-split-right">
             <p>
               Pairing the existing LRT-1 Blumentritt Station on Rizal Avenue with the new four-storey elevated North–South Commuter Railway station and a 50 m pedestrian skybridge will transform this historic rail, jeepney, and public market crossing into a major dual-rail hub linking central Manila to Bulacan and Laguna.
             </p>
@@ -122,38 +140,40 @@
           </div>
         </div>
 
-        <div class="stat-strip" aria-label="Catchment Key Figures">
-          <div class="stat-col">
-            <div class="stat-label">Walking Radius</div>
-            <div class="stat-num">400 m / 800 m</div>
-            <p class="stat-desc">Five-minute core (~50 ha) and ten-minute catchment (~201 ha) centered on the dual-rail crossing.</p>
+        <div class="nl-spec-grid" aria-label="Catchment Key Figures">
+          <div class="nl-spec-col">
+            <div class="nl-spec-label">Walking Radius</div>
+            <div class="nl-spec-num">400 m / 800 m</div>
+            <p class="nl-spec-desc">Five-minute core (~50 ha) and ten-minute catchment (~201 ha) centered on the dual-rail crossing.</p>
           </div>
-          <div class="stat-col">
-            <div class="stat-label">Micro-Scale Grid</div>
-            <div class="stat-num">52 Blocks</div>
-            <p class="stat-desc">Uniform 200 m &times; 200 m squares calibrated for street-by-street physical fieldwork.</p>
+          <div class="nl-spec-col">
+            <div class="nl-spec-label">Micro-Scale Grid</div>
+            <div class="nl-spec-num">52 Blocks</div>
+            <p class="nl-spec-desc">Uniform 200 m &times; 200 m squares calibrated for street-by-street physical fieldwork.</p>
           </div>
-          <div class="stat-col">
-            <div class="stat-label">Manila Coverage</div>
-            <div class="stat-num">25 vs 27</div>
-            <p class="stat-desc">Eastern Tondo District II (25 blocks) and Santa Cruz District III (27 blocks).</p>
+          <div class="nl-spec-col">
+            <div class="nl-spec-label">Manila Coverage</div>
+            <div class="nl-spec-num">25 vs 27</div>
+            <p class="nl-spec-desc">Eastern Tondo District II (25 blocks) and Santa Cruz District III (27 blocks).</p>
           </div>
-          <div class="stat-col">
-            <div class="stat-label">Physical Scope</div>
-            <div class="stat-num">8 Criteria</div>
-            <p class="stat-desc">Four Node Value and four Place Value built-environment indicators, plus safety safeguards.</p>
+          <div class="nl-spec-col">
+            <div class="nl-spec-label">Physical Scope</div>
+            <div class="nl-spec-num">8 Criteria</div>
+            <p class="nl-spec-desc">Four Node Value and four Place Value built-environment indicators, plus safety safeguards.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 02 / The Site (Pure White) -->
-    <section class="band band-white" id="the-site">
+    <!-- 02 / The Site (Obsidian-Navy) -->
+    <section class="band band-obsidian" id="the-site" data-theme="dark">
       <div class="band-inner">
-        <div class="editorial-split">
-          <div class="section-index">02 / The Site</div>
-          <div class="editorial-prose">
+        <div class="nl-split">
+          <div class="nl-split-left">
+            <div class="section-index">02 / The Site</div>
             <h2>Where elevated rail meets dense Manila streets</h2>
+          </div>
+          <div class="nl-split-right">
             <p>
               Within a ten-minute walk of Blumentritt, major regional transit infrastructure meets tightly packed residential alleys, public market frontages, feeder jeepney terminals, and low-lying estero drainage corridors.
             </p>
@@ -188,13 +208,18 @@
       </div>
     </section>
 
-    <!-- 03 / Micro-Scale Method (Soft Periwinkle Mist) -->
-    <section class="band band-mist" id="method">
+    <!-- 03 / Micro-Scale Method (Clinical White) -->
+    <section class="band band-white" id="method" data-theme="light">
       <div class="band-inner">
-        <div class="editorial-split">
-          <div class="section-index">03 / Micro-Scale Method</div>
-          <div class="editorial-prose">
+        <div class="nl-split">
+          <div class="nl-split-left">
+            <div class="section-index">03 / Micro-Scale Method</div>
             <h2>Reading the catchment at a human block scale</h2>
+          </div>
+          <div class="nl-split-right">
+            <p>
+              Instead of grading all of Tondo or Santa Cruz with one broad district average, the 800 m walking catchment is divided into 52 uniform 200 m &times; 200 m blocks—roughly the span of a two-to-three-minute walk. This micro-scale grid reveals localized street bottlenecks such as vendor-narrowed market paths, severed vertical transfers, or knee-deep flood pockets block by block.
+            </p>
           </div>
         </div>
 
@@ -206,12 +231,9 @@
             </figcaption>
           </figure>
 
-          <div class="editorial-prose">
+          <div class="method-body">
             <p>
-              Instead of grading all of Tondo or Santa Cruz with one broad district average, the 800 m walking catchment is divided into 52 uniform 200 m &times; 200 m blocks—roughly the span of a two-to-three-minute walk. This micro-scale grid reveals localized street bottlenecks such as vendor-narrowed market paths, severed vertical transfers, or knee-deep flood pockets block by block.
-            </p>
-            <p>
-              To remain strictly observable during hands-on architectural fieldwork, this thesis evaluates physical built-environment criteria only. Real estate pricing and market land-value variables are reserved for future multidisciplinary studies outside this scope.
+              To remain strictly observable during hands-on Manila fieldwork, this thesis evaluates physical street and environmental suitability across two dimensions only: Node Value—how smoothly commuters access and transfer through the rail crossing—and Place Value—how diverse, active, open, and flood-resilient surrounding neighborhood streets perform.
             </p>
 
             <div class="rubric-ledger" aria-label="3-1-0 Block Scoring Scale">
@@ -249,13 +271,15 @@
       </div>
     </section>
 
-    <!-- 04 / Eight Criteria (Pure White) -->
-    <section class="band band-white" id="criteria">
+    <!-- 04 / Eight Criteria (Obsidian-Navy) -->
+    <section class="band band-obsidian" id="criteria" data-theme="dark">
       <div class="band-inner">
-        <div class="editorial-split">
-          <div class="section-index">04 / Eight Criteria</div>
-          <div class="editorial-prose">
+        <div class="nl-split">
+          <div class="nl-split-left">
+            <div class="section-index">04 / Eight Criteria</div>
             <h2>Node Value and Place Value framework</h2>
+          </div>
+          <div class="nl-split-right">
             <p>
               Every 200 m &times; 200 m block is audited across four transit-access indicators and four urban street-quality indicators, calibrated to Philippine accessibility standards and Manila flood hazard layers.
             </p>
@@ -266,13 +290,15 @@
       </div>
     </section>
 
-    <!-- 05 / Participate — Round 1 & Round 2 at Bottom (Warm Limestone) -->
-    <section class="band band-limestone" id="participate">
+    <!-- 05 / Participate — Round 1 & Round 2 at Bottom (Clinical White) -->
+    <section class="band band-white" id="participate" data-theme="light">
       <div class="band-inner">
-        <div class="editorial-split">
-          <div class="section-index">05 / Participate</div>
-          <div class="editorial-prose">
+        <div class="nl-split">
+          <div class="nl-split-left">
+            <div class="section-index">05 / Participate</div>
             <h2>Contribute your technical review</h2>
+          </div>
+          <div class="nl-split-right">
             <p>
               The consultation runs in two short, structured rounds. Begin with Round 1 to validate the eight criteria and block cutoffs, or proceed directly to Round 2 if you have received your panelist code and group summary invitation.
             </p>
@@ -284,7 +310,10 @@
             <div>
               <div class="participate-head">
                 <div class="participate-kicker">Step 01 &middot; Approx. 10 Minutes</div>
-                <span class="step-status-pill" id="hub-r1-status">Open</span>
+                <span class="step-status-pill" id="hub-r1-status">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span class="step-status-text">Open</span>
+                </span>
               </div>
               <h3>Review Criteria &amp; Cutoffs</h3>
               <p>
@@ -292,7 +321,7 @@
               </p>
             </div>
             <div>
-              <a id="cta-r1" href="round1.html" class="btn btn-primary btn-arrow-next">
+              <a id="cta-r1" href="round1.html" class="pill-cta-dark btn-arrow-next">
                 <span>Launch Round 1 Survey</span>
                 <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8h9"/><path d="M8.5 4l4 4-4 4"/></svg>
               </a>
@@ -303,7 +332,10 @@
             <div>
               <div class="participate-head">
                 <div class="participate-kicker">Step 02 &middot; Approx. 12–15 Minutes</div>
-                <span class="step-status-pill" id="hub-r2-status">Open</span>
+                <span class="step-status-pill" id="hub-r2-status">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span class="step-status-text">Open</span>
+                </span>
               </div>
               <h3>Group Check &amp; Priority Weights</h3>
               <p>
@@ -311,7 +343,7 @@
               </p>
             </div>
             <div>
-              <a id="cta-r2" href="round2.html" class="btn btn-gold btn-arrow-next">
+              <a id="cta-r2" href="round2.html" class="pill-cta-outline btn-arrow-next">
                 <span>Launch Round 2 &amp; Weighting</span>
                 <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8h9"/><path d="M8.5 4l4 4-4 4"/></svg>
               </a>
@@ -322,12 +354,14 @@
     </section>
 
     <!-- Quiet Open RA 10173 Data Privacy Disclosure -->
-    <section class="privacy-band" aria-label="Data Privacy Notice">
+    <section class="privacy-band" data-theme="light" aria-label="Data Privacy Notice">
       <div class="band-inner">
-        <div class="editorial-split">
-          <div class="section-index">Data Privacy</div>
-          <div class="editorial-prose">
+        <div class="nl-split">
+          <div class="nl-split-left">
+            <div class="section-index">Data Privacy</div>
             <h2>Confidentiality under Republic Act No. 10173</h2>
+          </div>
+          <div class="nl-split-right">
             <ul class="privacy-list">
               <li>Each expert is indexed solely by an anonymous panel code (EXP-01 to EXP-15); personal names are never published alongside ratings or weighting judgments.</li>
               <li>Any optional email address provided for Round 2 coordination is stored privately and permanently deleted after the thesis defense.</li>
@@ -367,7 +401,7 @@
         if (el) el.href = cfg.buildLinkWithEndpoint("round2.html");
       });
 
-      // Local device completion status pills on Step 01 and Step 02
+      // Local device completion status pills with Neuralink 8px status dot
       function applyDeviceStatus(pillId, storageKey) {
         const pill = document.getElementById(pillId);
         if (!pill) return;
@@ -377,18 +411,30 @@
         } catch (_err) {
           done = false;
         }
+        const textEl = pill.querySelector(".step-status-text");
+        const dotEl = pill.querySelector(".status-dot");
         if (done) {
-          pill.textContent = "Completed on this device";
+          if (textEl) {
+            textEl.textContent = "Completed on device";
+          } else {
+            pill.textContent = "Completed on device";
+          }
           pill.classList.add("is-completed");
+          if (dotEl) dotEl.classList.add("is-completed");
         } else {
-          pill.textContent = "Open";
+          if (textEl) {
+            textEl.textContent = "Open";
+          } else {
+            pill.textContent = "Open";
+          }
           pill.classList.remove("is-completed");
+          if (dotEl) dotEl.classList.remove("is-completed");
         }
       }
       applyDeviceStatus("hub-r1-status", "blumentritt_r1_done");
       applyDeviceStatus("hub-r2-status", "blumentritt_r2_done");
 
-      // Render Eight Criteria ledger
+      // Render Eight Criteria dark obsidian engineering ledger
       const grid = document.getElementById("indicator-preview-grid");
       if (grid) {
         const nv = cfg.INDICATORS.filter((i) => i.axisShort === "NV");
@@ -396,7 +442,7 @@
 
         function renderLedger(title, subtitle, list, colClass) {
           const col = document.createElement("div");
-          col.className = "ledger-col " + colClass;
+          col.className = "criteria-col ledger-col " + colClass;
           col.innerHTML =
             `<h3 class="ledger-col-title">${title}</h3>` +
             `<p class="ledger-col-sub">${subtitle}</p>` +
@@ -409,7 +455,7 @@
                   <div class="ledger-row">
                     <div class="ledger-row-head">
                       <div>
-                        <span class="ledger-code">${ind.code}</span>
+                        <span class="criterion-code ledger-code">${ind.code}</span>
                         <span class="ledger-name">${ind.name}</span>
                       </div>
                       ${vetoTag}
@@ -427,7 +473,7 @@
             "Node Value (NV-C1 to NV-C4)",
             "How easily commuters reach and transfer through Blumentritt stations on foot or via feeder transit.",
             nv,
-            "ledger-node"
+            "ledger-node is-node"
           )
         );
         grid.appendChild(
@@ -435,14 +481,19 @@
             "Place Value (PV-C1 to PV-C4)",
             "How diverse, active, breathable, and monsoon-resilient each neighborhood block feels.",
             pv,
-            "ledger-place"
+            "ledger-place is-place"
           )
         );
       }
 
-      // Scroll depth hairline + Section Rail (IntersectionObserver) + Hub Arrow Dock
+      // Adaptive dark/light surface detection + Scroll depth hairline + Section Rail + Hub Arrow Dock
       const sectionIds = ["overview", "the-site", "method", "criteria", "participate"];
       const sectionEls = sectionIds.map((id) => document.getElementById(id)).filter(Boolean);
+      const darkSurfaceEls = Array.from(document.querySelectorAll('[data-theme="dark"]'));
+      const siteNav = document.getElementById("site-nav");
+      const heroSentinel = document.getElementById("hero-sentinel");
+      const sectionRail = document.getElementById("hub-section-rail");
+      const arrowDock = document.getElementById("hub-arrow-dock");
       const railNodes = Array.from(document.querySelectorAll(".section-rail .rail-node"));
       const scrollFill = document.getElementById("hub-scroll-fill");
       const prevBtn = document.getElementById("hub-prev-btn");
@@ -451,6 +502,33 @@
 
       let activeIdx = 0;
       let inHero = true;
+
+      function isYOverDarkSurface(viewportY) {
+        for (let i = 0; i < darkSurfaceEls.length; i++) {
+          const rect = darkSurfaceEls[i].getBoundingClientRect();
+          if (rect.top <= viewportY && rect.bottom > viewportY) {
+            return true;
+          }
+        }
+        return false;
+      }
+
+      function updateAdaptiveChrome() {
+        const navHeight = siteNav ? siteNav.offsetHeight : 72;
+        const navProbeY = Math.min(navHeight * 0.5, 36);
+        const railProbeY = window.innerHeight * 0.5;
+        const dockProbeY = Math.max(0, window.innerHeight - 44);
+
+        if (siteNav) {
+          siteNav.classList.toggle("nav-over-dark", isYOverDarkSurface(navProbeY));
+        }
+        if (sectionRail) {
+          sectionRail.classList.toggle("on-dark", isYOverDarkSurface(railProbeY));
+        }
+        if (arrowDock) {
+          arrowDock.classList.toggle("on-dark", isYOverDarkSurface(dockProbeY));
+        }
+      }
 
       function updateRailAndDock() {
         railNodes.forEach((node, idx) => {
@@ -468,6 +546,7 @@
             nextLabel.textContent = atLast ? "Survey" : "Next";
           }
         }
+        updateAdaptiveChrome();
       }
 
       function updateScrollProgress() {
@@ -491,6 +570,16 @@
         }
 
         updateRailAndDock();
+      }
+
+      if ("IntersectionObserver" in window && heroSentinel) {
+        const heroObserver = new IntersectionObserver(
+          () => {
+            updateAdaptiveChrome();
+          },
+          { threshold: [0, 1] }
+        );
+        heroObserver.observe(heroSentinel);
       }
 
       if ("IntersectionObserver" in window && sectionEls.length > 0) {
