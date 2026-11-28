@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body class="has-mission-dock">
   <header class="site-nav">
     <div class="site-nav-inner">
       <a href="index.html" id="nav-brand-hub" class="site-brand">
@@ -26,6 +26,7 @@
         <a class="nav-link" id="nav-r2" href="round2.html">Round 2 (Weights)</a>
       </nav>
     </div>
+    <div class="nav-progress-track" aria-hidden="true"><div class="nav-progress-fill" id="r1-top-progress-fill"></div></div>
   </header>
 
   <section class="survey-banner hero-r1">
@@ -38,13 +39,73 @@
     </div>
   </section>
 
-  <div class="progress-strip">
-    <div class="progress-strip-inner">
-      <div class="progress-strip-head">
-        <span id="r1-progress-label">Completion Progress: 0 / 25 required items answered</span>
-        <span class="progress-scope-note">Node Value + Place Value Only</span>
-      </div>
+  <div class="telemetry-bar" id="r1-telemetry-bar" role="region" aria-label="Round 1 Progress and Section Navigation">
+    <div class="sr-only">
+      <span id="r1-progress-label">Completion Progress: 0 / 25 required items answered (0%)</span>
       <div class="progress-wrap"><div class="progress-fill" id="r1-progress-bar"></div></div>
+    </div>
+    <div class="telemetry-bar-inner">
+      <div class="telemetry-top-row">
+        <nav class="milestone-rail" aria-label="Round 1 Steps">
+          <button type="button" class="milestone-btn is-active" data-step="0">
+            <span class="milestone-node" aria-hidden="true">&#9671;</span>
+            <span class="milestone-num">01</span>
+            <span>Consent</span>
+          </button>
+          <button type="button" class="milestone-btn" data-step="1">
+            <span class="milestone-node" aria-hidden="true">&#9671;</span>
+            <span class="milestone-num">02</span>
+            <span>Profile</span>
+          </button>
+          <button type="button" class="milestone-btn" data-step="2">
+            <span class="milestone-node" aria-hidden="true">&#9671;</span>
+            <span class="milestone-num">03</span>
+            <span>Node Value</span>
+          </button>
+          <button type="button" class="milestone-btn" data-step="3">
+            <span class="milestone-node" aria-hidden="true">&#9671;</span>
+            <span class="milestone-num">04</span>
+            <span>Place Value</span>
+          </button>
+          <button type="button" class="milestone-btn" data-step="4">
+            <span class="milestone-node" aria-hidden="true">&#9671;</span>
+            <span class="milestone-num">05</span>
+            <span>Veto &amp; Submit</span>
+          </button>
+        </nav>
+
+        <div class="telemetry-right">
+          <div class="telemetry-specs" aria-label="Completion Telemetry">
+            <div class="spec-cell">
+              <span class="spec-label">Items</span>
+              <span class="spec-val" id="r1-spec-items">0 / 25</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Progress</span>
+              <span class="spec-val" id="r1-spec-pct">0%</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Status</span>
+              <span class="spec-status-pill" id="r1-spec-status">In Progress</span>
+            </div>
+          </div>
+          <button type="button" class="view-mode-toggle" id="r1-view-toggle" aria-pressed="false">All Sections</button>
+        </div>
+      </div>
+
+      <div class="telemetry-mobile-row">
+        <div class="mobile-step-meta">
+          <span class="mobile-step-num" id="r1-mob-step-num">STEP 01 / 05</span>
+          <span class="mobile-step-title" id="r1-mob-step-title">Consent</span>
+        </div>
+        <div class="mobile-dots" id="r1-mob-dots" role="tablist" aria-label="Round 1 Steps">
+          <button type="button" class="mobile-dot is-active" data-step="0" aria-label="Step 1: Consent"></button>
+          <button type="button" class="mobile-dot" data-step="1" aria-label="Step 2: Profile"></button>
+          <button type="button" class="mobile-dot" data-step="2" aria-label="Step 3: Node Value"></button>
+          <button type="button" class="mobile-dot" data-step="3" aria-label="Step 4: Place Value"></button>
+          <button type="button" class="mobile-dot" data-step="4" aria-label="Step 5: Veto and Submit"></button>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -85,7 +146,7 @@
 
     <form id="round1-form" novalidate>
       <!-- SECTION 1: RA 10173 INFORMED CONSENT GATE -->
-      <section class="card card-accent" id="sec-consent">
+      <section class="card card-accent step-section" id="sec-consent" data-step="0">
         <span class="step-chip">Section 1 of 5</span>
         <h2 class="section-title">Study Brief &amp; Informed Consent (Republic Act No. 10173)</h2>
         <p class="section-subtitle">
@@ -130,7 +191,7 @@
       <!-- Main Survey Body (Shown after consent or hidden only when declined) -->
       <div id="r1-body">
         <!-- SECTION 2: EXPERT PROFILE & ELIGIBILITY -->
-        <section class="card card-accent" id="sec-profile">
+        <section class="card card-accent step-section" id="sec-profile" data-step="1">
           <span class="step-chip">Section 2 of 5</span>
           <h2 class="section-title">Expert Profile &amp; Eligibility Verification</h2>
           <p class="section-subtitle">
@@ -191,27 +252,53 @@
         </section>
 
         <!-- SECTION 3: NODE VALUE INDICATORS -->
-        <section class="card card-accent" id="sec-nv">
+        <section class="card card-accent step-section" id="sec-nv" data-step="2">
           <span class="step-chip">Section 3 of 5</span>
           <h2 class="section-title">Node Value Candidate Indicators (NV-C1 to NV-C4)</h2>
           <p class="section-subtitle">
             Node Value measures how easily commuters reach and transfer through the Blumentritt rail hub across each 200 m &times; 200 m block. Delphi screening rule: an indicator advances when Round 1 achieves Panel Mean &ge; 3.50 and IQR &le; 1.00.
           </p>
+          <div class="micro-stepper no-print" id="nv-micro-stepper" aria-label="Node Value Indicator Jump">
+            <span class="micro-stepper-label">Node Criteria Jump</span>
+            <div class="micro-stepper-controls">
+              <button type="button" class="micro-arrow-btn btn-arrow-prev" id="nv-micro-prev" aria-label="Previous Node criterion">
+                <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5L5.5 8L10 12.5"/></svg>
+              </button>
+              <div class="micro-dots" id="nv-micro-dots"></div>
+              <button type="button" class="micro-arrow-btn btn-arrow-next" id="nv-micro-next" aria-label="Next Node criterion">
+                <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5"/></svg>
+              </button>
+            </div>
+            <span class="micro-counter" id="nv-micro-counter">01 / 04</span>
+          </div>
           <div id="nv-indicators-container"></div>
         </section>
 
         <!-- SECTION 4: PLACE VALUE INDICATORS -->
-        <section class="card card-accent" id="sec-pv">
+        <section class="card card-accent step-section" id="sec-pv" data-step="3">
           <span class="step-chip">Section 4 of 5</span>
           <h2 class="section-title">Place Value Candidate Indicators (PV-C1 to PV-C4)</h2>
           <p class="section-subtitle">
             Place Value measures street-level livability, pedestrian vitality, urban cooling and perviousness, and monsoon flood safety across each 200 m &times; 200 m block.
           </p>
+          <div class="micro-stepper no-print" id="pv-micro-stepper" aria-label="Place Value Indicator Jump">
+            <span class="micro-stepper-label">Place Criteria Jump</span>
+            <div class="micro-stepper-controls">
+              <button type="button" class="micro-arrow-btn btn-arrow-prev" id="pv-micro-prev" aria-label="Previous Place criterion">
+                <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5L5.5 8L10 12.5"/></svg>
+              </button>
+              <div class="micro-dots" id="pv-micro-dots"></div>
+              <button type="button" class="micro-arrow-btn btn-arrow-next" id="pv-micro-next" aria-label="Next Place criterion">
+                <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5"/></svg>
+              </button>
+            </div>
+            <span class="micro-counter" id="pv-micro-counter">01 / 04</span>
+          </div>
           <div id="pv-indicators-container"></div>
         </section>
 
         <!-- SECTION 5: VETO AGREEMENT, OPEN CHECK & ROUND 2 OPT-IN -->
-        <section class="card card-accent" id="sec-veto">
+        <section class="card card-accent step-section" id="sec-veto" data-step="4">
           <span class="step-chip">Section 5 of 5</span>
           <h2 class="section-title">Safety &amp; Access Veto Agreement, Open Check &amp; Round 2 Opt-In</h2>
           <p class="section-subtitle">
@@ -222,7 +309,10 @@
             <div class="indicator-card axis-nv" id="group-access-veto">
               <div class="indicator-header">
                 <span class="indicator-code-title">Access Veto Agreement (NV-C3)</span>
-                <span class="badge badge-veto">Access Veto</span>
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  <span class="done-chip">&#10003; Answered</span>
+                  <span class="badge badge-veto">Access Veto</span>
+                </div>
               </div>
               <p style="font-size:0.9rem; margin:0.25rem 0 0.75rem;">
                 Rate agreement with automatically flagging any block whose Clear Sidewalk Width drops below 1.20 m (Score = 0). <span class="req">*</span>
@@ -234,7 +324,10 @@
             <div class="indicator-card axis-pv" id="group-safety-veto">
               <div class="indicator-header">
                 <span class="indicator-code-title">Safety Veto Agreement (PV-C4)</span>
-                <span class="badge badge-veto">Safety Veto</span>
+                <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                  <span class="done-chip">&#10003; Answered</span>
+                  <span class="badge badge-veto">Safety Veto</span>
+                </div>
               </div>
               <p style="font-size:0.9rem; margin:0.25rem 0 0.75rem;">
                 Rate agreement with automatically flagging any block where more than 25.0% of walkable area floods &ge; 0.50 m (UP-NOAH 5-yr/25-yr). <span class="req">*</span>
@@ -280,8 +373,9 @@
             <span style="font-size:0.86rem; color:var(--text-muted);">
               Upon submission, you will receive an instant confirmation receipt plus 1-click JSON &amp; CSV backups.
             </span>
-            <button type="submit" id="r1-submit-btn" class="btn btn-primary">
-              Submit Round 1 Evaluation
+            <button type="submit" id="r1-submit-btn" class="btn btn-primary btn-arrow-next">
+              <span>Submit Round 1 Evaluation</span>
+              <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5"/></svg>
             </button>
           </div>
         </section>
@@ -301,10 +395,45 @@
         <button type="button" id="r1-dl-json" class="btn btn-primary btn-sm">Download JSON Backup</button>
         <button type="button" id="r1-dl-csv" class="btn btn-outline btn-sm">Download CSV Backup</button>
         <button type="button" onclick="window.print()" class="btn btn-outline btn-sm">Print Receipt</button>
-        <a id="r1-to-r2-btn" href="round2.html" class="btn btn-gold btn-sm">Proceed to Round 2 &rarr;</a>
+        <a id="r1-to-r2-btn" href="round2.html" class="btn btn-gold btn-sm btn-arrow-next">
+          <span>Proceed to Round 2</span>
+          <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5"/></svg>
+        </a>
       </div>
     </section>
   </main>
+
+  <div class="mission-dock no-print" id="r1-mission-dock" role="region" aria-label="Survey Step Controls">
+    <div class="mission-dock-inner">
+      <div class="dock-summary">
+        <span class="dock-readout" id="r1-dock-readout">STEP 01 / 05 &middot; 0/25 ITEMS</span>
+        <div class="dock-missing-wrap" id="r1-missing-wrap">
+          <button type="button" class="dock-missing-btn" id="r1-missing-btn" aria-expanded="false" aria-controls="r1-missing-drawer">
+            <span id="r1-missing-label">Missing Items (25)</span>
+            <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6L8 10.5L12.5 6"/></svg>
+          </button>
+          <div class="dock-drawer hidden" id="r1-missing-drawer" role="region" aria-label="Unanswered Required Items">
+            <div class="dock-drawer-head">
+              <span>Unanswered Required Items</span>
+              <button type="button" class="view-mode-toggle" id="r1-drawer-close" style="height:24px; padding:0 0.45rem; font-size:0.68rem;">Close</button>
+            </div>
+            <div class="dock-drawer-list" id="r1-missing-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dock-actions">
+        <button type="button" class="dock-btn-prev btn-arrow-prev" id="r1-prev-btn" disabled>
+          <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5L5.5 8L10 12.5"/></svg>
+          <span>Previous</span>
+        </button>
+        <button type="button" class="dock-btn-next btn-arrow-next" id="r1-next-btn">
+          <span id="r1-next-label">Next Section</span>
+          <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
 
   <footer class="footer">
     <div class="footer-inner">
@@ -371,6 +500,20 @@
         indicators: {},
       };
 
+      const STEP_META = [
+        { num: "01", title: "Consent", sectionId: "sec-consent" },
+        { num: "02", title: "Profile", sectionId: "sec-profile" },
+        { num: "03", title: "Node Value", sectionId: "sec-nv" },
+        { num: "04", title: "Place Value", sectionId: "sec-pv" },
+        { num: "05", title: "Veto & Submit", sectionId: "sec-veto" },
+      ];
+
+      let currentStep = 0;
+      let guidedMode = true;
+      let isDeclined = false;
+      let isSubmitted = false;
+      const microIndex = { nv: 0, pv: 0 };
+
       const LIKERT_CAPS = {
         1: "Irrelevant",
         2: "Low",
@@ -420,16 +563,28 @@
       buildLikertPills(document.getElementById("access-veto-pills"), AGREE_CAPS, (v) => {
         state.Access_Veto_Agree = v;
         document.getElementById("err-access-veto").classList.add("hidden");
+        document.getElementById("group-access-veto")?.classList.add("criterion-complete");
       });
 
       buildLikertPills(document.getElementById("safety-veto-pills"), AGREE_CAPS, (v) => {
         state.Safety_Veto_Agree = v;
         document.getElementById("err-safety-veto").classList.add("hidden");
+        document.getElementById("group-safety-veto")?.classList.add("criterion-complete");
       });
 
       // Build all 8 indicator cards
       const nvContainer = document.getElementById("nv-indicators-container");
       const pvContainer = document.getElementById("pv-indicators-container");
+      const nvIndicators = cfg.INDICATORS.filter((i) => i.axisShort === "NV");
+      const pvIndicators = cfg.INDICATORS.filter((i) => i.axisShort === "PV");
+
+      function syncCardComplete(keyPrefix) {
+        const entry = state.indicators[keyPrefix];
+        const card = document.getElementById(`card-${keyPrefix}`);
+        if (card && entry) {
+          card.classList.toggle("criterion-complete", entry.rel !== null && entry.thresh !== null);
+        }
+      }
 
       cfg.INDICATORS.forEach((ind) => {
         const keyPrefix = ind.code.replace("-", "_"); // NV_C1 .. PV_C4
@@ -446,7 +601,8 @@
         card.innerHTML = `
           <div class="indicator-header">
             <div class="indicator-code-title">${ind.code}: ${ind.name}</div>
-            <div>
+            <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+              <span class="done-chip">&#10003; Answered</span>
               <span class="badge ${ind.axisShort === "NV" ? "badge-navy" : "badge-gold"}">${ind.axis}</span>
               ${vetoBadge}
             </div>
@@ -496,16 +652,202 @@
         buildLikertPills(pillContainer, LIKERT_CAPS, (v) => {
           state.indicators[keyPrefix].rel = v;
           document.getElementById(`err-rel-${keyPrefix}`).classList.add("hidden");
+          syncCardComplete(keyPrefix);
         });
 
         card.querySelectorAll(`input[name="${keyPrefix}_Thresh"]`).forEach((radio) => {
           radio.addEventListener("change", () => {
             state.indicators[keyPrefix].thresh = radio.value;
             document.getElementById(`err-thresh-${keyPrefix}`).classList.add("hidden");
+            syncCardComplete(keyPrefix);
             updateProgress();
           });
         });
       });
+
+      // Micro-steppers for Node Value (NV-C1..NV-C4) and Place Value (PV-C1..PV-C4)
+      function initMicroStepper(axisKey, list) {
+        const dotsWrap = document.getElementById(`${axisKey}-micro-dots`);
+        const prevBtn = document.getElementById(`${axisKey}-micro-prev`);
+        const nextBtn = document.getElementById(`${axisKey}-micro-next`);
+        const counter = document.getElementById(`${axisKey}-micro-counter`);
+
+        function jumpTo(idx, scroll) {
+          const clamped = Math.max(0, Math.min(list.length - 1, idx));
+          microIndex[axisKey] = clamped;
+          renderMicro(axisKey, list);
+          if (scroll) {
+            const kp = list[clamped].code.replace("-", "_");
+            document.getElementById(`card-${kp}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        }
+
+        list.forEach((ind, idx) => {
+          const dot = document.createElement("button");
+          dot.type = "button";
+          dot.className = "micro-dot";
+          dot.title = `${ind.code}: ${ind.name}`;
+          dot.setAttribute("aria-label", `Jump to ${ind.code}: ${ind.name}`);
+          dot.addEventListener("click", () => jumpTo(idx, true));
+          dotsWrap.appendChild(dot);
+        });
+
+        prevBtn.addEventListener("click", () => jumpTo(microIndex[axisKey] - 1, true));
+        nextBtn.addEventListener("click", () => jumpTo(microIndex[axisKey] + 1, true));
+        if (counter) counter.textContent = `01 / 0${list.length}`;
+      }
+
+      function renderMicro(axisKey, list) {
+        const dots = document.querySelectorAll(`#${axisKey}-micro-dots .micro-dot`);
+        const prevBtn = document.getElementById(`${axisKey}-micro-prev`);
+        const nextBtn = document.getElementById(`${axisKey}-micro-next`);
+        const counter = document.getElementById(`${axisKey}-micro-counter`);
+        const idx = microIndex[axisKey];
+
+        dots.forEach((dot, i) => {
+          const kp = list[i].code.replace("-", "_");
+          const entry = state.indicators[kp];
+          const done = Boolean(entry && entry.rel !== null && entry.thresh !== null);
+          dot.classList.toggle("is-done", done);
+          dot.classList.toggle("is-current", i === idx);
+        });
+        if (prevBtn) prevBtn.disabled = idx <= 0;
+        if (nextBtn) nextBtn.disabled = idx >= list.length - 1;
+        if (counter) counter.textContent = `${String(idx + 1).padStart(2, "0")} / ${String(list.length).padStart(2, "0")}`;
+      }
+
+      initMicroStepper("nv", nvIndicators);
+      initMicroStepper("pv", pvIndicators);
+
+      // Step visibility & Mission Dock logic
+      const stepSections = Array.from(document.querySelectorAll(".step-section"));
+      const milestoneBtns = Array.from(document.querySelectorAll(".milestone-rail .milestone-btn"));
+      const mobDots = Array.from(document.querySelectorAll("#r1-mob-dots .mobile-dot"));
+      const viewToggleBtn = document.getElementById("r1-view-toggle");
+      const prevStepBtn = document.getElementById("r1-prev-btn");
+      const nextStepBtn = document.getElementById("r1-next-btn");
+      const nextStepLabel = document.getElementById("r1-next-label");
+      const missingBtn = document.getElementById("r1-missing-btn");
+      const missingDrawer = document.getElementById("r1-missing-drawer");
+      const missingList = document.getElementById("r1-missing-list");
+      const drawerCloseBtn = document.getElementById("r1-drawer-close");
+
+      function setDrawerOpen(open) {
+        if (!missingDrawer || !missingBtn) return;
+        missingDrawer.classList.toggle("hidden", !open);
+        missingBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      }
+
+      function applyStepVisibility() {
+        const r1Body = document.getElementById("r1-body");
+        const dock = document.getElementById("r1-mission-dock");
+        const telemetry = document.getElementById("r1-telemetry-bar");
+
+        if (isSubmitted) {
+          dock?.classList.add("hidden");
+          telemetry?.classList.add("hidden");
+          document.body.classList.remove("has-mission-dock");
+          return;
+        }
+
+        if (isDeclined) {
+          r1Body.classList.add("hidden");
+          dock?.classList.add("hidden");
+          telemetry?.classList.add("hidden");
+          document.body.classList.remove("has-mission-dock");
+          document.getElementById("sec-consent")?.classList.remove("step-hidden");
+          setDrawerOpen(false);
+          return;
+        }
+
+        r1Body.classList.remove("hidden");
+        dock?.classList.remove("hidden");
+        telemetry?.classList.remove("hidden");
+        document.body.classList.add("has-mission-dock");
+
+        stepSections.forEach((sec) => {
+          const stepIdx = Number(sec.dataset.step);
+          if (guidedMode) {
+            sec.classList.toggle("step-hidden", stepIdx !== currentStep);
+          } else {
+            sec.classList.remove("step-hidden");
+          }
+        });
+      }
+
+      function goToStep(stepIdx, opts) {
+        const options = opts || { scroll: true };
+        if (isDeclined || isSubmitted) return;
+        currentStep = Math.max(0, Math.min(STEP_META.length - 1, stepIdx));
+        applyStepVisibility();
+        updateProgress();
+        if (options.scroll) {
+          const target = document.getElementById(STEP_META[currentStep].sectionId);
+          if (target) {
+            window.requestAnimationFrame(() => {
+              target.scrollIntoView({ behavior: "smooth", block: "start" });
+            });
+          }
+        }
+      }
+
+      function getMissingItems() {
+        const form = document.getElementById("round1-form");
+        const missing = [];
+
+        const consentVal = form.querySelector('input[name="Consent"]:checked')?.value || "";
+        if (!consentVal) {
+          missing.push({ step: 0, stepLabel: "Step 01", label: "Informed Consent Declaration", targetId: "group-consent" });
+        }
+
+        if (!form.querySelector('input[name="Discipline"]:checked')) {
+          missing.push({ step: 1, stepLabel: "Step 02", label: "Primary Professional Discipline", targetId: "group-discipline" });
+        }
+        if (!document.getElementById("License_Credential").value.trim()) {
+          missing.push({ step: 1, stepLabel: "Step 02", label: "Active Professional Credential / License", targetId: "group-license" });
+        }
+        if (!form.querySelector('input[name="Years_Exp"]:checked')) {
+          missing.push({ step: 1, stepLabel: "Step 02", label: "Years of Relevant Practice", targetId: "group-years" });
+        }
+        if (form.querySelectorAll('input[name="Metro_Manila_Exp"]:checked').length === 0) {
+          missing.push({ step: 1, stepLabel: "Step 02", label: "Metro Manila Technical Experience", targetId: "group-metro" });
+        }
+        if (state.Familiarity_Blumentritt === null) {
+          missing.push({ step: 1, stepLabel: "Step 02", label: "Blumentritt Familiarity (1–5)", targetId: "group-familiarity" });
+        }
+
+        nvIndicators.forEach((ind) => {
+          const kp = ind.code.replace("-", "_");
+          if (state.indicators[kp].rel === null) {
+            missing.push({ step: 2, stepLabel: "Step 03", label: `${ind.code} Relevance (1–5)`, targetId: `card-${kp}` });
+          }
+          if (state.indicators[kp].thresh === null) {
+            missing.push({ step: 2, stepLabel: "Step 03", label: `${ind.code} 3–1–0 Threshold Check`, targetId: `card-${kp}` });
+          }
+        });
+
+        pvIndicators.forEach((ind) => {
+          const kp = ind.code.replace("-", "_");
+          if (state.indicators[kp].rel === null) {
+            missing.push({ step: 3, stepLabel: "Step 04", label: `${ind.code} Relevance (1–5)`, targetId: `card-${kp}` });
+          }
+          if (state.indicators[kp].thresh === null) {
+            missing.push({ step: 3, stepLabel: "Step 04", label: `${ind.code} 3–1–0 Threshold Check`, targetId: `card-${kp}` });
+          }
+        });
+
+        if (state.Access_Veto_Agree === null) {
+          missing.push({ step: 4, stepLabel: "Step 05", label: "Access Veto Agreement (NV-C3)", targetId: "group-access-veto" });
+        }
+        if (state.Safety_Veto_Agree === null) {
+          missing.push({ step: 4, stepLabel: "Step 05", label: "Safety Veto Agreement (PV-C4)", targetId: "group-safety-veto" });
+        }
+        if (!form.querySelector('input[name="R2_OptIn"]:checked')) {
+          missing.push({ step: 4, stepLabel: "Step 05", label: "Round 2 Participation Opt-In", targetId: "group-optin" });
+        }
+
+        return missing;
+      }
 
       // Highlight selected radio/checkbox choice cards & handle Consent Gate branching
       document.getElementById("round1-form").addEventListener("change", (e) => {
@@ -519,39 +861,181 @@
         }
 
         if (input.name === "Consent") {
-          const declined = input.value === "I decline to participate.";
-          document.getElementById("r1-body").classList.toggle("hidden", declined);
-          document.getElementById("decline-exit-card").classList.toggle("hidden", !declined);
+          isDeclined = input.value === "I decline to participate.";
+          document.getElementById("decline-exit-card").classList.toggle("hidden", !isDeclined);
           document.getElementById("err-consent").classList.add("hidden");
+          applyStepVisibility();
         }
         updateProgress();
       });
 
-      function updateProgress() {
-        let answered = 0;
-        const form = document.getElementById("round1-form");
-        const consentVal = form.querySelector('input[name="Consent"]:checked')?.value;
-        if (consentVal) answered++;
-        if (form.querySelector('input[name="Discipline"]:checked')) answered++;
-        if (document.getElementById("License_Credential").value.trim()) answered++;
-        if (form.querySelector('input[name="Years_Exp"]:checked')) answered++;
-        if (form.querySelectorAll('input[name="Metro_Manila_Exp"]:checked').length > 0) answered++;
-        if (state.Familiarity_Blumentritt !== null) answered++;
-        Object.values(state.indicators).forEach((ind) => {
-          if (ind.rel !== null) answered++;
-          if (ind.thresh !== null) answered++;
-        });
-        if (state.Access_Veto_Agree !== null) answered++;
-        if (state.Safety_Veto_Agree !== null) answered++;
-        if (form.querySelector('input[name="R2_OptIn"]:checked')) answered++;
+      document.getElementById("License_Credential").addEventListener("input", () => {
+        if (document.getElementById("License_Credential").value.trim()) {
+          document.getElementById("err-license").classList.add("hidden");
+        }
+        updateProgress();
+      });
 
+      milestoneBtns.forEach((btn) => {
+        btn.addEventListener("click", () => goToStep(Number(btn.dataset.step), { scroll: true }));
+      });
+
+      mobDots.forEach((dot) => {
+        dot.addEventListener("click", () => goToStep(Number(dot.dataset.step), { scroll: true }));
+      });
+
+      viewToggleBtn.addEventListener("click", () => {
+        guidedMode = !guidedMode;
+        viewToggleBtn.textContent = guidedMode ? "All Sections" : "Guided Steps";
+        viewToggleBtn.setAttribute("aria-pressed", guidedMode ? "false" : "true");
+        viewToggleBtn.classList.toggle("is-active", !guidedMode);
+        applyStepVisibility();
+        updateProgress();
+      });
+
+      prevStepBtn.addEventListener("click", () => {
+        if (currentStep > 0) goToStep(currentStep - 1, { scroll: true });
+      });
+
+      nextStepBtn.addEventListener("click", () => {
+        if (currentStep < STEP_META.length - 1) {
+          goToStep(currentStep + 1, { scroll: true });
+        } else {
+          const form = document.getElementById("round1-form");
+          if (typeof form.requestSubmit === "function") {
+            form.requestSubmit();
+          } else {
+            document.getElementById("r1-submit-btn").click();
+          }
+        }
+      });
+
+      missingBtn.addEventListener("click", () => {
+        const isOpen = !missingDrawer.classList.contains("hidden");
+        setDrawerOpen(!isOpen);
+      });
+
+      drawerCloseBtn.addEventListener("click", () => setDrawerOpen(false));
+
+      document.addEventListener("click", (e) => {
+        const wrap = document.getElementById("r1-missing-wrap");
+        if (wrap && !wrap.contains(e.target)) {
+          setDrawerOpen(false);
+        }
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          setDrawerOpen(false);
+          return;
+        }
+        if (e.altKey && !isDeclined && !isSubmitted) {
+          if (e.key === "ArrowLeft" && currentStep > 0) {
+            e.preventDefault();
+            goToStep(currentStep - 1, { scroll: true });
+          } else if (e.key === "ArrowRight" && currentStep < STEP_META.length - 1) {
+            e.preventDefault();
+            goToStep(currentStep + 1, { scroll: true });
+          }
+        }
+      });
+
+      function updateProgress() {
+        const missing = getMissingItems();
         const realTotal = 25;
+        const answered = realTotal - missing.length;
         const pct = Math.round((answered / realTotal) * 100);
+
         document.getElementById("r1-progress-label").textContent =
           `Completion Progress: ${answered} / ${realTotal} required items answered (${pct}%)`;
         document.getElementById("r1-progress-bar").style.width = `${pct}%`;
+
+        const topFill = document.getElementById("r1-top-progress-fill");
+        if (topFill) topFill.style.width = `${pct}%`;
+
+        const specItems = document.getElementById("r1-spec-items");
+        const specPct = document.getElementById("r1-spec-pct");
+        const specStatus = document.getElementById("r1-spec-status");
+        if (specItems) specItems.textContent = `${answered} / ${realTotal}`;
+        if (specPct) specPct.textContent = `${pct}%`;
+        if (specStatus) {
+          const ready = answered === realTotal && !isDeclined;
+          specStatus.textContent = ready ? "Ready to Submit" : "In Progress";
+          specStatus.classList.toggle("is-ready", ready);
+        }
+
+        // Compute per-step completion
+        const missingPerStep = [0, 0, 0, 0, 0];
+        missing.forEach((m) => {
+          missingPerStep[m.step] = (missingPerStep[m.step] || 0) + 1;
+        });
+
+        milestoneBtns.forEach((btn, idx) => {
+          const done = missingPerStep[idx] === 0 && !(idx === 0 && isDeclined);
+          btn.classList.toggle("is-done", done);
+          btn.classList.toggle("is-active", idx === currentStep);
+          const nodeEl = btn.querySelector(".milestone-node");
+          if (nodeEl) nodeEl.textContent = done ? "\u25C6" : "\u25C7";
+        });
+
+        mobDots.forEach((dot, idx) => {
+          const done = missingPerStep[idx] === 0 && !(idx === 0 && isDeclined);
+          dot.classList.toggle("is-done", done);
+          dot.classList.toggle("is-active", idx === currentStep);
+        });
+
+        const meta = STEP_META[currentStep];
+        const mobNum = document.getElementById("r1-mob-step-num");
+        const mobTitle = document.getElementById("r1-mob-step-title");
+        if (mobNum) mobNum.textContent = `STEP ${meta.num} / 05`;
+        if (mobTitle) mobTitle.textContent = meta.title;
+
+        const dockReadout = document.getElementById("r1-dock-readout");
+        if (dockReadout) {
+          dockReadout.textContent = `STEP ${meta.num} / 05 \u00B7 ${answered}/${realTotal} ITEMS`;
+        }
+
+        const missingLabel = document.getElementById("r1-missing-label");
+        if (missingLabel) {
+          missingLabel.textContent =
+            missing.length === 0 ? "All 25 Complete" : `Missing Items (${missing.length})`;
+        }
+        missingBtn.classList.toggle("is-complete", missing.length === 0);
+
+        if (missingList) {
+          if (missing.length === 0) {
+            missingList.innerHTML = `<div class="dock-drawer-empty">All 25 required items are answered and ready to submit.</div>`;
+          } else {
+            missingList.innerHTML = "";
+            missing.forEach((item) => {
+              const btn = document.createElement("button");
+              btn.type = "button";
+              btn.className = "drawer-jump-item";
+              btn.innerHTML = `<span>${item.label}</span><span class="drawer-jump-step">${item.stepLabel}</span>`;
+              btn.addEventListener("click", () => {
+                setDrawerOpen(false);
+                goToStep(item.step, { scroll: false });
+                window.requestAnimationFrame(() => {
+                  document.getElementById(item.targetId)?.scrollIntoView({ behavior: "smooth", block: "center" });
+                });
+              });
+              missingList.appendChild(btn);
+            });
+          }
+        }
+
+        prevStepBtn.disabled = currentStep === 0;
+        const onLastStep = currentStep === STEP_META.length - 1;
+        nextStepBtn.classList.toggle("is-submit", onLastStep);
+        if (nextStepLabel) {
+          nextStepLabel.textContent = onLastStep ? "Submit Round 1 Evaluation" : "Next Section";
+        }
+
+        renderMicro("nv", nvIndicators);
+        renderMicro("pv", pvIndicators);
       }
 
+      applyStepVisibility();
       updateProgress();
 
       // Validation & Submission
@@ -603,7 +1087,13 @@
         markErr("err-optin", document.getElementById("group-optin"), !optin);
 
         if (firstErrorEl) {
-          firstErrorEl.scrollIntoView({ behavior: "smooth", block: "center" });
+          const errSec = firstErrorEl.closest(".step-section");
+          if (errSec && typeof errSec.dataset.step !== "undefined") {
+            goToStep(Number(errSec.dataset.step), { scroll: false });
+          }
+          window.requestAnimationFrame(() => {
+            firstErrorEl.scrollIntoView({ behavior: "smooth", block: "center" });
+          });
           return { valid: false, declined: false };
         }
 
@@ -671,7 +1161,17 @@
 
       function showReceipt(payload, deliveryStatus) {
         lastSubmissionPayload = payload;
+        isSubmitted = true;
+        setDrawerOpen(false);
         document.getElementById("round1-form").classList.add("hidden");
+        document.getElementById("r1-mission-dock")?.classList.add("hidden");
+        document.getElementById("r1-telemetry-bar")?.classList.add("hidden");
+        document.querySelector(".context-brief")?.classList.add("hidden");
+        document.body.classList.remove("has-mission-dock");
+        try {
+          localStorage.setItem("blumentritt_r1_done", "1");
+        } catch (_err) {}
+
         const receipt = document.getElementById("r1-receipt-card");
         receipt.classList.remove("hidden");
 

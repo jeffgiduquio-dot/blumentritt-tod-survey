@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body class="has-mission-dock">
   <header class="site-nav">
     <div class="site-nav-inner">
       <a href="index.html" id="nav-brand-hub" class="site-brand">
@@ -26,6 +26,7 @@
         <a class="nav-link active" href="round2.html">Round 2 (Weights)</a>
       </nav>
     </div>
+    <div class="nav-progress-track" aria-hidden="true"><div class="nav-progress-fill" id="r2-top-progress-fill"></div></div>
   </header>
 
   <section class="survey-banner hero-r2">
@@ -38,13 +39,83 @@
     </div>
   </section>
 
-  <div class="progress-strip">
-    <div class="progress-strip-inner">
-      <div class="progress-strip-head">
-        <span id="r2-progress-label">Completion Progress: 0 / 23 required items answered</span>
-        <span class="progress-scope-note">Node Value + Place Value Only (13 Comparisons)</span>
-      </div>
+  <div class="telemetry-bar" id="r2-telemetry-bar" role="region" aria-label="Round 2 Progress, AHP Consistency, and Section Navigation">
+    <div class="sr-only">
+      <span id="r2-progress-label">Completion Progress: 0 / 23 required items answered (0%)</span>
       <div class="progress-wrap"><div class="progress-fill" id="r2-progress-bar"></div></div>
+    </div>
+    <div class="telemetry-bar-inner">
+      <div class="telemetry-top-row">
+        <nav class="milestone-rail" aria-label="Round 2 Steps">
+          <button type="button" class="milestone-btn is-active" data-step="0">
+            <span class="milestone-node" aria-hidden="true">&#9671;</span>
+            <span class="milestone-num">01</span>
+            <span>Expert Code</span>
+          </button>
+          <button type="button" class="milestone-btn" data-step="1">
+            <span class="milestone-node" aria-hidden="true">&#9671;</span>
+            <span class="milestone-num">02</span>
+            <span>R2 Stability</span>
+          </button>
+          <button type="button" class="milestone-btn" data-step="2">
+            <span class="milestone-node" aria-hidden="true">&#9671;</span>
+            <span class="milestone-num">03</span>
+            <span>Macro Axis</span>
+          </button>
+          <button type="button" class="milestone-btn" data-step="3">
+            <span class="milestone-node" aria-hidden="true">&#9671;</span>
+            <span class="milestone-num">04</span>
+            <span>Node AHP</span>
+          </button>
+          <button type="button" class="milestone-btn" data-step="4">
+            <span class="milestone-node" aria-hidden="true">&#9671;</span>
+            <span class="milestone-num">05</span>
+            <span>Place AHP</span>
+          </button>
+          <button type="button" class="milestone-btn" data-step="5">
+            <span class="milestone-node" aria-hidden="true">&#9671;</span>
+            <span class="milestone-num">06</span>
+            <span>Review &amp; Submit</span>
+          </button>
+        </nav>
+
+        <div class="telemetry-right">
+          <div class="telemetry-specs" aria-label="Live AHP Telemetry">
+            <div class="spec-cell">
+              <span class="spec-label">Items</span>
+              <span class="spec-val" id="r2-spec-items">0 / 23</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Node CR</span>
+              <span class="spec-val" id="r2-spec-cr-node">&mdash;</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Place CR</span>
+              <span class="spec-val" id="r2-spec-cr-place">&mdash;</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Status</span>
+              <span class="spec-status-pill" id="r2-spec-status">In Progress</span>
+            </div>
+          </div>
+          <button type="button" class="view-mode-toggle" id="r2-view-toggle" aria-pressed="false">All Sections</button>
+        </div>
+      </div>
+
+      <div class="telemetry-mobile-row">
+        <div class="mobile-step-meta">
+          <span class="mobile-step-num" id="r2-mob-step-num">STEP 01 / 06</span>
+          <span class="mobile-step-title" id="r2-mob-step-title">Expert Code</span>
+        </div>
+        <div class="mobile-dots" id="r2-mob-dots" role="tablist" aria-label="Round 2 Steps">
+          <button type="button" class="mobile-dot is-active" data-step="0" aria-label="Step 1: Expert Code"></button>
+          <button type="button" class="mobile-dot" data-step="1" aria-label="Step 2: R2 Stability"></button>
+          <button type="button" class="mobile-dot" data-step="2" aria-label="Step 3: Macro Axis"></button>
+          <button type="button" class="mobile-dot" data-step="3" aria-label="Step 4: Node AHP"></button>
+          <button type="button" class="mobile-dot" data-step="4" aria-label="Step 5: Place AHP"></button>
+          <button type="button" class="mobile-dot" data-step="5" aria-label="Step 6: Review and Submit"></button>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -85,7 +156,7 @@
 
     <form id="round2-form" novalidate>
       <!-- SECTION 1: PANELIST CODE & RA 10173 CONFIRMATION -->
-      <section class="card card-accent" id="sec-r2-consent">
+      <section class="card card-accent step-section" id="sec-r2-consent" data-step="0">
         <span class="step-chip">Section 1 &middot; Panelist Verification</span>
         <h2 class="section-title">Anonymous Expert Code &amp; RA 10173 Confirmation</h2>
         <p class="section-subtitle">
@@ -130,7 +201,7 @@
 
       <div id="r2-body">
         <!-- PART A: DELPHI CONSENSUS STABILITY -->
-        <section class="card card-accent" id="sec-part-a">
+        <section class="card card-accent step-section" id="sec-part-a" data-step="1">
           <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
             <span class="step-chip">Part A &middot; Group Summary Check (Round 2 Stability)</span>
             <span class="badge badge-navy" id="r1-fetch-badge">Loading Round 1 Summary...</span>
@@ -156,7 +227,7 @@
         </section>
 
         <!-- PART B: SAATY 1-9 AHP GUIDE & INTERACTIVE PAIRWISE -->
-        <section class="card card-accent" id="sec-part-b-guide">
+        <section class="card card-accent step-section" id="sec-part-b-guide" data-step="2">
           <span class="step-chip">Part B &middot; Two-Axis Saaty 1–9 AHP (13 Pairs)</span>
           <h2 class="section-title">Plain-English Saaty 1–9 Guide &amp; Blumentritt Worked Example</h2>
 
@@ -184,7 +255,7 @@
         </section>
 
         <!-- PART B1: MACRO (1 PAIR) -->
-        <section class="card card-accent" id="sec-macro">
+        <section class="card card-accent step-section" id="sec-macro" data-step="2">
           <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
             <span class="step-chip">Part B1 &middot; Macro Axis (1 Pair, m = 2)</span>
             <span class="badge badge-pass" id="macro-cr-badge">CR = 0.0000 (Automatic)</span>
@@ -208,7 +279,7 @@
         </section>
 
         <!-- PART B2: NODE VALUE CLUSTER (6 PAIRS) -->
-        <section class="card card-accent" id="sec-node-ahp">
+        <section class="card card-accent step-section" id="sec-node-ahp" data-step="3">
           <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
             <span class="step-chip">Part B2 &middot; Node Value Cluster (6 Pairs, m = 4, RI<sub>4</sub> = 0.90)</span>
             <span class="badge badge-navy" id="node-answered-badge">0 / 6 pairs answered</span>
@@ -217,6 +288,20 @@
           <p class="section-subtitle">
             Compare the four transit and pedestrian access indicators. Live consistency checks ensure CR &lt; 0.10.
           </p>
+
+          <div class="micro-stepper no-print" id="node-micro-stepper" aria-label="Node AHP Pair Jump">
+            <span class="micro-stepper-label">Node Pairs Jump</span>
+            <div class="micro-stepper-controls">
+              <button type="button" class="micro-arrow-btn btn-arrow-prev" id="node-micro-prev" aria-label="Previous Node pair">
+                <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5L5.5 8L10 12.5"/></svg>
+              </button>
+              <div class="micro-dots" id="node-micro-dots"></div>
+              <button type="button" class="micro-arrow-btn btn-arrow-next" id="node-micro-next" aria-label="Next Node pair">
+                <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5"/></svg>
+              </button>
+            </div>
+            <span class="micro-counter" id="node-micro-counter">01 / 06</span>
+          </div>
 
           <div id="node-pairs-container"></div>
 
@@ -236,7 +321,7 @@
         </section>
 
         <!-- PART B3: PLACE VALUE CLUSTER (6 PAIRS) -->
-        <section class="card card-accent" id="sec-place-ahp">
+        <section class="card card-accent step-section" id="sec-place-ahp" data-step="4">
           <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
             <span class="step-chip">Part B3 &middot; Place Value Cluster (6 Pairs, m = 4, RI<sub>4</sub> = 0.90)</span>
             <span class="badge badge-navy" id="place-answered-badge">0 / 6 pairs answered</span>
@@ -245,6 +330,20 @@
           <p class="section-subtitle">
             Compare the four urban place quality and monsoon flood safety indicators. Live consistency checks ensure CR &lt; 0.10.
           </p>
+
+          <div class="micro-stepper no-print" id="place-micro-stepper" aria-label="Place AHP Pair Jump">
+            <span class="micro-stepper-label">Place Pairs Jump</span>
+            <div class="micro-stepper-controls">
+              <button type="button" class="micro-arrow-btn btn-arrow-prev" id="place-micro-prev" aria-label="Previous Place pair">
+                <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5L5.5 8L10 12.5"/></svg>
+              </button>
+              <div class="micro-dots" id="place-micro-dots"></div>
+              <button type="button" class="micro-arrow-btn btn-arrow-next" id="place-micro-next" aria-label="Next Place pair">
+                <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5"/></svg>
+              </button>
+            </div>
+            <span class="micro-counter" id="place-micro-counter">01 / 06</span>
+          </div>
 
           <div id="place-pairs-container"></div>
 
@@ -264,7 +363,7 @@
         </section>
 
         <!-- GLOBAL PRIORITY PREVIEW + PART C -->
-        <section class="card card-accent" id="sec-part-c">
+        <section class="card card-accent step-section" id="sec-part-c" data-step="5">
           <span class="step-chip">Part C &middot; Global Weight Preview &amp; Design Priorities</span>
           <h2 class="section-title">Composite Two-Axis Global Weights &amp; Blumentritt Design Priorities</h2>
 
@@ -303,8 +402,9 @@
             <span style="font-size:0.86rem; color:var(--text-muted);">
               Exact numeric Saaty ratios and client CR checks are transmitted for auditability.
             </span>
-            <button type="submit" id="r2-submit-btn" class="btn btn-primary">
-              Submit Round 2 &amp; AHP Weights
+            <button type="submit" id="r2-submit-btn" class="btn btn-primary btn-arrow-next">
+              <span>Submit Round 2 &amp; AHP Weights</span>
+              <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5"/></svg>
             </button>
           </div>
         </section>
@@ -328,6 +428,38 @@
       </div>
     </section>
   </main>
+
+  <div class="mission-dock no-print" id="r2-mission-dock" role="region" aria-label="Round 2 Step Controls">
+    <div class="mission-dock-inner">
+      <div class="dock-summary">
+        <span class="dock-readout" id="r2-dock-readout">STEP 01 / 06 &middot; 0/23 ITEMS</span>
+        <div class="dock-missing-wrap" id="r2-missing-wrap">
+          <button type="button" class="dock-missing-btn" id="r2-missing-btn" aria-expanded="false" aria-controls="r2-missing-drawer">
+            <span id="r2-missing-label">Missing Items (23)</span>
+            <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6L8 10.5L12.5 6"/></svg>
+          </button>
+          <div class="dock-drawer hidden" id="r2-missing-drawer" role="region" aria-label="Unanswered Required Items">
+            <div class="dock-drawer-head">
+              <span>Unanswered Required Items</span>
+              <button type="button" class="view-mode-toggle" id="r2-drawer-close" style="height:24px; padding:0 0.45rem; font-size:0.68rem;">Close</button>
+            </div>
+            <div class="dock-drawer-list" id="r2-missing-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dock-actions">
+        <button type="button" class="dock-btn-prev btn-arrow-prev" id="r2-prev-btn" disabled>
+          <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5L5.5 8L10 12.5"/></svg>
+          <span>Previous</span>
+        </button>
+        <button type="button" class="dock-btn-next btn-arrow-next" id="r2-next-btn">
+          <span id="r2-next-label">Next Step</span>
+          <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
 
   <footer class="footer">
     <div class="footer-inner">
@@ -370,7 +502,24 @@
         node: {},           // NV-C1_vs_NV-C2 -> number
         place: {},          // PV-C1_vs_PV-C2 -> number
         latestEvaluation: null,
+        nodeEval: null,
+        placeEval: null,
       };
+
+      const STEP_META = [
+        { num: "01", title: "Expert Code", sectionId: "sec-r2-consent" },
+        { num: "02", title: "R2 Stability", sectionId: "sec-part-a" },
+        { num: "03", title: "Macro Axis", sectionId: "sec-part-b-guide" },
+        { num: "04", title: "Node AHP", sectionId: "sec-node-ahp" },
+        { num: "05", title: "Place AHP", sectionId: "sec-place-ahp" },
+        { num: "06", title: "Review & Submit", sectionId: "sec-part-c" },
+      ];
+
+      let currentStep = 0;
+      let guidedMode = true;
+      let isWithdrawn = false;
+      let isSubmitted = false;
+      const microIndex = { node: 0, place: 0 };
 
       // Build side-by-side table for Part A
       const wsdotBody = document.getElementById("wsdot-tbody");
@@ -380,11 +529,15 @@
         state.r2Notes[kp] = "";
 
         const tr = document.createElement("tr");
+        tr.id = `row-r2-${kp}`;
         const vetoBadge = ind.veto ? ` <span class="badge badge-veto">${ind.veto}</span>` : "";
 
         tr.innerHTML = `
           <td>
-            <div style="font-weight:600; color:var(--nu-indigo);">${ind.code}: ${ind.name}${vetoBadge}</div>
+            <div style="display:flex; align-items:center; flex-wrap:wrap; gap:0.35rem; font-weight:600; color:var(--nu-indigo);">
+              <span>${ind.code}: ${ind.name}</span>${vetoBadge}
+              <span class="done-chip">&#10003; Answered</span>
+            </div>
             <div style="font-size:0.8rem; color:var(--text-muted); margin-top:0.2rem;">${ind.thresholdsShort}</div>
           </td>
           <td id="r1-stats-cell-${ind.code}">
@@ -408,6 +561,7 @@
             Array.from(pillRow.children).forEach((c) => c.classList.remove("active"));
             btn.classList.add("active");
             state.r2Ratings[kp] = v;
+            tr.classList.add("criterion-complete");
             document.getElementById("err-part-a").classList.add("hidden");
             updateProgress();
           });
@@ -529,7 +683,10 @@
           card.innerHTML = `
             <div class="ahp-pair-header">
               <span style="font-weight:600; color:var(--nu-indigo); font-size:0.9rem;">Pair ${idx + 1} of ${pairs.length}: ${a} vs. ${b}</span>
-              <span class="badge badge-warn hidden" id="flag-badge-${pairKey}">Review for CR &lt; 0.10</span>
+              <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+                <span class="done-chip">&#10003; Answered</span>
+                <span class="badge badge-warn hidden" id="flag-badge-${pairKey}">Review for CR &lt; 0.10</span>
+              </div>
             </div>
             <div class="ahp-pair-sides">
               <div class="ahp-side ahp-side-left">
@@ -559,7 +716,11 @@
               Array.from(bar.children).forEach((c) => c.classList.remove("active"));
               btn.classList.add("active");
               state[clusterKey][pairKey] = sb.val;
+              card.classList.add("criterion-complete");
               document.getElementById(`readout-${pairKey}`).textContent = ahp.formatSaatyRatio(sb.val, a, b);
+              if (clusterKey === "node" || clusterKey === "place") {
+                microIndex[clusterKey] = idx;
+              }
               recalculateAHP();
               updateProgress();
             });
@@ -583,6 +744,63 @@
         title: `${code}: ${indByCode[code].name}`,
         sub: indByCode[code].thresholdsShort,
       }));
+
+      // Micro-steppers for Node AHP (6 pairs) and Place AHP (6 pairs)
+      function initPairMicroStepper(clusterKey, pairs) {
+        const dotsWrap = document.getElementById(`${clusterKey}-micro-dots`);
+        const prevBtn = document.getElementById(`${clusterKey}-micro-prev`);
+        const nextBtn = document.getElementById(`${clusterKey}-micro-next`);
+        const counter = document.getElementById(`${clusterKey}-micro-counter`);
+
+        function jumpTo(idx, scroll) {
+          const clamped = Math.max(0, Math.min(pairs.length - 1, idx));
+          microIndex[clusterKey] = clamped;
+          renderPairMicro(clusterKey, pairs);
+          if (scroll) {
+            const [a, b] = pairs[clamped];
+            document.getElementById(`pair-card-${a}_vs_${b}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        }
+
+        pairs.forEach(([a, b], idx) => {
+          const dot = document.createElement("button");
+          dot.type = "button";
+          dot.className = "micro-dot";
+          dot.title = `Pair ${idx + 1}: ${a} vs. ${b}`;
+          dot.setAttribute("aria-label", `Jump to Pair ${idx + 1}: ${a} versus ${b}`);
+          dot.addEventListener("click", () => jumpTo(idx, true));
+          dotsWrap.appendChild(dot);
+        });
+
+        prevBtn.addEventListener("click", () => jumpTo(microIndex[clusterKey] - 1, true));
+        nextBtn.addEventListener("click", () => jumpTo(microIndex[clusterKey] + 1, true));
+        if (counter) counter.textContent = `01 / ${String(pairs.length).padStart(2, "0")}`;
+      }
+
+      function renderPairMicro(clusterKey, pairs) {
+        const dots = document.querySelectorAll(`#${clusterKey}-micro-dots .micro-dot`);
+        const prevBtn = document.getElementById(`${clusterKey}-micro-prev`);
+        const nextBtn = document.getElementById(`${clusterKey}-micro-next`);
+        const counter = document.getElementById(`${clusterKey}-micro-counter`);
+        const idx = microIndex[clusterKey];
+
+        dots.forEach((dot, i) => {
+          const [a, b] = pairs[i];
+          const pk = `${a}_vs_${b}`;
+          const done = typeof state[clusterKey][pk] === "number";
+          const cardEl = document.getElementById(`pair-card-${pk}`);
+          const flagged = Boolean(cardEl && cardEl.classList.contains("pair-flagged"));
+          dot.classList.toggle("is-done", done);
+          dot.classList.toggle("is-current", i === idx);
+          dot.classList.toggle("is-flagged", flagged);
+        });
+        if (prevBtn) prevBtn.disabled = idx <= 0;
+        if (nextBtn) nextBtn.disabled = idx >= pairs.length - 1;
+        if (counter) counter.textContent = `${String(idx + 1).padStart(2, "0")} / ${String(pairs.length).padStart(2, "0")}`;
+      }
+
+      initPairMicroStepper("node", ahp.NV_PAIRS);
+      initPairMicroStepper("place", ahp.PV_PAIRS);
 
       // Intermediate values toggle (8, 6, 4, 2)
       document.getElementById("toggle-intermediate-btn").addEventListener("click", (e) => {
@@ -660,6 +878,31 @@
         return res;
       }
 
+      function syncCockpitCR() {
+        const nodeEl = document.getElementById("r2-spec-cr-node");
+        const placeEl = document.getElementById("r2-spec-cr-place");
+
+        if (nodeEl) {
+          nodeEl.classList.remove("is-pass", "is-fail");
+          if (state.nodeEval) {
+            nodeEl.textContent = state.nodeEval.cr.toFixed(3);
+            nodeEl.classList.add(state.nodeEval.consistent ? "is-pass" : "is-fail");
+          } else {
+            nodeEl.textContent = "\u2014";
+          }
+        }
+
+        if (placeEl) {
+          placeEl.classList.remove("is-pass", "is-fail");
+          if (state.placeEval) {
+            placeEl.textContent = state.placeEval.cr.toFixed(3);
+            placeEl.classList.add(state.placeEval.consistent ? "is-pass" : "is-fail");
+          } else {
+            placeEl.textContent = "\u2014";
+          }
+        }
+      }
+
       function recalculateAHP() {
         let macroRes = null;
         if (Object.keys(state.macro).length === 1) {
@@ -671,6 +914,9 @@
 
         const nodeRes = updateClusterPanel("node", ahp.NV_CODES, ahp.NV_PAIRS, state.node);
         const placeRes = updateClusterPanel("place", ahp.PV_CODES, ahp.PV_PAIRS, state.place);
+        state.nodeEval = nodeRes;
+        state.placeEval = placeRes;
+        syncCockpitCR();
 
         const globalBadge = document.getElementById("global-status-badge");
         if (macroRes && nodeRes && placeRes) {
@@ -694,6 +940,121 @@
             Object.keys(state.place).length;
           globalBadge.textContent = `${totalAnswered} / 13 Pairs Answered`;
         }
+
+        renderPairMicro("node", ahp.NV_PAIRS);
+        renderPairMicro("place", ahp.PV_PAIRS);
+      }
+
+      // Guided 6-step navigation & Mission Dock
+      const stepSections = Array.from(document.querySelectorAll(".step-section"));
+      const milestoneBtns = Array.from(document.querySelectorAll(".milestone-rail .milestone-btn"));
+      const mobDots = Array.from(document.querySelectorAll("#r2-mob-dots .mobile-dot"));
+      const viewToggleBtn = document.getElementById("r2-view-toggle");
+      const prevStepBtn = document.getElementById("r2-prev-btn");
+      const nextStepBtn = document.getElementById("r2-next-btn");
+      const nextStepLabel = document.getElementById("r2-next-label");
+      const missingBtn = document.getElementById("r2-missing-btn");
+      const missingDrawer = document.getElementById("r2-missing-drawer");
+      const missingList = document.getElementById("r2-missing-list");
+      const drawerCloseBtn = document.getElementById("r2-drawer-close");
+
+      function setDrawerOpen(open) {
+        if (!missingDrawer || !missingBtn) return;
+        missingDrawer.classList.toggle("hidden", !open);
+        missingBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      }
+
+      function applyStepVisibility() {
+        const r2Body = document.getElementById("r2-body");
+        const dock = document.getElementById("r2-mission-dock");
+        const telemetry = document.getElementById("r2-telemetry-bar");
+
+        if (isSubmitted) {
+          dock?.classList.add("hidden");
+          telemetry?.classList.add("hidden");
+          document.body.classList.remove("has-mission-dock");
+          return;
+        }
+
+        if (isWithdrawn) {
+          r2Body.classList.add("hidden");
+          dock?.classList.add("hidden");
+          telemetry?.classList.add("hidden");
+          document.body.classList.remove("has-mission-dock");
+          document.getElementById("sec-r2-consent")?.classList.remove("step-hidden");
+          setDrawerOpen(false);
+          return;
+        }
+
+        r2Body.classList.remove("hidden");
+        dock?.classList.remove("hidden");
+        telemetry?.classList.remove("hidden");
+        document.body.classList.add("has-mission-dock");
+
+        stepSections.forEach((sec) => {
+          const stepIdx = Number(sec.dataset.step);
+          if (guidedMode) {
+            sec.classList.toggle("step-hidden", stepIdx !== currentStep);
+          } else {
+            sec.classList.remove("step-hidden");
+          }
+        });
+      }
+
+      function goToStep(stepIdx, opts) {
+        const options = opts || { scroll: true };
+        if (isWithdrawn || isSubmitted) return;
+        currentStep = Math.max(0, Math.min(STEP_META.length - 1, stepIdx));
+        applyStepVisibility();
+        updateProgress();
+        if (options.scroll) {
+          const target = document.getElementById(STEP_META[currentStep].sectionId);
+          if (target) {
+            window.requestAnimationFrame(() => {
+              target.scrollIntoView({ behavior: "smooth", block: "start" });
+            });
+          }
+        }
+      }
+
+      function getMissingItems() {
+        const missing = [];
+        if (!document.getElementById("Expert_Code").value) {
+          missing.push({ step: 0, stepLabel: "Step 01", label: "Assigned Expert Code", targetId: "group-r2-expcode" });
+        }
+        if (!document.querySelector('input[name="Consent_R2"]:checked')) {
+          missing.push({ step: 0, stepLabel: "Step 01", label: "RA 10173 Participation Confirmation", targetId: "group-r2-consent" });
+        }
+
+        cfg.INDICATORS.forEach((ind) => {
+          const kp = ind.code.replace("-", "_");
+          if (state.r2Ratings[kp] === null) {
+            missing.push({ step: 1, stepLabel: "Step 02", label: `Part A: ${ind.code} Rating (1–5)`, targetId: `row-r2-${kp}` });
+          }
+        });
+
+        ahp.MACRO_PAIRS.forEach(([a, b]) => {
+          const pk = `${a}_vs_${b}`;
+          if (typeof state.macro[pk] !== "number") {
+            missing.push({ step: 2, stepLabel: "Step 03", label: `Macro Axis: ${a} vs. ${b}`, targetId: `pair-card-${pk}` });
+          }
+        });
+
+        ahp.NV_PAIRS.forEach(([a, b]) => {
+          const pk = `${a}_vs_${b}`;
+          if (typeof state.node[pk] !== "number") {
+            missing.push({ step: 3, stepLabel: "Step 04", label: `Node AHP: ${a} vs. ${b}`, targetId: `pair-card-${pk}` });
+          }
+        });
+
+        ahp.PV_PAIRS.forEach(([a, b]) => {
+          const pk = `${a}_vs_${b}`;
+          if (typeof state.place[pk] !== "number") {
+            missing.push({ step: 4, stepLabel: "Step 05", label: `Place AHP: ${a} vs. ${b}`, targetId: `pair-card-${pk}` });
+          }
+        });
+
+        return missing;
       }
 
       // Consent Gate & Progress
@@ -705,10 +1066,10 @@
           });
         }
         if (input.name === "Consent_R2") {
-          const withdraw = input.value === "I wish to withdraw from Round 2.";
-          document.getElementById("r2-body").classList.toggle("hidden", withdraw);
-          document.getElementById("r2-withdraw-card").classList.toggle("hidden", !withdraw);
+          isWithdrawn = input.value === "I wish to withdraw from Round 2.";
+          document.getElementById("r2-withdraw-card").classList.toggle("hidden", !isWithdrawn);
           document.getElementById("err-r2-consent").classList.add("hidden");
+          applyStepVisibility();
         }
         if (input.id === "Expert_Code" && input.value) {
           document.getElementById("err-r2-expcode").classList.add("hidden");
@@ -716,19 +1077,175 @@
         updateProgress();
       });
 
+      milestoneBtns.forEach((btn) => {
+        btn.addEventListener("click", () => goToStep(Number(btn.dataset.step), { scroll: true }));
+      });
+
+      mobDots.forEach((dot) => {
+        dot.addEventListener("click", () => goToStep(Number(dot.dataset.step), { scroll: true }));
+      });
+
+      viewToggleBtn.addEventListener("click", () => {
+        guidedMode = !guidedMode;
+        viewToggleBtn.textContent = guidedMode ? "All Sections" : "Guided Steps";
+        viewToggleBtn.setAttribute("aria-pressed", guidedMode ? "false" : "true");
+        viewToggleBtn.classList.toggle("is-active", !guidedMode);
+        applyStepVisibility();
+        updateProgress();
+      });
+
+      prevStepBtn.addEventListener("click", () => {
+        if (currentStep > 0) goToStep(currentStep - 1, { scroll: true });
+      });
+
+      nextStepBtn.addEventListener("click", () => {
+        if (currentStep < STEP_META.length - 1) {
+          goToStep(currentStep + 1, { scroll: true });
+        } else {
+          const form = document.getElementById("round2-form");
+          if (typeof form.requestSubmit === "function") {
+            form.requestSubmit();
+          } else {
+            document.getElementById("r2-submit-btn").click();
+          }
+        }
+      });
+
+      missingBtn.addEventListener("click", () => {
+        const isOpen = !missingDrawer.classList.contains("hidden");
+        setDrawerOpen(!isOpen);
+      });
+
+      drawerCloseBtn.addEventListener("click", () => setDrawerOpen(false));
+
+      document.addEventListener("click", (e) => {
+        const wrap = document.getElementById("r2-missing-wrap");
+        if (wrap && !wrap.contains(e.target)) {
+          setDrawerOpen(false);
+        }
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          setDrawerOpen(false);
+          return;
+        }
+        if (e.altKey && !isWithdrawn && !isSubmitted) {
+          if (e.key === "ArrowLeft" && currentStep > 0) {
+            e.preventDefault();
+            goToStep(currentStep - 1, { scroll: true });
+          } else if (e.key === "ArrowRight" && currentStep < STEP_META.length - 1) {
+            e.preventDefault();
+            goToStep(currentStep + 1, { scroll: true });
+          }
+        }
+      });
+
       function updateProgress() {
-        let answered = 0;
+        const missing = getMissingItems();
         const total = 23; // ExpCode(1) + ConsentR2(1) + 8 Part A + 13 Part B
-        if (document.getElementById("Expert_Code").value) answered++;
-        if (document.querySelector('input[name="Consent_R2"]:checked')) answered++;
-        answered += Object.values(state.r2Ratings).filter((v) => v !== null).length;
-        answered += Object.keys(state.macro).length + Object.keys(state.node).length + Object.keys(state.place).length;
+        const answered = total - missing.length;
         const pct = Math.round((answered / total) * 100);
+
         document.getElementById("r2-progress-label").textContent =
           `Completion Progress: ${answered} / ${total} required items answered (${pct}%)`;
         document.getElementById("r2-progress-bar").style.width = `${pct}%`;
+
+        const topFill = document.getElementById("r2-top-progress-fill");
+        if (topFill) topFill.style.width = `${pct}%`;
+
+        const specItems = document.getElementById("r2-spec-items");
+        const specStatus = document.getElementById("r2-spec-status");
+        if (specItems) specItems.textContent = `${answered} / ${total}`;
+        syncCockpitCR();
+
+        if (specStatus) {
+          specStatus.classList.remove("is-ready", "is-warn", "is-fail");
+          const allAnswered = answered === total && !isWithdrawn;
+          if (allAnswered && state.latestEvaluation && !state.latestEvaluation.allConsistent) {
+            specStatus.textContent = "Review CR";
+            specStatus.classList.add("is-warn");
+          } else if (allAnswered) {
+            specStatus.textContent = "Ready to Submit";
+            specStatus.classList.add("is-ready");
+          } else {
+            specStatus.textContent = "In Progress";
+          }
+        }
+
+        // Per-step completion
+        const missingPerStep = [0, 0, 0, 0, 0, 0];
+        missing.forEach((m) => {
+          missingPerStep[m.step] = (missingPerStep[m.step] || 0) + 1;
+        });
+        const allComplete = missing.length === 0 && !isWithdrawn;
+
+        milestoneBtns.forEach((btn, idx) => {
+          const done = idx === 5 ? allComplete : (missingPerStep[idx] === 0 && !(idx === 0 && isWithdrawn));
+          btn.classList.toggle("is-done", done);
+          btn.classList.toggle("is-active", idx === currentStep);
+          const nodeEl = btn.querySelector(".milestone-node");
+          if (nodeEl) nodeEl.textContent = done ? "\u25C6" : "\u25C7";
+        });
+
+        mobDots.forEach((dot, idx) => {
+          const done = idx === 5 ? allComplete : (missingPerStep[idx] === 0 && !(idx === 0 && isWithdrawn));
+          dot.classList.toggle("is-done", done);
+          dot.classList.toggle("is-active", idx === currentStep);
+        });
+
+        const meta = STEP_META[currentStep];
+        const mobNum = document.getElementById("r2-mob-step-num");
+        const mobTitle = document.getElementById("r2-mob-step-title");
+        if (mobNum) mobNum.textContent = `STEP ${meta.num} / 06`;
+        if (mobTitle) mobTitle.textContent = meta.title;
+
+        const dockReadout = document.getElementById("r2-dock-readout");
+        if (dockReadout) {
+          dockReadout.textContent = `STEP ${meta.num} / 06 \u00B7 ${answered}/${total} ITEMS`;
+        }
+
+        const missingLabel = document.getElementById("r2-missing-label");
+        if (missingLabel) {
+          missingLabel.textContent =
+            missing.length === 0 ? "All 23 Complete" : `Missing Items (${missing.length})`;
+        }
+        missingBtn.classList.toggle("is-complete", missing.length === 0);
+
+        if (missingList) {
+          if (missing.length === 0) {
+            missingList.innerHTML = `<div class="dock-drawer-empty">All 23 required items are answered and ready for review.</div>`;
+          } else {
+            missingList.innerHTML = "";
+            missing.forEach((item) => {
+              const btn = document.createElement("button");
+              btn.type = "button";
+              btn.className = "drawer-jump-item";
+              btn.innerHTML = `<span>${item.label}</span><span class="drawer-jump-step">${item.stepLabel}</span>`;
+              btn.addEventListener("click", () => {
+                setDrawerOpen(false);
+                goToStep(item.step, { scroll: false });
+                window.requestAnimationFrame(() => {
+                  document.getElementById(item.targetId)?.scrollIntoView({ behavior: "smooth", block: "center" });
+                });
+              });
+              missingList.appendChild(btn);
+            });
+          }
+        }
+
+        prevStepBtn.disabled = currentStep === 0;
+        const onLastStep = currentStep === STEP_META.length - 1;
+        nextStepBtn.classList.toggle("is-submit", onLastStep);
+        if (nextStepLabel) {
+          nextStepLabel.textContent = onLastStep ? "Submit Round 2 & AHP" : "Next Step";
+        }
+
+        renderPairMicro("node", ahp.NV_PAIRS);
+        renderPairMicro("place", ahp.PV_PAIRS);
       }
 
+      applyStepVisibility();
       updateProgress();
 
       // Validation & Payload Builder
@@ -764,7 +1281,13 @@
         }
 
         if (firstErr) {
-          firstErr.scrollIntoView({ behavior: "smooth", block: "center" });
+          const errSec = firstErr.closest(".step-section");
+          if (errSec && typeof errSec.dataset.step !== "undefined") {
+            goToStep(Number(errSec.dataset.step), { scroll: false });
+          }
+          window.requestAnimationFrame(() => {
+            firstErr.scrollIntoView({ behavior: "smooth", block: "center" });
+          });
           return { valid: false, withdrawn: false };
         }
         return { valid: true, withdrawn: false };
@@ -843,7 +1366,17 @@
 
       function showR2Receipt(payload, evalRes, deliveryStatus) {
         lastR2Payload = { ...payload, Global_Weights: evalRes.globalWeights };
+        isSubmitted = true;
+        setDrawerOpen(false);
         document.getElementById("round2-form").classList.add("hidden");
+        document.getElementById("r2-mission-dock")?.classList.add("hidden");
+        document.getElementById("r2-telemetry-bar")?.classList.add("hidden");
+        document.querySelector(".context-brief")?.classList.add("hidden");
+        document.body.classList.remove("has-mission-dock");
+        try {
+          localStorage.setItem("blumentritt_r2_done", "1");
+        } catch (_err) {}
+
         const card = document.getElementById("r2-receipt-card");
         card.classList.remove("hidden");
 
@@ -945,7 +1478,15 @@
 
       document.getElementById("r2-review-inconsistent-btn").addEventListener("click", () => {
         const flagged = document.querySelector(".ahp-pair-card.pair-flagged");
-        if (flagged) flagged.scrollIntoView({ behavior: "smooth", block: "center" });
+        if (flagged) {
+          const sec = flagged.closest(".step-section");
+          if (sec && typeof sec.dataset.step !== "undefined") {
+            goToStep(Number(sec.dataset.step), { scroll: false });
+          }
+          window.requestAnimationFrame(() => {
+            flagged.scrollIntoView({ behavior: "smooth", block: "center" });
+          });
+        }
       });
 
       document.getElementById("r2-force-submit-btn").addEventListener("click", () => {

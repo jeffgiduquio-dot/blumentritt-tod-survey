@@ -26,10 +26,47 @@
         <a class="nav-link" href="#method">Method</a>
         <a class="nav-link" href="#criteria">Criteria</a>
         <a class="nav-link" href="#participate">Participate</a>
-        <a class="nav-cta" id="nav-r1" href="round1.html">Begin Survey</a>
+        <a class="nav-cta btn-arrow-next" id="nav-r1" href="round1.html">
+          <span>Begin Survey</span>
+          <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5"/></svg>
+        </a>
       </nav>
     </div>
+    <div class="nav-progress-track" aria-hidden="true"><div class="nav-progress-fill" id="hub-scroll-fill"></div></div>
   </header>
+
+  <aside class="section-rail no-print" aria-label="Section Navigation">
+    <a class="rail-node is-active" href="#overview" data-section="overview">
+      <span class="rail-label">01 Overview</span>
+      <span class="rail-tick" aria-hidden="true"></span>
+    </a>
+    <a class="rail-node" href="#the-site" data-section="the-site">
+      <span class="rail-label">02 The Site</span>
+      <span class="rail-tick" aria-hidden="true"></span>
+    </a>
+    <a class="rail-node" href="#method" data-section="method">
+      <span class="rail-label">03 Method</span>
+      <span class="rail-tick" aria-hidden="true"></span>
+    </a>
+    <a class="rail-node" href="#criteria" data-section="criteria">
+      <span class="rail-label">04 Criteria</span>
+      <span class="rail-tick" aria-hidden="true"></span>
+    </a>
+    <a class="rail-node" href="#participate" data-section="participate">
+      <span class="rail-label">05 Survey</span>
+      <span class="rail-tick" aria-hidden="true"></span>
+    </a>
+  </aside>
+
+  <div class="hub-arrow-dock no-print" role="navigation" aria-label="Section Step Controls">
+    <button type="button" class="hub-arrow-btn btn-arrow-up" id="hub-prev-btn" aria-label="Previous section or back to top" title="Previous section" disabled>
+      <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10L8 5.5L12.5 10"/></svg>
+    </button>
+    <button type="button" class="hub-arrow-btn is-primary btn-arrow-down" id="hub-next-btn" aria-label="Next section" title="Next section">
+      <span id="hub-next-label">Next</span>
+      <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6L8 10.5L12.5 6"/></svg>
+    </button>
+  </div>
 
   <main>
     <!-- 50/50 Split Architectural Hero -->
@@ -46,8 +83,14 @@
             Researcher: Jonas Jeff Eta Giduquio (2022-104446) &middot; Adviser: Ar. Jemnerey B. Co, UAP, RMP, SO2, MMEnP
           </div>
           <div class="split-hero-actions">
-            <a class="hero-btn-rect" href="#participate">Go to Questionnaires</a>
-            <a class="hero-link-quiet" href="#overview">Explore the Study</a>
+            <a class="hero-btn-rect btn-arrow-next" href="#participate">
+              <span>Go to Questionnaires</span>
+              <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8h9"/><path d="M8.5 4l4 4-4 4"/></svg>
+            </a>
+            <a class="hero-link-quiet btn-arrow-down" href="#overview">
+              <span>Explore the Study</span>
+              <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6L8 10.5L12.5 6"/></svg>
+            </a>
           </div>
         </div>
       </div>
@@ -239,27 +282,39 @@
         <div class="participate-split" aria-label="Survey Rounds">
           <article class="participate-col step-one">
             <div>
-              <div class="participate-kicker">Step 01 &middot; Approx. 10 Minutes</div>
+              <div class="participate-head">
+                <div class="participate-kicker">Step 01 &middot; Approx. 10 Minutes</div>
+                <span class="step-status-pill" id="hub-r1-status">Open</span>
+              </div>
               <h3>Review Criteria &amp; Cutoffs</h3>
               <p>
                 Rate how essential each of the eight physical street and flood criteria is for Blumentritt, check whether the proposed 3–1–0 cutoffs match actual Manila street conditions, confirm the sidewalk and flood safeguards, and note any missing observable factor.
               </p>
             </div>
             <div>
-              <a id="cta-r1" href="round1.html" class="btn btn-primary">Launch Round 1 Survey</a>
+              <a id="cta-r1" href="round1.html" class="btn btn-primary btn-arrow-next">
+                <span>Launch Round 1 Survey</span>
+                <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8h9"/><path d="M8.5 4l4 4-4 4"/></svg>
+              </a>
             </div>
           </article>
 
           <article class="participate-col step-two">
             <div>
-              <div class="participate-kicker">Step 02 &middot; Approx. 12–15 Minutes</div>
+              <div class="participate-head">
+                <div class="participate-kicker">Step 02 &middot; Approx. 12–15 Minutes</div>
+                <span class="step-status-pill" id="hub-r2-status">Open</span>
+              </div>
               <h3>Group Check &amp; Priority Weights</h3>
               <p>
                 Review the anonymous panel summary from Round 1 to confirm or adjust your ratings, then complete thirteen side-by-side comparisons deciding which Node Value and Place Value factors carry greater weight around Blumentritt, guided by a live consistency check.
               </p>
             </div>
             <div>
-              <a id="cta-r2" href="round2.html" class="btn btn-gold">Launch Round 2 &amp; Weighting</a>
+              <a id="cta-r2" href="round2.html" class="btn btn-gold btn-arrow-next">
+                <span>Launch Round 2 &amp; Weighting</span>
+                <svg class="arrow-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8h9"/><path d="M8.5 4l4 4-4 4"/></svg>
+              </a>
             </div>
           </article>
         </div>
@@ -312,6 +367,28 @@
         if (el) el.href = cfg.buildLinkWithEndpoint("round2.html");
       });
 
+      // Local device completion status pills on Step 01 and Step 02
+      function applyDeviceStatus(pillId, storageKey) {
+        const pill = document.getElementById(pillId);
+        if (!pill) return;
+        let done = false;
+        try {
+          done = localStorage.getItem(storageKey) === "1";
+        } catch (_err) {
+          done = false;
+        }
+        if (done) {
+          pill.textContent = "Completed on this device";
+          pill.classList.add("is-completed");
+        } else {
+          pill.textContent = "Open";
+          pill.classList.remove("is-completed");
+        }
+      }
+      applyDeviceStatus("hub-r1-status", "blumentritt_r1_done");
+      applyDeviceStatus("hub-r2-status", "blumentritt_r2_done");
+
+      // Render Eight Criteria ledger
       const grid = document.getElementById("indicator-preview-grid");
       if (grid) {
         const nv = cfg.INDICATORS.filter((i) => i.axisShort === "NV");
@@ -362,6 +439,139 @@
           )
         );
       }
+
+      // Scroll depth hairline + Section Rail (IntersectionObserver) + Hub Arrow Dock
+      const sectionIds = ["overview", "the-site", "method", "criteria", "participate"];
+      const sectionEls = sectionIds.map((id) => document.getElementById(id)).filter(Boolean);
+      const railNodes = Array.from(document.querySelectorAll(".section-rail .rail-node"));
+      const scrollFill = document.getElementById("hub-scroll-fill");
+      const prevBtn = document.getElementById("hub-prev-btn");
+      const nextBtn = document.getElementById("hub-next-btn");
+      const nextLabel = document.getElementById("hub-next-label");
+
+      let activeIdx = 0;
+      let inHero = true;
+
+      function updateRailAndDock() {
+        railNodes.forEach((node, idx) => {
+          node.classList.toggle("is-active", idx === activeIdx);
+          node.classList.toggle("is-passed", idx < activeIdx);
+        });
+
+        if (prevBtn) {
+          prevBtn.disabled = inHero && window.scrollY < 80;
+        }
+        if (nextBtn) {
+          const atLast = !inHero && activeIdx >= sectionEls.length - 1;
+          nextBtn.disabled = atLast;
+          if (nextLabel) {
+            nextLabel.textContent = atLast ? "Survey" : "Next";
+          }
+        }
+      }
+
+      function updateScrollProgress() {
+        const docEl = document.documentElement;
+        const maxScroll = Math.max(0, docEl.scrollHeight - window.innerHeight);
+        const pct = maxScroll > 0 ? Math.min(100, Math.max(0, (window.scrollY / maxScroll) * 100)) : 0;
+        if (scrollFill) {
+          scrollFill.style.width = `${pct.toFixed(2)}%`;
+        }
+
+        const firstEl = sectionEls[0];
+        const firstTop = firstEl ? firstEl.getBoundingClientRect().top : 0;
+        inHero = firstTop > window.innerHeight * 0.42;
+
+        // Ensure reaching page bottom activates final Survey section
+        if (maxScroll > 0 && window.scrollY >= maxScroll - 36) {
+          activeIdx = sectionEls.length - 1;
+          inHero = false;
+        } else if (inHero) {
+          activeIdx = 0;
+        }
+
+        updateRailAndDock();
+      }
+
+      if ("IntersectionObserver" in window && sectionEls.length > 0) {
+        const visibilityMap = new Map();
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              visibilityMap.set(entry.target.id, entry.isIntersecting ? entry.intersectionRatio : 0);
+            });
+            let bestIdx = activeIdx;
+            let bestRatio = 0;
+            sectionIds.forEach((id, idx) => {
+              const r = visibilityMap.get(id) || 0;
+              if (r > bestRatio) {
+                bestRatio = r;
+                bestIdx = idx;
+              }
+            });
+            if (bestRatio > 0) {
+              activeIdx = bestIdx;
+              inHero = false;
+              updateRailAndDock();
+            }
+          },
+          {
+            rootMargin: "-18% 0px -48% 0px",
+            threshold: [0, 0.1, 0.25, 0.5, 0.75],
+          }
+        );
+        sectionEls.forEach((el) => observer.observe(el));
+      }
+
+      let rafPending = false;
+      function scheduleScrollUpdate() {
+        if (rafPending) return;
+        rafPending = true;
+        window.requestAnimationFrame(() => {
+          rafPending = false;
+          updateScrollProgress();
+        });
+      }
+
+      window.addEventListener("scroll", scheduleScrollUpdate, { passive: true });
+      window.addEventListener("resize", scheduleScrollUpdate, { passive: true });
+
+      railNodes.forEach((node, idx) => {
+        node.addEventListener("click", (e) => {
+          const target = sectionEls[idx];
+          if (!target) return;
+          e.preventDefault();
+          activeIdx = idx;
+          inHero = false;
+          updateRailAndDock();
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+
+      if (prevBtn) {
+        prevBtn.addEventListener("click", () => {
+          if (inHero || activeIdx <= 0) {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+            return;
+          }
+          const targetIdx = activeIdx - 1;
+          activeIdx = targetIdx;
+          updateRailAndDock();
+          sectionEls[targetIdx]?.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener("click", () => {
+          const targetIdx = inHero ? 0 : Math.min(sectionEls.length - 1, activeIdx + 1);
+          activeIdx = targetIdx;
+          inHero = false;
+          updateRailAndDock();
+          sectionEls[targetIdx]?.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      }
+
+      updateScrollProgress();
     })();
   </script>
 </body>
