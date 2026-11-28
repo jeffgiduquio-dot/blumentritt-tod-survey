@@ -3,213 +3,297 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Blumentritt Catchment TOD Expert Survey | National University – Manila</title>
+  <title>Blumentritt Catchment TOD Suitability Study | National University – Manila</title>
   <link rel="icon" type="image/png" href="assets/nu-manila-logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="nu-header">
-    <div class="nu-header-inner">
-      <div class="nu-brand">
-        <div class="nu-crest">
-          <img src="assets/nu-manila-logo.png" alt="National University – Manila Logo" class="nu-logo-img" />
-        </div>
-        <div>
-          <div class="nu-brand-kicker">National University – Manila &bull; College of Architecture, Planning, and Sustainable Built Environment</div>
-          <h1>Blumentritt Catchment TOD Suitability Expert Survey</h1>
-          <div class="nu-brand-meta">
-            BS Architecture Thesis (ADSGN9AS) &bull; Researcher: <strong>Jonas Jeff Eta Giduquio</strong> (Student No. 2022-104446) &bull;
-            Adviser: <strong>Ar. Jemnerey B. Co, UAP, RMP, SO2, MMEnP</strong>
-          </div>
-        </div>
-      </div>
-      <nav class="nu-header-nav" aria-label="Survey Navigation">
-        <a class="nav-pill active" href="index.html">Study Hub</a>
-        <a class="nav-pill" id="nav-r1" href="round1.html">Round 1 (Review)</a>
-        <a class="nav-pill" id="nav-r2" href="round2.html">Round 2 (Weights)</a>
+  <header class="site-nav">
+    <div class="site-nav-inner">
+      <a href="index.html" class="site-brand">
+        <img src="assets/nu-manila-logo.png" alt="National University – Manila" class="site-brand-logo" />
+        <span class="site-brand-text">
+          <span class="site-brand-inst">National University – Manila</span>
+          <span class="site-brand-study">Blumentritt TOD Study</span>
+        </span>
+      </a>
+      <nav class="site-nav-links" aria-label="Primary Navigation">
+        <a class="nav-link" href="#overview">Overview</a>
+        <a class="nav-link" href="#the-site">The Site</a>
+        <a class="nav-link" href="#method">Method</a>
+        <a class="nav-link" href="#criteria">Criteria</a>
+        <a class="nav-link" href="#participate">Participate</a>
+        <a class="nav-cta" id="nav-r1" href="round1.html">Begin Survey</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
-    <!-- Study Context & Rationale Card -->
-    <section class="card card-accent">
-      <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.75rem; margin-bottom:0.65rem;">
-        <div>
-          <span class="step-chip">Study Overview &amp; Rationale</span>
-          <h2 class="section-title" style="margin-top:0.5rem;">
+  <main>
+    <!-- 50/50 Split Architectural Hero -->
+    <section class="split-hero" aria-label="Study Introduction">
+      <div class="split-hero-copy">
+        <div class="split-hero-copy-inner">
+          <h1>Blumentritt Catchment TOD Suitability Study</h1>
+          <div class="hero-rule" aria-hidden="true"></div>
+          <p class="split-hero-subtitle">
             Spatial Multi-Criteria Evaluation of Transit-Oriented Development Suitability Within the NSCR–LRT-1 Blumentritt Catchment Across Tondo and Santa Cruz, Manila
-          </h2>
-        </div>
-        <span class="badge badge-gold">Target Submission: March 2027</span>
-      </div>
-
-      <p style="margin-top:0.2rem;">
-        Thank you for sharing your Philippine expertise in architecture, urban planning, transport engineering, Manila zoning, or flood resilience.
-        Below is a brief summary of what is happening around Blumentritt and why your evaluation matters.
-      </p>
-
-      <div class="grid-3" style="margin:0.9rem 0 0.5rem;">
-        <div class="rationale-box node-card">
-          <h3>1. What Is Happening at Blumentritt</h3>
-          <p>
-            The existing <strong>LRT-1 Blumentritt Station</strong> on Rizal Avenue is being paired with the new
-            <strong>4-storey NSCR elevated station</strong> and a <strong>50 m pedestrian skybridge</strong>, turning this historic rail–jeepney–market crossing into a major dual-rail hub connecting Manila to Bulacan and Laguna.
           </p>
-        </div>
-        <div class="rationale-box place-card">
-          <h3>2. The Problem Being Studied</h3>
-          <p>
-            A rail station alone does not make a walkable, commuter-friendly neighborhood. Around Blumentritt Market, Tondo, and Santa Cruz, narrow or vendor-blocked sidewalks, missing PWD ramps, scarce open space, and recurring habagat floods limit safe Transit-Oriented Development (TOD).
-          </p>
-        </div>
-        <div class="rationale-box">
-          <h3>3. Thesis Goal &amp; Your Role</h3>
-          <p>
-            This thesis maps street-by-street physical readiness for TOD around Blumentritt using <strong>8 physical street &amp; flood criteria</strong>. You will first confirm the <strong>8 criteria &amp; cutoffs</strong> (Round 1), then weigh <strong>which factors matter most</strong> (Round 2).
-          </p>
-        </div>
-      </div>
-
-      <!-- Real Philippine Transit Context Strip -->
-      <div class="site-gallery-strip" aria-label="Blumentritt and Manila Rail Streetscape Context">
-        <div class="site-photo-card" style="background-image:url('assets/bg-blumentritt-lrt1.jpg');">
-          <div class="site-photo-caption">
-            <strong>LRT-1 Blumentritt Station</strong>
-            <span>Elevated Rizal Avenue viaduct anchoring daily foot and jeepney traffic between Tondo and Santa Cruz.</span>
+          <div class="split-hero-meta">
+            BS Architecture Thesis (ADSGN9AS) &middot; College of Architecture, Planning, and Sustainable Built Environment<br />
+            Researcher: Jonas Jeff Eta Giduquio (2022-104446) &middot; Adviser: Ar. Jemnerey B. Co, UAP, RMP, SO2, MMEnP
           </div>
-        </div>
-        <div class="site-photo-card" style="background-image:url('assets/bg-nscr-viaduct.jpg');">
-          <div class="site-photo-caption">
-            <strong>NSCR Elevated Rail Integration</strong>
-            <span>New North–South Commuter Railway infrastructure multiplying interchange passenger volume across Manila.</span>
-          </div>
-        </div>
-        <div class="site-photo-card" style="background-image:url('assets/bg-rizal-ave-street.jpg');">
-          <div class="site-photo-caption">
-            <strong>Surrounding Manila Streetscape</strong>
-            <span>Mixed ground-floor shops, pedestrian crossings, feeder PUJs, and drainage realities inside the 800 m walk zone.</span>
+          <div class="split-hero-actions">
+            <a class="hero-btn-rect" href="#participate">Go to Questionnaires</a>
+            <a class="hero-link-quiet" href="#overview">Explore the Study</a>
           </div>
         </div>
       </div>
 
-      <div class="grid-4" style="margin:1.05rem 0;">
-        <div class="stat-tile">
-          <div class="stat-tile-label">Walking Zones Studied</div>
-          <div class="stat-tile-value">400 m &amp; 800 m</div>
-          <div class="stat-tile-sub">5-minute core (~50 ha) and 10-minute catchment (~201 ha)</div>
+      <div class="split-hero-media">
+        <img src="assets/bg-blumentritt-lrt1.jpg" alt="Elevated LRT-1 Blumentritt Station along Rizal Avenue between Tondo and Santa Cruz, Manila" />
+        <div class="split-hero-caption">
+          LRT-1 Blumentritt Station on Rizal Avenue, anchoring daily pedestrian and jeepney movement between Eastern Tondo and Santa Cruz.
         </div>
-        <div class="stat-tile">
-          <div class="stat-tile-label">Micro-Scale Evaluation Grid</div>
-          <div class="stat-tile-value">52 Blocks</div>
-          <div class="stat-tile-sub">200 m &times; 200 m squares for fine-grained street audit</div>
-        </div>
-        <div class="stat-tile">
-          <div class="stat-tile-label">District Coverage</div>
-          <div class="stat-tile-value">25 vs. 27</div>
-          <div class="stat-tile-sub">Eastern Tondo Dist. II (25) &bull; Santa Cruz Dist. III (27)</div>
-        </div>
-        <div class="stat-tile">
-          <div class="stat-tile-label">Dual-Rail Link</div>
-          <div class="stat-tile-value">LRT-1 + NSCR</div>
-          <div class="stat-tile-sub">Linked via a 4-storey station &amp; 50 m pedestrian skybridge</div>
-        </div>
-      </div>
-
-      <div class="card card-gold" style="margin-bottom:0;">
-        <strong>Why Physical Street &amp; Environmental Criteria Only:</strong>
-        To stay observable during hands-on Manila fieldwork, this study evaluates strictly
-        <strong>8 physical built-environment criteria</strong> grouped into <strong>Node Value</strong> (rail access, feeders, sidewalks, PWD links)
-        and <strong>Place Value</strong> (land-use mix, active shopfronts, open/pervious space, flood safety). Real estate prices and market land-value variables are outside this architectural scope.
       </div>
     </section>
 
-    <!-- Launch Round 1 / Round 2 Cards -->
-    <section class="grid-2" aria-label="Survey Rounds">
-      <article class="card node-card" style="display:flex; flex-direction:column; justify-content:space-between; border-top:3.5px solid var(--nu-navy);">
-        <div>
-          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.55rem;">
-            <span class="step-chip">Step 1 &bull; ~10 Minutes</span>
-            <span class="badge badge-navy">Criteria &amp; Cutoff Check</span>
+    <!-- 01 / Why Blumentritt (Warm Limestone) -->
+    <section class="band band-limestone" id="overview">
+      <div class="band-inner">
+        <div class="editorial-split">
+          <div class="section-index">01 / Why Blumentritt</div>
+          <div class="editorial-prose">
+            <h2>Stations alone do not build a walkable neighborhood</h2>
+            <p>
+              Pairing the existing LRT-1 Blumentritt Station on Rizal Avenue with the new four-storey elevated North–South Commuter Railway station and a 50 m pedestrian skybridge will transform this historic rail, jeepney, and public market crossing into a major dual-rail hub linking central Manila to Bulacan and Laguna.
+            </p>
+            <p>
+              Yet rail investment cannot deliver Transit-Oriented Development by itself. Across Blumentritt Public Market, Eastern Tondo, and Santa Cruz, narrow or vendor-blocked sidewalks, missing universal accessibility links, scarce open and shaded space, and recurring monsoon flooding quietly hold back safe everyday walking.
+            </p>
+            <p>
+              This expert consultation invites Philippine architects, urban planners, transport engineers, Manila zoning officers, and flood specialists to validate eight observable street and environmental criteria first, and then establish which physical factors should carry the greatest priority weight when mapping block-level readiness around Blumentritt.
+            </p>
           </div>
-          <h3 class="section-title">Round 1: Rate the 8 Criteria &amp; Check Block Cutoffs</h3>
-          <p class="section-subtitle" style="color:var(--text);">
-            Rate how essential each of the 8 street criteria is for Blumentritt (from 1 to 5), check whether our simple
-            <strong>3–1–0 cutoffs</strong> (<em>Optimal</em>, <em>Needs Upgrade</em>, or <em>Severe Deficit</em>) match real Manila streets,
-            confirm the sidewalk and flood safety safeguards, and suggest any missing physical factor.
-          </p>
         </div>
-        <div>
-          <a id="cta-r1" href="round1.html" class="btn btn-primary" style="width:100%;">
-            Start Round 1 Survey &rarr;
-          </a>
-        </div>
-      </article>
 
-      <article class="card place-card" style="display:flex; flex-direction:column; justify-content:space-between; border-top:3.5px solid var(--nu-gold);">
-        <div>
-          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.55rem;">
-            <span class="step-chip" style="background:var(--nu-gold-dark);">Step 2 &bull; ~12–15 Minutes</span>
-            <span class="badge badge-gold">Consensus &amp; Priority Weights</span>
+        <div class="stat-strip" aria-label="Catchment Key Figures">
+          <div class="stat-col">
+            <div class="stat-label">Walking Radius</div>
+            <div class="stat-num">400 m / 800 m</div>
+            <p class="stat-desc">Five-minute core (~50 ha) and ten-minute catchment (~201 ha) centered on the dual-rail crossing.</p>
           </div>
-          <h3 class="section-title">Round 2: Group Summary Check &amp; Priority Weighting</h3>
-          <p class="section-subtitle" style="color:var(--text);">
-            Look over the anonymous group results from Round 1 to confirm or adjust your ratings, then answer
-            <strong>13 quick side-by-side comparisons</strong> deciding which factors carry more weight around Blumentritt.
-            An automatic consistency helper guides your choices as you click.
-          </p>
-        </div>
-        <div>
-          <a id="cta-r2" href="round2.html" class="btn btn-gold" style="width:100%;">
-            Start Round 2 &amp; Weighting &rarr;
-          </a>
-        </div>
-      </article>
-    </section>
-
-    <!-- Micro-Scale 200m x 200m Explainer & 8 Candidate Criteria -->
-    <section class="card">
-      <h2 class="section-title">How We Evaluate Blumentritt: 200 m &times; 200 m Micro-Scale Blocks &amp; 8 Criteria</h2>
-
-      <div class="micro-scale-banner">
-        <p style="margin:0; font-size:0.95rem;">
-          <strong>Why 200 m &times; 200 m blocks?</strong>
-          Instead of scoring all of Tondo or Santa Cruz with one broad number, the researcher divides the 800 m walking zone into
-          <strong>52 uniform 200 m &times; 200 m square blocks</strong> (about a 2–3 minute city block walk). This micro-scale grid reveals exact street bottlenecks—such as blocked market sidewalks or knee-deep flood pockets—block by block.
-        </p>
-        <div class="rubric-legend">
-          <span class="rubric-chip"><b>Score 3</b> = Optimal / TOD-Ready</span>
-          <span class="rubric-chip"><b>Score 1</b> = Transitional / Needs Upgrade</span>
-          <span class="rubric-chip"><b>Score 0</b> = Severe Deficit</span>
-          <span class="rubric-chip"><b>Safety &amp; Access Rules</b> = Passable (&ge;1.20 m) &amp; flood-safe streets required</span>
+          <div class="stat-col">
+            <div class="stat-label">Micro-Scale Grid</div>
+            <div class="stat-num">52 Blocks</div>
+            <p class="stat-desc">Uniform 200 m &times; 200 m squares calibrated for street-by-street physical fieldwork.</p>
+          </div>
+          <div class="stat-col">
+            <div class="stat-label">Manila Coverage</div>
+            <div class="stat-num">25 vs 27</div>
+            <p class="stat-desc">Eastern Tondo District II (25 blocks) and Santa Cruz District III (27 blocks).</p>
+          </div>
+          <div class="stat-col">
+            <div class="stat-label">Physical Scope</div>
+            <div class="stat-num">8 Criteria</div>
+            <p class="stat-desc">Four Node Value and four Place Value built-environment indicators, plus safety safeguards.</p>
+          </div>
         </div>
       </div>
-
-      <div class="grid-2" id="indicator-preview-grid"></div>
     </section>
 
-    <!-- RA 10173 Privacy & Ethics Card -->
-    <section class="card card-navy-tint">
-      <h2 class="section-title">Confidentiality &amp; Data Privacy Notice (Republic Act No. 10173)</h2>
-      <ul style="margin:0.4rem 0 0; padding-left:1.25rem; font-size:0.93rem;">
-        <li><strong>Anonymous Panel Codes:</strong> Each expert is identified solely by a code (<code>EXP-01</code> to <code>EXP-15</code>); names are never published beside ratings.</li>
-        <li><strong>Confidential Follow-Up Contact:</strong> Any optional email provided for Round 2 coordination is kept strictly private and permanently deleted after the thesis defense.</li>
-        <li><strong>Aggregate Reporting Only:</strong> Thesis findings report only combined panel statistics and consensus weights.</li>
-        <li><strong>Voluntary Participation:</strong> You may skip optional notes or withdraw at any time. Inquiries: <a href="mailto:giduquioje@students.national-u.edu.ph">giduquioje@students.national-u.edu.ph</a> &bull; National Privacy Commission: <a href="mailto:info@privacy.gov.ph">info@privacy.gov.ph</a>.</li>
-      </ul>
+    <!-- 02 / The Site (Pure White) -->
+    <section class="band band-white" id="the-site">
+      <div class="band-inner">
+        <div class="editorial-split">
+          <div class="section-index">02 / The Site</div>
+          <div class="editorial-prose">
+            <h2>Where elevated rail meets dense Manila streets</h2>
+            <p>
+              Within a ten-minute walk of Blumentritt, major regional transit infrastructure meets tightly packed residential alleys, public market frontages, feeder jeepney terminals, and low-lying estero drainage corridors.
+            </p>
+          </div>
+        </div>
+
+        <div class="photo-gallery" aria-label="Blumentritt Site Photography">
+          <figure class="photo-figure">
+            <div class="photo-frame">
+              <img src="assets/bg-blumentritt-lrt1.jpg" alt="LRT-1 Blumentritt Station elevated viaduct over Rizal Avenue" />
+            </div>
+            <h3>LRT-1 Blumentritt Station</h3>
+            <figcaption>Elevated Rizal Avenue viaduct anchoring daily foot traffic and public transport transfers between Tondo and Santa Cruz.</figcaption>
+          </figure>
+
+          <figure class="photo-figure">
+            <div class="photo-frame">
+              <img src="assets/bg-nscr-viaduct.jpg" alt="North-South Commuter Railway elevated concrete viaduct infrastructure" />
+            </div>
+            <h3>NSCR Elevated Rail Integration</h3>
+            <figcaption>New North–South Commuter Railway alignment and 50 m skybridge multiplying regional passenger volume across the crossing.</figcaption>
+          </figure>
+
+          <figure class="photo-figure">
+            <div class="photo-frame">
+              <img src="assets/bg-rizal-ave-street.jpg" alt="Streetscape along Rizal Avenue showing mixed storefronts and urban traffic" />
+            </div>
+            <h3>Surrounding Manila Streetscape</h3>
+            <figcaption>Mixed ground-floor shops, pedestrian crossings, feeder jeepneys, and drainage conditions inside the 800 m walking zone.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Micro-Scale Method (Soft Periwinkle Mist) -->
+    <section class="band band-mist" id="method">
+      <div class="band-inner">
+        <div class="editorial-split">
+          <div class="section-index">03 / Micro-Scale Method</div>
+          <div class="editorial-prose">
+            <h2>Reading the catchment at a human block scale</h2>
+          </div>
+        </div>
+
+        <div class="method-split">
+          <figure class="method-photo">
+            <img src="assets/bg-lrt1-aerial.jpg" alt="Aerial view of the elevated LRT-1 rail line cutting through dense Manila city blocks" />
+            <figcaption>
+              Aerial perspective of the elevated rail spine crossing tight urban blocks, illustrating why fine-grained spatial resolution is essential in inner Manila.
+            </figcaption>
+          </figure>
+
+          <div class="editorial-prose">
+            <p>
+              Instead of grading all of Tondo or Santa Cruz with one broad district average, the 800 m walking catchment is divided into 52 uniform 200 m &times; 200 m blocks—roughly the span of a two-to-three-minute walk. This micro-scale grid reveals localized street bottlenecks such as vendor-narrowed market paths, severed vertical transfers, or knee-deep flood pockets block by block.
+            </p>
+            <p>
+              To remain strictly observable during hands-on architectural fieldwork, this thesis evaluates physical built-environment criteria only. Real estate pricing and market land-value variables are reserved for future multidisciplinary studies outside this scope.
+            </p>
+
+            <div class="rubric-ledger" aria-label="3-1-0 Block Scoring Scale">
+              <div class="rubric-row">
+                <div class="rubric-score">3</div>
+                <div class="rubric-detail">
+                  <span class="rubric-detail-title">Optimal / TOD-Ready</span>
+                  <span class="rubric-detail-sub">Meets target thresholds for short street-network walking distance, unobstructed clear sidewalks, universal accessibility, active frontages, or dry streets.</span>
+                </div>
+              </div>
+              <div class="rubric-row">
+                <div class="rubric-score">1</div>
+                <div class="rubric-detail">
+                  <span class="rubric-detail-title">Transitional / Needs Upgrade</span>
+                  <span class="rubric-detail-sub">Usable but constrained; indicates where targeted sidewalk clearing, ramp installation, shading, or drainage retrofits can unlock walkable readiness.</span>
+                </div>
+              </div>
+              <div class="rubric-row">
+                <div class="rubric-score">0</div>
+                <div class="rubric-detail">
+                  <span class="rubric-detail-title">Severe Deficit</span>
+                  <span class="rubric-detail-sub">Marks a physical barrier or hazard that prevents safe, dignified pedestrian movement within the block.</span>
+                </div>
+              </div>
+              <div class="rubric-row">
+                <div class="rubric-score is-veto">Safeguards</div>
+                <div class="rubric-detail">
+                  <span class="rubric-detail-title">Sidewalk and Flood Safety Checks</span>
+                  <span class="rubric-detail-sub">Blocks with clear sidewalks below 1.20 m or knee-deep monsoon flooding of 0.50 m across more than 25% of walkable streets are automatically flagged regardless of rail closeness.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Eight Criteria (Pure White) -->
+    <section class="band band-white" id="criteria">
+      <div class="band-inner">
+        <div class="editorial-split">
+          <div class="section-index">04 / Eight Criteria</div>
+          <div class="editorial-prose">
+            <h2>Node Value and Place Value framework</h2>
+            <p>
+              Every 200 m &times; 200 m block is audited across four transit-access indicators and four urban street-quality indicators, calibrated to Philippine accessibility standards and Manila flood hazard layers.
+            </p>
+          </div>
+        </div>
+
+        <div class="criteria-ledger" id="indicator-preview-grid"></div>
+      </div>
+    </section>
+
+    <!-- 05 / Participate — Round 1 & Round 2 at Bottom (Warm Limestone) -->
+    <section class="band band-limestone" id="participate">
+      <div class="band-inner">
+        <div class="editorial-split">
+          <div class="section-index">05 / Participate</div>
+          <div class="editorial-prose">
+            <h2>Contribute your technical review</h2>
+            <p>
+              The consultation runs in two short, structured rounds. Begin with Round 1 to validate the eight criteria and block cutoffs, or proceed directly to Round 2 if you have received your panelist code and group summary invitation.
+            </p>
+          </div>
+        </div>
+
+        <div class="participate-split" aria-label="Survey Rounds">
+          <article class="participate-col step-one">
+            <div>
+              <div class="participate-kicker">Step 01 &middot; Approx. 10 Minutes</div>
+              <h3>Review Criteria &amp; Cutoffs</h3>
+              <p>
+                Rate how essential each of the eight physical street and flood criteria is for Blumentritt, check whether the proposed 3–1–0 cutoffs match actual Manila street conditions, confirm the sidewalk and flood safeguards, and note any missing observable factor.
+              </p>
+            </div>
+            <div>
+              <a id="cta-r1" href="round1.html" class="btn btn-primary">Launch Round 1 Survey</a>
+            </div>
+          </article>
+
+          <article class="participate-col step-two">
+            <div>
+              <div class="participate-kicker">Step 02 &middot; Approx. 12–15 Minutes</div>
+              <h3>Group Check &amp; Priority Weights</h3>
+              <p>
+                Review the anonymous panel summary from Round 1 to confirm or adjust your ratings, then complete thirteen side-by-side comparisons deciding which Node Value and Place Value factors carry greater weight around Blumentritt, guided by a live consistency check.
+              </p>
+            </div>
+            <div>
+              <a id="cta-r2" href="round2.html" class="btn btn-gold">Launch Round 2 &amp; Weighting</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiet Open RA 10173 Data Privacy Disclosure -->
+    <section class="privacy-band" aria-label="Data Privacy Notice">
+      <div class="band-inner">
+        <div class="editorial-split">
+          <div class="section-index">Data Privacy</div>
+          <div class="editorial-prose">
+            <h2>Confidentiality under Republic Act No. 10173</h2>
+            <ul class="privacy-list">
+              <li>Each expert is indexed solely by an anonymous panel code (EXP-01 to EXP-15); personal names are never published alongside ratings or weighting judgments.</li>
+              <li>Any optional email address provided for Round 2 coordination is stored privately and permanently deleted after the thesis defense.</li>
+              <li>Thesis documentation reports combined panel statistics and aggregate consensus weights only.</li>
+              <li>Participation is completely voluntary; you may skip optional comments, withdraw at any time, or contact giduquioje@students.national-u.edu.ph. Data privacy inquiries may also be directed to the National Privacy Commission at info@privacy.gov.ph.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div>
-      National University – Manila &bull; College of Architecture, Planning, and Sustainable Built Environment &bull;
-      BS Architecture Thesis (ADSGN9AS) &bull; Jonas Jeff Eta Giduquio (2022-104446) &bull; Adviser: Ar. Jemnerey B. Co, UAP, RMP, SO2, MMEnP
-    </div>
-    <div class="footer-credits">
-      Site context photos via Wikimedia Commons: LRT-1 Blumentritt (Ralff Nestor Nacor, CC BY-SA 4.0), NSCR Viaduct (RFNirmala, CC0), Rizal Ave &amp; LRT-1 Aerial (Sean Ronquillo &amp; Patrickroque01, CC BY-SA 4.0).
+    <div class="footer-inner">
+      <div>
+        National University – Manila &middot; College of Architecture, Planning, and Sustainable Built Environment &middot;
+        BS Architecture Thesis (ADSGN9AS) &middot; Jonas Jeff Eta Giduquio (2022-104446) &middot; Adviser: Ar. Jemnerey B. Co, UAP, RMP, SO2, MMEnP
+      </div>
+      <div class="footer-credits">
+        Site context photography via Wikimedia Commons: LRT-1 Blumentritt (Ralff Nestor Nacor, CC BY-SA 4.0), NSCR Viaduct (RFNirmala, CC0), Rizal Ave &amp; LRT-1 Aerial (Sean Ronquillo &amp; Patrickroque01, CC BY-SA 4.0).
+      </div>
     </div>
   </footer>
 
@@ -223,7 +307,7 @@
         const el = document.getElementById(id);
         if (el) el.href = cfg.buildLinkWithEndpoint("round1.html");
       });
-      ["nav-r2", "cta-r2"].forEach((id) => {
+      ["cta-r2"].forEach((id) => {
         const el = document.getElementById(id);
         if (el) el.href = cfg.buildLinkWithEndpoint("round2.html");
       });
@@ -233,46 +317,48 @@
         const nv = cfg.INDICATORS.filter((i) => i.axisShort === "NV");
         const pv = cfg.INDICATORS.filter((i) => i.axisShort === "PV");
 
-        function renderGroup(title, subtitle, list, cardClass) {
-          const box = document.createElement("div");
-          box.className = "stat-tile " + cardClass;
-          box.innerHTML =
-            `<h3 style="margin:0 0 0.2rem; color:var(--nu-navy-dark); font-size:1.03rem;">${title}</h3>` +
-            `<p style="margin:0 0 0.65rem; font-size:0.83rem; color:var(--text-muted);">${subtitle}</p>` +
+        function renderLedger(title, subtitle, list, colClass) {
+          const col = document.createElement("div");
+          col.className = "ledger-col " + colClass;
+          col.innerHTML =
+            `<h3 class="ledger-col-title">${title}</h3>` +
+            `<p class="ledger-col-sub">${subtitle}</p>` +
             list
               .map((ind) => {
-                const vetoBadge = ind.veto
-                  ? `<span class="badge badge-veto" style="margin-left:0.35rem;">${ind.veto}</span>`
+                const vetoTag = ind.veto
+                  ? `<span class="ledger-veto-tag">${ind.veto}</span>`
                   : "";
                 return `
-                  <div style="padding:0.55rem 0; border-top:1px solid var(--border);">
-                    <div style="font-weight:700; font-size:0.93rem;">
-                      <span style="color:var(--nu-navy);">${ind.code}</span>: ${ind.name}${vetoBadge}
+                  <div class="ledger-row">
+                    <div class="ledger-row-head">
+                      <div>
+                        <span class="ledger-code">${ind.code}</span>
+                        <span class="ledger-name">${ind.name}</span>
+                      </div>
+                      ${vetoTag}
                     </div>
-                    <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.15rem;">
-                      ${ind.thresholdsShort}
-                    </div>
+                    <div class="ledger-thresholds">${ind.thresholdsShort}</div>
                   </div>
                 `;
               })
               .join("");
-          return box;
+          return col;
         }
 
         grid.appendChild(
-          renderGroup(
-            "Node Value Criteria (Transit & Access)",
-            "How easily commuters reach and transfer through Blumentritt stations on foot or feeder transit.",
+          renderLedger(
+            "Node Value (NV-C1 to NV-C4)",
+            "How easily commuters reach and transfer through Blumentritt stations on foot or via feeder transit.",
             nv,
-            "node-card"
+            "ledger-node"
           )
         );
         grid.appendChild(
-          renderGroup(
-            "Place Value Criteria (Streets & Flood Safety)",
-            "How active, diverse, breathable, and monsoon-resilient each neighborhood block feels.",
+          renderLedger(
+            "Place Value (PV-C1 to PV-C4)",
+            "How diverse, active, breathable, and monsoon-resilient each neighborhood block feels.",
             pv,
-            "place-card"
+            "ledger-place"
           )
         );
       }

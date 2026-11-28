@@ -7,72 +7,77 @@
   <link rel="icon" type="image/png" href="assets/nu-manila-logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="nu-header hero-r2">
-    <div class="nu-header-inner">
-      <div class="nu-brand">
-        <div class="nu-crest">
-          <img src="assets/nu-manila-logo.png" alt="National University – Manila Logo" class="nu-logo-img" />
-        </div>
-        <div>
-          <div class="nu-brand-kicker">National University – Manila &bull; CAPSB &bull; BS Architecture (ADSGN9AS)</div>
-          <h1>Round 2: Group Consensus Check &amp; Priority Weighting</h1>
-          <div class="nu-brand-meta">
-            Researcher: <strong>Jonas Jeff Eta Giduquio</strong> (2022-104446) &bull;
-            Adviser: <strong>Ar. Jemnerey B. Co, UAP, RMP, SO2, MMEnP</strong>
-          </div>
-        </div>
-      </div>
-      <nav class="nu-header-nav" aria-label="Survey Navigation">
-        <a class="nav-pill" id="nav-hub" href="index.html">Study Hub</a>
-        <a class="nav-pill" id="nav-r1" href="round1.html">Round 1 (Review)</a>
-        <a class="nav-pill active" href="round2.html">Round 2 (Weights)</a>
+  <header class="site-nav">
+    <div class="site-nav-inner">
+      <a href="index.html" id="nav-brand-hub" class="site-brand">
+        <img src="assets/nu-manila-logo.png" alt="National University – Manila" class="site-brand-logo" />
+        <span class="site-brand-text">
+          <span class="site-brand-inst">National University – Manila</span>
+          <span class="site-brand-study">Blumentritt TOD Study</span>
+        </span>
+      </a>
+      <nav class="site-nav-links" aria-label="Survey Navigation">
+        <a class="nav-link" id="nav-hub" href="index.html">Study Hub</a>
+        <a class="nav-link" id="nav-r1" href="round1.html">Round 1 (Review)</a>
+        <a class="nav-link active" href="round2.html">Round 2 (Weights)</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
-    <div class="card" style="padding:0.9rem 1.25rem;">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; font-size:0.86rem; font-weight:700; color:var(--nu-navy);">
+  <section class="survey-banner hero-r2">
+    <div class="survey-banner-inner">
+      <div class="survey-banner-kicker">National University – Manila &middot; CAPSB &middot; BS Architecture (ADSGN9AS)</div>
+      <h1>Round 2: Group Consensus Check &amp; Priority Weighting</h1>
+      <div class="survey-banner-meta">
+        Researcher: Jonas Jeff Eta Giduquio (2022-104446) &middot; Adviser: Ar. Jemnerey B. Co, UAP, RMP, SO2, MMEnP
+      </div>
+    </div>
+  </section>
+
+  <div class="progress-strip">
+    <div class="progress-strip-inner">
+      <div class="progress-strip-head">
         <span id="r2-progress-label">Completion Progress: 0 / 23 required items answered</span>
-        <span class="badge badge-gold">Node Value + Place Value Only (13 Comparisons)</span>
+        <span class="progress-scope-note">Node Value + Place Value Only (13 Comparisons)</span>
       </div>
       <div class="progress-wrap"><div class="progress-fill" id="r2-progress-bar"></div></div>
     </div>
+  </div>
 
-    <details class="card context-brief" open>
+  <main class="container">
+    <details class="context-brief" open>
       <summary>
-        <span>Blumentritt Study Context &amp; Round 2 Weighting Guide (Read First)</span>
+        <span>Blumentritt Study Context &amp; Round 2 Weighting Guide</span>
         <span class="context-toggle-hint">Show / Hide Brief</span>
       </summary>
       <div class="context-brief-body">
-        <p style="margin-top:0; font-size:0.92rem;">
-          <strong>Study Title:</strong> Spatial Multi-Criteria Evaluation of Transit-Oriented Development Suitability Within the NSCR–LRT-1 Blumentritt Catchment Across Tondo and Santa Cruz, Manila.
+        <p class="brief-title-line">
+          Study Title: Spatial Multi-Criteria Evaluation of Transit-Oriented Development Suitability Within the NSCR–LRT-1 Blumentritt Catchment Across Tondo and Santa Cruz, Manila.
         </p>
-        <div class="grid-2">
+        <div class="rationale-grid">
           <div class="rationale-box node-card">
             <h3>The Blumentritt Setting</h3>
             <p>
-              With the <strong>4-storey NSCR elevated station</strong> and <strong>50 m skybridge</strong> connecting to <strong>LRT-1 Blumentritt</strong>,
-              this thesis evaluates <strong>52 micro-scale blocks (200 m &times; 200 m)</strong> inside an <strong>800 m walking zone</strong> across Eastern Tondo (25 blocks) and Santa Cruz (27 blocks).
+              With the 4-storey NSCR elevated station and 50 m skybridge connecting to LRT-1 Blumentritt, this thesis evaluates 52 micro-scale blocks (200 m &times; 200 m) inside an 800 m walking zone across Eastern Tondo (25 blocks) and Santa Cruz (27 blocks).
             </p>
           </div>
           <div class="rationale-box place-card">
             <h3>What Round 2 Computes</h3>
             <p>
-              Round 2 confirms panel stability on our <strong>8 Node &amp; Place criteria</strong> and asks you to decide their relative importance weights for Blumentritt's composite <strong>TOD Suitability Index</strong>.
+              Round 2 confirms panel stability on our 8 Node and Place criteria and asks you to decide their relative importance weights for Blumentritt's composite TOD Suitability Index.
             </p>
           </div>
         </div>
         <div class="context-guide-box">
-          <strong>How to Answer Round 2 Easily:</strong>
-          <ul style="margin:0.3rem 0 0; padding-left:1.2rem;">
-            <li><strong>Part A (Review &amp; Confirm):</strong> Check the anonymous Round 1 panel scores beside each criterion, then confirm or adjust your 1–5 rating.</li>
-            <li><strong>Part B (13 Side-by-Side Comparisons):</strong> For each pair, ask: <em>"For a typical block within 400–800 m of Blumentritt stations, which factor is more critical for safe, walkable TOD?"</em> Click <strong>1</strong> if equal, or <strong>3 / 5 / 7 / 9</strong> toward whichever side matters more.</li>
-            <li><strong>Built-in Consistency Check:</strong> A live badge ensures your pairwise logic stays consistent (<code>CR &lt; 0.10</code>) and highlights any pair to double-check before you submit.</li>
+          <div class="context-guide-heading">How to Answer Round 2 Easily</div>
+          <ul>
+            <li>Part A (Review &amp; Confirm): Check the anonymous Round 1 panel scores beside each criterion, then confirm or adjust your 1–5 rating.</li>
+            <li>Part B (13 Side-by-Side Comparisons): For each pair, ask which factor is more critical for safe, walkable TOD within 400–800 m of Blumentritt stations. Click 1 if equal, or 3, 5, 7, or 9 toward whichever side matters more.</li>
+            <li>Built-in Consistency Check: A live badge ensures your pairwise logic stays consistent (CR &lt; 0.10) and highlights any pair to double-check before you submit.</li>
           </ul>
         </div>
       </div>
@@ -81,10 +86,10 @@
     <form id="round2-form" novalidate>
       <!-- SECTION 1: PANELIST CODE & RA 10173 CONFIRMATION -->
       <section class="card card-accent" id="sec-r2-consent">
-        <span class="step-chip">Section 1 &bull; Panelist Verification</span>
-        <h2 class="section-title" style="margin-top:0.4rem;">Anonymous Expert Code &amp; RA 10173 Confirmation</h2>
+        <span class="step-chip">Section 1 &middot; Panelist Verification</span>
+        <h2 class="section-title">Anonymous Expert Code &amp; RA 10173 Confirmation</h2>
         <p class="section-subtitle">
-          Enter your assigned anonymous panelist code (<code>EXP-01</code> to <code>EXP-15</code>) so your Round 1 and Round 2 responses link confidentially.
+          Enter your assigned anonymous panelist code (EXP-01 to EXP-15) so your Round 1 and Round 2 responses link confidentially.
         </p>
 
         <div class="grid-2">
@@ -127,13 +132,12 @@
         <!-- PART A: DELPHI CONSENSUS STABILITY -->
         <section class="card card-accent" id="sec-part-a">
           <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
-            <span class="step-chip">Part A &bull; Group Summary Check (Round 2 Stability)</span>
+            <span class="step-chip">Part A &middot; Group Summary Check (Round 2 Stability)</span>
             <span class="badge badge-navy" id="r1-fetch-badge">Loading Round 1 Summary...</span>
           </div>
-          <h2 class="section-title" style="margin-top:0.45rem;">Review Anonymous Round 1 Panel Results &amp; Confirm/Refine Ratings</h2>
+          <h2 class="section-title">Review Anonymous Round 1 Panel Results &amp; Confirm/Refine Ratings</h2>
           <p class="section-subtitle">
-            Review how the whole expert panel rated each criterion in Round 1 (average, midpoint, and spread), then confirm or refine your own
-            Round 2 rating (<code>1 = Not Essential</code> to <code>5 = Critically Essential</code>). If you change your mind or differ from the group range, add a short 1-line note.
+            Review how the whole expert panel rated each criterion in Round 1 (average, midpoint, and spread), then confirm or refine your own Round 2 rating (1 = Not Essential to 5 = Critically Essential). If you change your mind or differ from the group range, add a short 1-line note.
           </p>
 
           <div class="wsdot-table-wrap">
@@ -153,27 +157,24 @@
 
         <!-- PART B: SAATY 1-9 AHP GUIDE & INTERACTIVE PAIRWISE -->
         <section class="card card-accent" id="sec-part-b-guide">
-          <span class="step-chip">Part B &bull; Two-Axis Saaty 1–9 AHP (13 Pairs)</span>
-          <h2 class="section-title" style="margin-top:0.45rem;">Plain-English Saaty 1–9 Guide &amp; Blumentritt Worked Example</h2>
+          <span class="step-chip">Part B &middot; Two-Axis Saaty 1–9 AHP (13 Pairs)</span>
+          <h2 class="section-title">Plain-English Saaty 1–9 Guide &amp; Blumentritt Worked Example</h2>
 
           <div class="grid-2">
             <div class="alert alert-info" style="margin-bottom:0;">
-              <strong>How the Bidirectional Selector Works:</strong>
-              <ul style="margin:0.35rem 0 0; padding-left:1.2rem; font-size:0.89rem;">
-                <li>Click <strong>1</strong> (center) if both criteria contribute equally.</li>
-                <li>Click <strong>3, 5, 7, or 9 on the LEFT</strong> if the <strong>left criterion (Navy)</strong> is Moderately, Strongly, Very Strongly, or Extremely more important.</li>
-                <li>Click <strong>3, 5, 7, or 9 on the RIGHT</strong> if the <strong>right criterion (Gold)</strong> is Moderately, Strongly, Very Strongly, or Extremely more important.</li>
-                <li><strong>Transitivity Tip:</strong> If <code>A &gt; B</code> and <code>B &gt; C</code>, keep <code>A &gt; C</code> so your Consistency Ratio stays <strong>CR &lt; 0.10</strong>.</li>
+              <div style="font-weight:600; color:var(--nu-indigo); margin-bottom:0.4rem;">How the Bidirectional Selector Works</div>
+              <ul style="margin:0; padding-left:1.2rem; font-size:0.9rem;">
+                <li>Click 1 (center) if both criteria contribute equally.</li>
+                <li>Click 3, 5, 7, or 9 on the left if the left criterion (Royal Blue) is Moderately, Strongly, Very Strongly, or Extremely more important.</li>
+                <li>Click 3, 5, 7, or 9 on the right if the right criterion (Gold) is Moderately, Strongly, Very Strongly, or Extremely more important.</li>
+                <li>Transitivity tip: if A exceeds B and B exceeds C, keep A above C so your Consistency Ratio stays below 0.10.</li>
               </ul>
             </div>
 
             <div class="card card-gold" style="margin-bottom:0;">
-              <strong>Blumentritt Worked Example (NV-C3 vs. NV-C2):</strong>
-              <p style="font-size:0.89rem; margin:0.35rem 0 0.55rem;">
-                Suppose you compare <strong>NV-C3 (Clear Sidewalk Width &ge; 1.80 m)</strong> against <strong>NV-C2 (Feeder Stop Density)</strong>.
-                If unobstructed sidewalks past Blumentritt Public Market are <em>Strongly more important</em> than adding jeepney stops, select
-                <strong>5 on the NV-C3 side</strong> (stored as <code>a_ij = 5</code>). If feeder bays are <em>Moderately more important</em>, select
-                <strong>3 on the NV-C2 side</strong> (stored as <code>1/3</code>).
+              <div style="font-weight:600; color:var(--nu-indigo); margin-bottom:0.4rem;">Blumentritt Worked Example (NV-C3 vs. NV-C2)</div>
+              <p style="font-size:0.9rem; margin:0 0 0.85rem;">
+                Suppose you compare NV-C3 (Clear Sidewalk Width &ge; 1.80 m) against NV-C2 (Feeder Stop Density). If unobstructed sidewalks past Blumentritt Public Market are strongly more important than adding jeepney stops, select 5 on the NV-C3 side (stored as 5). If feeder bays are moderately more important, select 3 on the NV-C2 side (stored as 1/3).
               </p>
               <button type="button" id="toggle-intermediate-btn" class="btn btn-outline btn-sm">
                 Show intermediate scale values (8, 6, 4, 2)
@@ -185,10 +186,10 @@
         <!-- PART B1: MACRO (1 PAIR) -->
         <section class="card card-accent" id="sec-macro">
           <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
-            <span class="step-chip">Part B1 &bull; Macro Axis (1 Pair, m = 2)</span>
+            <span class="step-chip">Part B1 &middot; Macro Axis (1 Pair, m = 2)</span>
             <span class="badge badge-pass" id="macro-cr-badge">CR = 0.0000 (Automatic)</span>
           </div>
-          <h2 class="section-title" style="margin-top:0.45rem;">Node Value vs. Place Value</h2>
+          <h2 class="section-title">Node Value vs. Place Value</h2>
           <p class="section-subtitle">
             Across the NSCR–LRT-1 Blumentritt Catchment (Tondo and Santa Cruz), which broad dimension should carry more weight in the composite TOD Suitability Index (TSI<sub>i</sub>)?
           </p>
@@ -197,8 +198,8 @@
 
           <div class="cr-panel cr-pass" id="macro-live-panel">
             <div class="cr-metrics">
-              <strong>Live Macro Axis Priority Weights</strong>
-              <span class="badge badge-pass">m = 2 &bull; RI<sub>2</sub> = 0.00 &bull; CR = 0.0000</span>
+              <span style="font-weight:600; color:var(--nu-indigo);">Live Macro Axis Priority Weights</span>
+              <span class="badge badge-pass">m = 2 &middot; RI<sub>2</sub> = 0.00 &middot; CR = 0.0000</span>
             </div>
             <div id="macro-bars">
               <div style="font-size:0.86rem; color:var(--text-muted);">Select the Macro comparison above to preview W<sub>NV</sub> vs. W<sub>PV</sub>.</div>
@@ -209,12 +210,12 @@
         <!-- PART B2: NODE VALUE CLUSTER (6 PAIRS) -->
         <section class="card card-accent" id="sec-node-ahp">
           <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
-            <span class="step-chip">Part B2 &bull; Node Value Cluster (6 Pairs, m = 4, RI<sub>4</sub> = 0.90)</span>
+            <span class="step-chip">Part B2 &middot; Node Value Cluster (6 Pairs, m = 4, RI<sub>4</sub> = 0.90)</span>
             <span class="badge badge-navy" id="node-answered-badge">0 / 6 pairs answered</span>
           </div>
-          <h2 class="section-title" style="margin-top:0.45rem;">Node Value Pairwise Comparisons (NV-C1 to NV-C4)</h2>
+          <h2 class="section-title">Node Value Pairwise Comparisons (NV-C1 to NV-C4)</h2>
           <p class="section-subtitle">
-            Compare the four transit &amp; pedestrian access indicators. Live consistency checks ensure <strong>CR &lt; 0.10</strong>.
+            Compare the four transit and pedestrian access indicators. Live consistency checks ensure CR &lt; 0.10.
           </p>
 
           <div id="node-pairs-container"></div>
@@ -222,7 +223,7 @@
           <div class="cr-panel" id="node-cr-panel">
             <div class="cr-metrics">
               <div>
-                <strong>Node Value Live Consistency &amp; Local Weights</strong>
+                <div style="font-weight:600; color:var(--nu-indigo);">Node Value Live Consistency &amp; Local Weights</div>
                 <div style="font-size:0.84rem; color:var(--text-muted);" id="node-cr-metrics-text">
                   Complete all 6 Node Value pairs to compute &lambda;<sub>max</sub>, CI, and CR.
                 </div>
@@ -237,12 +238,12 @@
         <!-- PART B3: PLACE VALUE CLUSTER (6 PAIRS) -->
         <section class="card card-accent" id="sec-place-ahp">
           <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
-            <span class="step-chip">Part B3 &bull; Place Value Cluster (6 Pairs, m = 4, RI<sub>4</sub> = 0.90)</span>
+            <span class="step-chip">Part B3 &middot; Place Value Cluster (6 Pairs, m = 4, RI<sub>4</sub> = 0.90)</span>
             <span class="badge badge-navy" id="place-answered-badge">0 / 6 pairs answered</span>
           </div>
-          <h2 class="section-title" style="margin-top:0.45rem;">Place Value Pairwise Comparisons (PV-C1 to PV-C4)</h2>
+          <h2 class="section-title">Place Value Pairwise Comparisons (PV-C1 to PV-C4)</h2>
           <p class="section-subtitle">
-            Compare the four urban place quality and monsoon flood safety indicators. Live consistency checks ensure <strong>CR &lt; 0.10</strong>.
+            Compare the four urban place quality and monsoon flood safety indicators. Live consistency checks ensure CR &lt; 0.10.
           </p>
 
           <div id="place-pairs-container"></div>
@@ -250,7 +251,7 @@
           <div class="cr-panel" id="place-cr-panel">
             <div class="cr-metrics">
               <div>
-                <strong>Place Value Live Consistency &amp; Local Weights</strong>
+                <div style="font-weight:600; color:var(--nu-indigo);">Place Value Live Consistency &amp; Local Weights</div>
                 <div style="font-size:0.84rem; color:var(--text-muted);" id="place-cr-metrics-text">
                   Complete all 6 Place Value pairs to compute &lambda;<sub>max</sub>, CI, and CR.
                 </div>
@@ -264,12 +265,12 @@
 
         <!-- GLOBAL PRIORITY PREVIEW + PART C -->
         <section class="card card-accent" id="sec-part-c">
-          <span class="step-chip">Part C &bull; Global Weight Preview &amp; Design Priorities</span>
-          <h2 class="section-title" style="margin-top:0.45rem;">Composite Two-Axis Global Weights &amp; Blumentritt Design Priorities</h2>
+          <span class="step-chip">Part C &middot; Global Weight Preview &amp; Design Priorities</span>
+          <h2 class="section-title">Composite Two-Axis Global Weights &amp; Blumentritt Design Priorities</h2>
 
           <div class="cr-panel" id="global-preview-panel">
             <div class="cr-metrics">
-              <strong>Live Global Priority Weights Across All 8 Indicators (Sum = 100.00%)</strong>
+              <span style="font-weight:600; color:var(--nu-indigo);">Live Global Priority Weights Across All 8 Indicators (Sum = 100.00%)</span>
               <span class="badge badge-navy" id="global-status-badge">Awaiting 13 Pairs</span>
             </div>
             <div id="global-bars">
@@ -282,7 +283,7 @@
               Optional Blumentritt Architectural &amp; Streetscape Intervention Priorities
             </label>
             <p class="form-help">
-              Share which physical street, skybridge transfer, BP 344 PWD access, or flood-resilience upgrades you consider most urgent for Tondo &amp; Santa Cruz blocks around Blumentritt Interchange.
+              Share which physical street, skybridge transfer, BP 344 PWD access, or flood-resilience upgrades you consider most urgent for Tondo and Santa Cruz blocks around Blumentritt Catchment.
             </p>
             <textarea id="Design_Priorities" name="Design_Priorities" rows="3" placeholder="Optional: e.g., unobstructed Blumentritt Market pedestrian arcade, covered BP 344 skybridge lift/ramp links, permeable pocket buffers along Old Antipolo St."></textarea>
           </div>
@@ -290,19 +291,19 @@
           <div id="r2-submit-error" class="alert alert-error hidden"></div>
 
           <div id="r2-cr-confirm-box" class="alert alert-warn hidden">
-            <strong>Consistency Check Notice (CR &ge; 0.10):</strong>
+            <span style="font-weight:600;">Consistency Check Notice (CR &ge; 0.10):</span>
             <span id="r2-cr-confirm-text"></span>
-            <div style="margin-top:0.65rem; display:flex; flex-wrap:wrap; gap:0.5rem;">
+            <div style="margin-top:0.7rem; display:flex; flex-wrap:wrap; gap:0.5rem;">
               <button type="button" id="r2-review-inconsistent-btn" class="btn btn-primary btn-sm">Jump to Highlighted Pair</button>
               <button type="button" id="r2-force-submit-btn" class="btn btn-outline btn-sm">Submit Anyway (Flagged for Review)</button>
             </div>
           </div>
 
-          <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center; justify-content:space-between; margin-top:1rem;">
+          <div style="display:flex; flex-wrap:wrap; gap:0.85rem; align-items:center; justify-content:space-between; margin-top:1.5rem; padding-top:1.25rem; border-top:1px solid var(--hairline);">
             <span style="font-size:0.86rem; color:var(--text-muted);">
-              Exact numeric Saaty ratios (<code>a_ij</code>) and client CR checks are transmitted for auditability.
+              Exact numeric Saaty ratios and client CR checks are transmitted for auditability.
             </span>
-            <button type="submit" id="r2-submit-btn" class="btn btn-gold">
+            <button type="submit" id="r2-submit-btn" class="btn btn-primary">
               Submit Round 2 &amp; AHP Weights
             </button>
           </div>
@@ -314,10 +315,10 @@
     <section class="card card-accent hidden" id="r2-receipt-card">
       <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem;">
         <h2 class="section-title" style="margin:0;">Round 2 &amp; AHP Submission Receipt</h2>
-        <span class="badge badge-pass" id="r2-receipt-badge">Recorded</span>
+        <span class="badge badge-pass" id="r2-receipt-badge">Response Recorded</span>
       </div>
       <div id="r2-receipt-status" class="alert alert-success" style="margin-top:0.85rem;"></div>
-      <div id="r2-receipt-summary" style="margin-bottom:1rem;"></div>
+      <div id="r2-receipt-summary" style="margin-bottom:1.15rem;"></div>
 
       <div class="no-print" style="display:flex; flex-wrap:wrap; gap:0.65rem;">
         <button type="button" id="r2-dl-json" class="btn btn-primary btn-sm">Download JSON Backup</button>
@@ -329,8 +330,12 @@
   </main>
 
   <footer class="footer">
-    National University – Manila &bull; College of Architecture, Planning, and Sustainable Built Environment &bull;
-    Two-Axis Saaty AHP Engine (RI<sub>4</sub> = 0.90, CR &lt; 0.10) &bull; Republic Act No. 10173 Compliant
+    <div class="footer-inner">
+      <div>
+        National University – Manila &middot; College of Architecture, Planning, and Sustainable Built Environment &middot;
+        Two-Axis Saaty AHP Engine (RI<sub>4</sub> = 0.90, CR &lt; 0.10) &middot; Republic Act No. 10173 Compliant &middot; Adviser: Ar. Jemnerey B. Co, UAP, RMP, SO2, MMEnP
+      </div>
+    </div>
   </footer>
 
   <script src="config.js"></script>
@@ -340,6 +345,7 @@
       const cfg = window.SURVEY_CONFIG;
       const ahp = window.BlumentrittAHP;
 
+      document.getElementById("nav-brand-hub").href = cfg.buildLinkWithEndpoint("index.html");
       document.getElementById("nav-hub").href = cfg.buildLinkWithEndpoint("index.html");
       document.getElementById("nav-r1").href = cfg.buildLinkWithEndpoint("round1.html");
       document.getElementById("r2-exit-hub").href = cfg.buildLinkWithEndpoint("index.html");
@@ -366,7 +372,7 @@
         latestEvaluation: null,
       };
 
-      // Build WSDOT 925.1 side-by-side table for Part A
+      // Build side-by-side table for Part A
       const wsdotBody = document.getElementById("wsdot-tbody");
       cfg.INDICATORS.forEach((ind) => {
         const kp = ind.code.replace("-", "_");
@@ -378,7 +384,7 @@
 
         tr.innerHTML = `
           <td>
-            <div style="font-weight:700; color:var(--nu-navy);">${ind.code}: ${ind.name}${vetoBadge}</div>
+            <div style="font-weight:600; color:var(--nu-indigo);">${ind.code}: ${ind.name}${vetoBadge}</div>
             <div style="font-size:0.8rem; color:var(--text-muted); margin-top:0.2rem;">${ind.thresholdsShort}</div>
           </td>
           <td id="r1-stats-cell-${ind.code}">
@@ -522,18 +528,18 @@
 
           card.innerHTML = `
             <div class="ahp-pair-header">
-              <strong style="color:var(--nu-navy); font-size:0.92rem;">Pair ${idx + 1} of ${pairs.length}: ${a} vs. ${b}</strong>
+              <span style="font-weight:600; color:var(--nu-indigo); font-size:0.9rem;">Pair ${idx + 1} of ${pairs.length}: ${a} vs. ${b}</span>
               <span class="badge badge-warn hidden" id="flag-badge-${pairKey}">Review for CR &lt; 0.10</span>
             </div>
             <div class="ahp-pair-sides">
               <div class="ahp-side ahp-side-left">
-                <strong>${infoA.title}</strong>
-                <div style="font-size:0.79rem; color:var(--text-muted);">${infoA.sub}</div>
+                <div style="font-weight:600; color:var(--nu-indigo);">${infoA.title}</div>
+                <div style="font-size:0.8rem; color:var(--text-muted); margin-top:0.15rem;">${infoA.sub}</div>
               </div>
               <div class="ahp-vs">vs.</div>
               <div class="ahp-side ahp-side-right">
-                <strong>${infoB.title}</strong>
-                <div style="font-size:0.79rem; color:var(--text-muted);">${infoB.sub}</div>
+                <div style="font-weight:600; color:var(--nu-indigo);">${infoB.title}</div>
+                <div style="font-size:0.8rem; color:var(--text-muted); margin-top:0.15rem;">${infoB.sub}</div>
               </div>
             </div>
             <div class="saaty-scale-bar" id="scale-bar-${pairKey}"></div>
@@ -596,9 +602,9 @@
             const pct = (weightsMap[code] * 100).toFixed(2);
             return `
               <div class="weight-bar-row">
-                <span style="font-weight:700; color:var(--nu-navy);">${labelFn(code)}</span>
+                <span style="font-weight:600; color:var(--nu-indigo);">${labelFn(code)}</span>
                 <div class="weight-bar-track"><div class="weight-bar-fill" style="width:${pct}%"></div></div>
-                <span style="font-weight:700; text-align:right;">${pct}%</span>
+                <span style="font-weight:600; text-align:right;">${pct}%</span>
               </div>
             `;
           })
@@ -631,7 +637,7 @@
         const metricsText = document.getElementById(`${prefix}-cr-metrics-text`);
         const coachBox = document.getElementById(`${prefix}-coach-box`);
 
-        metricsText.innerHTML = `&lambda;<sub>max</sub> = <strong>${res.lambdaMax.toFixed(4)}</strong> &bull; CI = <strong>${res.ci.toFixed(4)}</strong> &bull; RI<sub>4</sub> = 0.90 &bull; CR = <strong>${res.cr.toFixed(4)}</strong>`;
+        metricsText.innerHTML = `&lambda;<sub>max</sub> = ${res.lambdaMax.toFixed(4)} &middot; CI = ${res.ci.toFixed(4)} &middot; RI<sub>4</sub> = 0.90 &middot; CR = ${res.cr.toFixed(4)}`;
 
         if (res.consistent) {
           panel.className = "cr-panel cr-pass";
@@ -643,7 +649,7 @@
           badge.className = "badge badge-fail";
           badge.textContent = `Inconsistent: CR = ${res.cr.toFixed(4)} >= 0.10`;
           coachBox.classList.remove("hidden");
-          coachBox.innerHTML = `<strong>Consistency Coach:</strong> ${res.diagnosis.message}`;
+          coachBox.textContent = `Consistency Coach: ${res.diagnosis.message}`;
           if (res.diagnosis.worstPairKey) {
             document.getElementById(`pair-card-${res.diagnosis.worstPairKey}`)?.classList.add("pair-flagged");
             document.getElementById(`flag-badge-${res.diagnosis.worstPairKey}`)?.classList.remove("hidden");
@@ -847,15 +853,14 @@
           badge.className = "badge badge-pass";
           badge.textContent = "Response Recorded";
           statusEl.className = "alert alert-success";
-          statusEl.innerHTML =
-            `<strong>Thank you!</strong> Round 2 stability ratings &amp; Saaty AHP weights for <code>${payload.Expert_Code}</code> were recorded at ` +
-            `<code>${payload.Timestamp}</code>.`;
+          statusEl.textContent =
+            `Thank you! Round 2 stability ratings and Saaty AHP weights for ${payload.Expert_Code} were recorded at ${payload.Timestamp}.`;
         } else {
           badge.className = "badge badge-warn";
           badge.textContent = "Saved Locally — Download Backup";
           statusEl.className = "alert alert-warn";
           statusEl.innerHTML =
-            `<strong>Local Receipt Generated (${deliveryStatus.reason}).</strong> ` +
+            `Local Receipt Generated (${deliveryStatus.reason}). ` +
             `Please download your JSON or CSV backup below and send it to ` +
             `<a href="mailto:giduquioje@students.national-u.edu.ph">giduquioje@students.national-u.edu.ph</a>.`;
         }
@@ -864,19 +869,19 @@
           const kp = ind.code.replace("-", "_");
           const gw = (evalRes.globalWeights[ind.code] * 100).toFixed(2);
           return `<tr>
-            <td><strong>${ind.code}</strong>: ${ind.name}</td>
-            <td><strong>${payload[`${kp}_R2`]} / 5</strong></td>
+            <td>${ind.code}: ${ind.name}</td>
+            <td>${payload[`${kp}_R2`]} / 5</td>
             <td>${gw}%</td>
           </tr>`;
         }).join("");
 
         document.getElementById("r2-receipt-summary").innerHTML = `
           <div class="alert alert-info" style="margin-bottom:0.85rem;">
-            <strong>Consistency Summary:</strong>
-            Macro CR = <code>0.0000</code> &bull;
-            Node CR = <code>${payload.Client_CR_Node.toFixed(4)}</code> &bull;
-            Place CR = <code>${payload.Client_CR_Place.toFixed(4)}</code> &bull;
-            Status: <strong>${payload.Client_CR_Status}</strong>
+            Consistency Summary:
+            Macro CR = 0.0000 &middot;
+            Node CR = ${payload.Client_CR_Node.toFixed(4)} &middot;
+            Place CR = ${payload.Client_CR_Place.toFixed(4)} &middot;
+            Status: ${payload.Client_CR_Status}
           </div>
           <div class="wsdot-table-wrap">
             <table class="wsdot-table">

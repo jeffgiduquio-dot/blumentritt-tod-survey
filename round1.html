@@ -7,73 +7,77 @@
   <link rel="icon" type="image/png" href="assets/nu-manila-logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="nu-header hero-r1">
-    <div class="nu-header-inner">
-      <div class="nu-brand">
-        <div class="nu-crest">
-          <img src="assets/nu-manila-logo.png" alt="National University – Manila Logo" class="nu-logo-img" />
-        </div>
-        <div>
-          <div class="nu-brand-kicker">National University – Manila &bull; CAPSB &bull; BS Architecture (ADSGN9AS)</div>
-          <h1>Round 1: Candidate Criteria &amp; 3–1–0 Block Cutoff Review</h1>
-          <div class="nu-brand-meta">
-            Researcher: <strong>Jonas Jeff Eta Giduquio</strong> (2022-104446) &bull;
-            Adviser: <strong>Ar. Jemnerey B. Co, UAP, RMP, SO2, MMEnP</strong>
-          </div>
-        </div>
-      </div>
-      <nav class="nu-header-nav" aria-label="Survey Navigation">
-        <a class="nav-pill" id="nav-hub" href="index.html">Study Hub</a>
-        <a class="nav-pill active" href="round1.html">Round 1 (Review)</a>
-        <a class="nav-pill" id="nav-r2" href="round2.html">Round 2 (Weights)</a>
+  <header class="site-nav">
+    <div class="site-nav-inner">
+      <a href="index.html" id="nav-brand-hub" class="site-brand">
+        <img src="assets/nu-manila-logo.png" alt="National University – Manila" class="site-brand-logo" />
+        <span class="site-brand-text">
+          <span class="site-brand-inst">National University – Manila</span>
+          <span class="site-brand-study">Blumentritt TOD Study</span>
+        </span>
+      </a>
+      <nav class="site-nav-links" aria-label="Survey Navigation">
+        <a class="nav-link" id="nav-hub" href="index.html">Study Hub</a>
+        <a class="nav-link active" href="round1.html">Round 1 (Review)</a>
+        <a class="nav-link" id="nav-r2" href="round2.html">Round 2 (Weights)</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
-    <div class="card" style="padding:0.9rem 1.25rem;">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; font-size:0.86rem; font-weight:700; color:var(--nu-navy);">
+  <section class="survey-banner hero-r1">
+    <div class="survey-banner-inner">
+      <div class="survey-banner-kicker">National University – Manila &middot; CAPSB &middot; BS Architecture (ADSGN9AS)</div>
+      <h1>Round 1: Candidate Criteria &amp; 3–1–0 Block Cutoff Review</h1>
+      <div class="survey-banner-meta">
+        Researcher: Jonas Jeff Eta Giduquio (2022-104446) &middot; Adviser: Ar. Jemnerey B. Co, UAP, RMP, SO2, MMEnP
+      </div>
+    </div>
+  </section>
+
+  <div class="progress-strip">
+    <div class="progress-strip-inner">
+      <div class="progress-strip-head">
         <span id="r1-progress-label">Completion Progress: 0 / 25 required items answered</span>
-        <span class="badge badge-gold">Node Value + Place Value Only</span>
+        <span class="progress-scope-note">Node Value + Place Value Only</span>
       </div>
       <div class="progress-wrap"><div class="progress-fill" id="r1-progress-bar"></div></div>
     </div>
+  </div>
 
-    <details class="card context-brief" open>
+  <main class="container">
+    <details class="context-brief" open>
       <summary>
-        <span>Blumentritt Study Context &amp; Round 1 Answering Guide (Read First)</span>
+        <span>Blumentritt Study Context &amp; Round 1 Answering Guide</span>
         <span class="context-toggle-hint">Show / Hide Brief</span>
       </summary>
       <div class="context-brief-body">
-        <p style="margin-top:0; font-size:0.92rem;">
-          <strong>Study Title:</strong> Spatial Multi-Criteria Evaluation of Transit-Oriented Development Suitability Within the NSCR–LRT-1 Blumentritt Catchment Across Tondo and Santa Cruz, Manila.
+        <p class="brief-title-line">
+          Study Title: Spatial Multi-Criteria Evaluation of Transit-Oriented Development Suitability Within the NSCR–LRT-1 Blumentritt Catchment Across Tondo and Santa Cruz, Manila.
         </p>
-        <div class="grid-2">
+        <div class="rationale-grid">
           <div class="rationale-box node-card">
             <h3>What Is Happening in Blumentritt</h3>
             <p>
-              Pairing the existing <strong>LRT-1 Blumentritt Station</strong> with the new elevated <strong>4-storey NSCR station</strong>
-              and a <strong>50 m pedestrian skybridge</strong> makes this crossing one of Manila's busiest future rail hubs—yet dense streets across
-              <strong>Eastern Tondo (25 blocks)</strong> and <strong>Santa Cruz (27 blocks)</strong> face narrow sidewalks, missing PWD links, scarce open space, and monsoon flooding.
+              Pairing the existing LRT-1 Blumentritt Station with the new elevated 4-storey NSCR station and a 50 m pedestrian skybridge makes this crossing one of Manila's busiest future rail hubs—yet dense streets across Eastern Tondo (25 blocks) and Santa Cruz (27 blocks) face narrow sidewalks, missing PWD links, scarce open space, and monsoon flooding.
             </p>
           </div>
           <div class="rationale-box place-card">
             <h3>Why 200 m &times; 200 m Blocks &amp; 3–1–0 Scoring</h3>
             <p>
-              The <strong>800 m walking zone</strong> is divided into <strong>52 micro-scale 200 m &times; 200 m blocks</strong> so local street bottlenecks are never hidden inside broad district averages. Each block receives a simple <strong>3</strong> (Optimal), <strong>1</strong> (Needs Upgrade), or <strong>0</strong> (Severe Deficit) score per criterion.
+              The 800 m walking zone is divided into 52 micro-scale 200 m &times; 200 m blocks so local street bottlenecks are never hidden inside broad district averages. Each block receives a simple 3 (Optimal), 1 (Needs Upgrade), or 0 (Severe Deficit) score per criterion.
             </p>
           </div>
         </div>
         <div class="context-guide-box">
-          <strong>How to Guide Your Round 1 Answers:</strong>
-          <ul style="margin:0.3rem 0 0; padding-left:1.2rem;">
-            <li><strong>1. Relevance (1–5):</strong> Rate how essential each physical criterion is for judging whether a Blumentritt block is ready for walkable TOD.</li>
-            <li><strong>2. Cutoff Reality Check (3–1–0):</strong> Tell us if the proposed distance, width, mix, or flood cutoffs fit real Manila street conditions—or suggest a better cutoff in the optional note.</li>
-            <li><strong>3. Safety Safeguards:</strong> Confirm whether impassable sidewalks (&lt; 1.20 m) and knee-deep floods (&ge; 0.50 m over &gt; 25% of streets) should automatically flag a block as unsafe regardless of rail proximity.</li>
+          <div class="context-guide-heading">How to Guide Your Round 1 Answers</div>
+          <ul>
+            <li>1. Relevance (1–5): Rate how essential each physical criterion is for judging whether a Blumentritt block is ready for walkable TOD.</li>
+            <li>2. Cutoff Reality Check (3–1–0): Tell us if the proposed distance, width, mix, or flood cutoffs fit real Manila street conditions—or suggest a better cutoff in the optional note.</li>
+            <li>3. Safety Safeguards: Confirm whether impassable sidewalks (&lt; 1.20 m) and knee-deep floods (&ge; 0.50 m over &gt; 25% of streets) should automatically flag a block as unsafe regardless of rail proximity.</li>
           </ul>
         </div>
       </div>
@@ -83,18 +87,17 @@
       <!-- SECTION 1: RA 10173 INFORMED CONSENT GATE -->
       <section class="card card-accent" id="sec-consent">
         <span class="step-chip">Section 1 of 5</span>
-        <h2 class="section-title" style="margin-top:0.4rem;">Study Brief &amp; Informed Consent (Republic Act No. 10173)</h2>
+        <h2 class="section-title">Study Brief &amp; Informed Consent (Republic Act No. 10173)</h2>
         <p class="section-subtitle">
-          In compliance with <strong>Republic Act No. 10173 (Philippine Data Privacy Act of 2012 — NPC Sections 11, 12, 13, and 16)</strong>,
-          please review the data protection disclosures below before proceeding:
+          In compliance with Republic Act No. 10173 (Philippine Data Privacy Act of 2012 — NPC Sections 11, 12, 13, and 16), please review the data protection disclosures below before proceeding:
         </p>
 
-        <div class="alert alert-info" style="font-size:0.9rem;">
+        <div class="alert alert-info">
           <ul style="margin:0; padding-left:1.2rem;">
-            <li><strong>Data Scope &amp; Purpose:</strong> Collects your professional discipline, credential type, practice tenure, Round 1 indicator relevance &amp; threshold assessments, and optional Round 2 follow-up contact strictly for this academic BS Architecture thesis.</li>
-            <li><strong>Anonymization (<code>EXP-01</code>–<code>EXP-15</code>):</strong> Your ratings are indexed under an anonymous panelist code; your identity and individual scores are never shared with other panelists or published.</li>
-            <li><strong>Aggregate Reporting &amp; Post-Defense Disposal:</strong> Results are reported solely in aggregate (Mean, Median, IQR, IRA, and group AHP weights). Confidential email addresses used for Round 2 matching will be permanently deleted after final thesis defense.</li>
-            <li><strong>Voluntary Participation &amp; Data Subject Rights:</strong> You may decline or withdraw at any time without penalty, or request access, correction, or erasure via <a href="mailto:giduquioje@students.national-u.edu.ph">giduquioje@students.national-u.edu.ph</a>. Complaints may also be lodged with the National Privacy Commission (<a href="mailto:info@privacy.gov.ph">info@privacy.gov.ph</a>).</li>
+            <li>Data Scope &amp; Purpose: Collects your professional discipline, credential type, practice tenure, Round 1 indicator relevance and threshold assessments, and optional Round 2 follow-up contact strictly for this academic BS Architecture thesis.</li>
+            <li>Anonymization (EXP-01 to EXP-15): Your ratings are indexed under an anonymous panelist code; your identity and individual scores are never shared with other panelists or published.</li>
+            <li>Aggregate Reporting &amp; Post-Defense Disposal: Results are reported solely in aggregate (Mean, Median, IQR, IRA, and group AHP weights). Confidential email addresses used for Round 2 matching will be permanently deleted after final thesis defense.</li>
+            <li>Voluntary Participation &amp; Data Subject Rights: You may decline or withdraw at any time without penalty, or request access, correction, or erasure via <a href="mailto:giduquioje@students.national-u.edu.ph">giduquioje@students.national-u.edu.ph</a>. Complaints may also be lodged with the National Privacy Commission (<a href="mailto:info@privacy.gov.ph">info@privacy.gov.ph</a>).</li>
           </ul>
         </div>
 
@@ -103,11 +106,11 @@
           <div class="choice-list">
             <label class="choice-item">
               <input type="radio" name="Consent" value="I have read the study brief and voluntarily consent to participate under Republic Act No. 10173 protections." required />
-              <span><strong>I consent:</strong> I have read the study brief and voluntarily consent to participate under Republic Act No. 10173 protections.</span>
+              <span>I consent: I have read the study brief and voluntarily consent to participate under Republic Act No. 10173 protections.</span>
             </label>
             <label class="choice-item">
               <input type="radio" name="Consent" value="I decline to participate." />
-              <span><strong>I decline:</strong> I decline to participate (exits immediately without submitting any data).</span>
+              <span>I decline: I decline to participate (exits immediately without submitting any data).</span>
             </label>
           </div>
           <div class="error-msg hidden" id="err-consent">Please select your consent choice.</div>
@@ -118,7 +121,7 @@
       <section class="card card-gold hidden" id="decline-exit-card">
         <h2 class="section-title">Thank You for Your Time</h2>
         <p>
-          You selected <strong>"I decline to participate."</strong> No responses or personal data have been recorded or transmitted.
+          You selected "I decline to participate." No responses or personal data have been recorded or transmitted.
           If you wish to review the study overview or revisit later, you may return to the Study Hub.
         </p>
         <a id="exit-hub-link" href="index.html" class="btn btn-outline">Return to Study Hub</a>
@@ -129,10 +132,9 @@
         <!-- SECTION 2: EXPERT PROFILE & ELIGIBILITY -->
         <section class="card card-accent" id="sec-profile">
           <span class="step-chip">Section 2 of 5</span>
-          <h2 class="section-title" style="margin-top:0.4rem;">Expert Profile &amp; Eligibility Verification</h2>
+          <h2 class="section-title">Expert Profile &amp; Eligibility Verification</h2>
           <p class="section-subtitle">
-            Target panel: <strong>N = 9 to 15 experts</strong> across five physical built-environment disciplines
-            (strictly Node Value + Place Value; zero Market Potential items).
+            Target panel: N = 9 to 15 experts across five physical built-environment disciplines (strictly Node Value and Place Value; zero Market Potential items).
           </p>
 
           <div class="grid-2">
@@ -141,7 +143,7 @@
               <select id="Expert_Code" name="Expert_Code">
                 <option value="">-- Optional / Not yet assigned --</option>
               </select>
-              <p class="form-help">Select <code>EXP-01</code> to <code>EXP-15</code> if provided in your formal invitation, or leave blank if unassigned.</p>
+              <p class="form-help">Select EXP-01 to EXP-15 if provided in your formal invitation, or leave blank if unassigned.</p>
             </div>
 
             <div class="form-group">
@@ -181,8 +183,8 @@
           </div>
 
           <div class="form-group" id="group-familiarity">
-            <label class="form-label">Familiarity with Blumentritt Interchange / Inner-Manila Rail &amp; Streetscape <span class="req">*</span></label>
-            <p class="form-help">1 = Very low familiarity (general Metro Manila context) &bull; 5 = Extensive direct familiarity with Blumentritt / Tondo–Santa Cruz</p>
+            <label class="form-label">Familiarity with Blumentritt Catchment / Inner-Manila Rail &amp; Streetscape <span class="req">*</span></label>
+            <p class="form-help">1 = Very low familiarity (general Metro Manila context) &middot; 5 = Extensive direct familiarity with Blumentritt / Tondo–Santa Cruz</p>
             <div class="likert-row" id="familiarity-pills"></div>
             <div class="error-msg hidden" id="err-familiarity">Please rate your familiarity from 1 to 5.</div>
           </div>
@@ -191,10 +193,9 @@
         <!-- SECTION 3: NODE VALUE INDICATORS -->
         <section class="card card-accent" id="sec-nv">
           <span class="step-chip">Section 3 of 5</span>
-          <h2 class="section-title" style="margin-top:0.4rem;">Node Value Candidate Indicators (NV-C1 to NV-C4)</h2>
+          <h2 class="section-title">Node Value Candidate Indicators (NV-C1 to NV-C4)</h2>
           <p class="section-subtitle">
-            Node Value measures how easily commuters reach and transfer through the Blumentritt rail hub across each 200 m &times; 200 m block.
-            Delphi screening rule: an indicator advances when Round 1 achieves <strong>Panel Mean &ge; 3.50 AND IQR &le; 1.00</strong>.
+            Node Value measures how easily commuters reach and transfer through the Blumentritt rail hub across each 200 m &times; 200 m block. Delphi screening rule: an indicator advances when Round 1 achieves Panel Mean &ge; 3.50 and IQR &le; 1.00.
           </p>
           <div id="nv-indicators-container"></div>
         </section>
@@ -202,9 +203,9 @@
         <!-- SECTION 4: PLACE VALUE INDICATORS -->
         <section class="card card-accent" id="sec-pv">
           <span class="step-chip">Section 4 of 5</span>
-          <h2 class="section-title" style="margin-top:0.4rem;">Place Value Candidate Indicators (PV-C1 to PV-C4)</h2>
+          <h2 class="section-title">Place Value Candidate Indicators (PV-C1 to PV-C4)</h2>
           <p class="section-subtitle">
-            Place Value measures street-level livability, pedestrian vitality, urban cooling/perviousness, and monsoon flood safety across each 200 m &times; 200 m block.
+            Place Value measures street-level livability, pedestrian vitality, urban cooling and perviousness, and monsoon flood safety across each 200 m &times; 200 m block.
           </p>
           <div id="pv-indicators-container"></div>
         </section>
@@ -212,33 +213,31 @@
         <!-- SECTION 5: VETO AGREEMENT, OPEN CHECK & ROUND 2 OPT-IN -->
         <section class="card card-accent" id="sec-veto">
           <span class="step-chip">Section 5 of 5</span>
-          <h2 class="section-title" style="margin-top:0.4rem;">Safety &amp; Access Veto Agreement, Open Check &amp; Round 2 Opt-In</h2>
+          <h2 class="section-title">Safety &amp; Access Veto Agreement, Open Check &amp; Round 2 Opt-In</h2>
           <p class="section-subtitle">
-            Because weighted averages can let rail closeness mask severe street hazards, this methodology applies a non-compensatory
-            <strong>Access Veto</strong> (<code>NV-C3 &lt; 1.20 m = 0</code>) and <strong>Safety Veto</strong> (<code>PV-C4 &gt; 25.0% flooded &ge; 0.50 m = 0</code>):
-            any triggered block is automatically flagged as <em>Deficit-Attributed</em> regardless of composite score.
+            Because weighted averages can let rail closeness mask severe street hazards, this methodology applies a non-compensatory Access Veto (NV-C3 &lt; 1.20 m = 0) and Safety Veto (PV-C4 &gt; 25.0% flooded &ge; 0.50 m = 0): any triggered block is automatically flagged as Deficit-Attributed regardless of composite score.
           </p>
 
           <div class="grid-2">
-            <div class="indicator-card" id="group-access-veto">
+            <div class="indicator-card axis-nv" id="group-access-veto">
               <div class="indicator-header">
                 <span class="indicator-code-title">Access Veto Agreement (NV-C3)</span>
                 <span class="badge badge-veto">Access Veto</span>
               </div>
-              <p style="font-size:0.89rem; margin:0.25rem 0 0.65rem;">
-                Rate agreement with automatically flagging any block whose Clear Sidewalk Width drops below <strong>1.20 m</strong> (<code>Score = 0</code>). <span class="req">*</span>
+              <p style="font-size:0.9rem; margin:0.25rem 0 0.75rem;">
+                Rate agreement with automatically flagging any block whose Clear Sidewalk Width drops below 1.20 m (Score = 0). <span class="req">*</span>
               </p>
               <div class="likert-row" id="access-veto-pills"></div>
               <div class="error-msg hidden" id="err-access-veto">Please rate your agreement (1–5).</div>
             </div>
 
-            <div class="indicator-card" id="group-safety-veto">
+            <div class="indicator-card axis-pv" id="group-safety-veto">
               <div class="indicator-header">
                 <span class="indicator-code-title">Safety Veto Agreement (PV-C4)</span>
                 <span class="badge badge-veto">Safety Veto</span>
               </div>
-              <p style="font-size:0.89rem; margin:0.25rem 0 0.65rem;">
-                Rate agreement with automatically flagging any block where <strong>&gt; 25.0%</strong> of walkable area floods <strong>&ge; 0.50 m</strong> (UP-NOAH 5-yr/25-yr). <span class="req">*</span>
+              <p style="font-size:0.9rem; margin:0.25rem 0 0.75rem;">
+                Rate agreement with automatically flagging any block where more than 25.0% of walkable area floods &ge; 0.50 m (UP-NOAH 5-yr/25-yr). <span class="req">*</span>
               </p>
               <div class="likert-row" id="safety-veto-pills"></div>
               <div class="error-msg hidden" id="err-safety-veto">Please rate your agreement (1–5).</div>
@@ -255,8 +254,7 @@
               Are any critical, observable Blumentritt Node Value or Place Value indicators missing from this 8-indicator architectural suite?
             </label>
             <p class="form-help">
-              Note: Market Potential / real estate valuation indicators are intentionally reserved for future multidisciplinary 3V studies beyond this 2-month BS Architecture scope.
-              Suggest only physical street, transfer, or environmental indicators observable within the 200 m &times; 200 m grid.
+              Note: Market Potential and real estate valuation indicators are intentionally reserved for future multidisciplinary 3V studies beyond this 2-month BS Architecture scope. Suggest only physical street, transfer, or environmental indicators observable within the 200 m &times; 200 m grid.
             </p>
             <textarea id="Missing_Indicators_Comment" name="Missing_Indicators_Comment" rows="3" placeholder="Optional: list any missing observable street, transfer, or environmental indicator."></textarea>
           </div>
@@ -278,7 +276,7 @@
 
           <div id="r1-submit-error" class="alert alert-error hidden"></div>
 
-          <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center; justify-content:space-between; margin-top:1rem;">
+          <div style="display:flex; flex-wrap:wrap; gap:0.85rem; align-items:center; justify-content:space-between; margin-top:1.5rem; padding-top:1.25rem; border-top:1px solid var(--hairline);">
             <span style="font-size:0.86rem; color:var(--text-muted);">
               Upon submission, you will receive an instant confirmation receipt plus 1-click JSON &amp; CSV backups.
             </span>
@@ -294,10 +292,10 @@
     <section class="card card-accent hidden" id="r1-receipt-card">
       <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem;">
         <h2 class="section-title" style="margin:0;">Round 1 Submission Receipt</h2>
-        <span class="badge badge-pass" id="r1-receipt-badge">Recorded</span>
+        <span class="badge badge-pass" id="r1-receipt-badge">Response Recorded</span>
       </div>
       <div id="r1-receipt-status" class="alert alert-success" style="margin-top:0.85rem;"></div>
-      <div id="r1-receipt-summary" style="margin-bottom:1rem;"></div>
+      <div id="r1-receipt-summary" style="margin-bottom:1.15rem;"></div>
 
       <div class="no-print" style="display:flex; flex-wrap:wrap; gap:0.65rem;">
         <button type="button" id="r1-dl-json" class="btn btn-primary btn-sm">Download JSON Backup</button>
@@ -309,8 +307,12 @@
   </main>
 
   <footer class="footer">
-    National University – Manila &bull; College of Architecture, Planning, and Sustainable Built Environment &bull;
-    Republic Act No. 10173 Compliant &bull; Blumentritt Catchment TOD Suitability Study
+    <div class="footer-inner">
+      <div>
+        National University – Manila &middot; College of Architecture, Planning, and Sustainable Built Environment &middot;
+        Republic Act No. 10173 Compliant &middot; Blumentritt Catchment TOD Suitability Study &middot; Adviser: Ar. Jemnerey B. Co, UAP, RMP, SO2, MMEnP
+      </div>
+    </div>
   </footer>
 
   <script src="config.js"></script>
@@ -319,6 +321,7 @@
       const cfg = window.SURVEY_CONFIG;
 
       // Preserve ?endpoint= across links
+      document.getElementById("nav-brand-hub").href = cfg.buildLinkWithEndpoint("index.html");
       document.getElementById("nav-hub").href = cfg.buildLinkWithEndpoint("index.html");
       document.getElementById("nav-r2").href = cfg.buildLinkWithEndpoint("round2.html");
       document.getElementById("exit-hub-link").href = cfg.buildLinkWithEndpoint("index.html");
@@ -444,16 +447,15 @@
           <div class="indicator-header">
             <div class="indicator-code-title">${ind.code}: ${ind.name}</div>
             <div>
-              <span class="badge badge-navy">${ind.axis}</span>
+              <span class="badge ${ind.axisShort === "NV" ? "badge-navy" : "badge-gold"}">${ind.axis}</span>
               ${vetoBadge}
             </div>
           </div>
-          <p style="margin:0.3rem 0; font-size:0.91rem;">
-            <strong>What It Measures at Blumentritt:</strong> ${ind.plainMeaning}
-            <span style="color:var(--text-muted);"><em>Site Example:</em> ${ind.blumentrittExample}</span>
-          </p>
+          <p class="indicator-meaning">What it measures at Blumentritt: ${ind.plainMeaning}</p>
+          <p class="indicator-example">Site example: ${ind.blumentrittExample}</p>
           <div class="threshold-box">
-            <strong>Proposed 3–1–0 Cutoffs (3 = Optimal, 1 = Needs Upgrade, 0 = Severe Deficit):</strong> ${ind.thresholdsText}
+            <span class="threshold-label">Proposed 3–1–0 Cutoffs (3 = Optimal, 1 = Needs Upgrade, 0 = Severe Deficit)</span>
+            ${ind.thresholdsText}
           </div>
 
           <div class="form-group">
@@ -527,7 +529,6 @@
 
       function updateProgress() {
         let answered = 0;
-        const total = 24; // Consent(1) + Discipline(1) + License(1) + Years(1) + Metro(1) + Familiarity(1) + 8*2(16) + AccessVeto(1) + SafetyVeto(1) + OptIn(1) => actually 25, let's compute exact!
         const form = document.getElementById("round1-form");
         const consentVal = form.querySelector('input[name="Consent"]:checked')?.value;
         if (consentVal) answered++;
@@ -681,24 +682,24 @@
           badge.className = "badge badge-pass";
           badge.textContent = "Response Recorded";
           statusEl.className = "alert alert-success";
-          statusEl.innerHTML =
-            `<strong>Thank you!</strong> Your Round 1 evaluation for code <code>${payload.Expert_Code}</code> was recorded at ` +
-            `<code>${payload.Timestamp}</code>. Please optionally save a JSON/CSV receipt below for your records.`;
+          statusEl.textContent =
+            `Thank you! Your Round 1 evaluation for code ${payload.Expert_Code} was recorded at ` +
+            `${payload.Timestamp}. You may optionally download a JSON or CSV receipt below for your records.`;
         } else {
           badge.className = "badge badge-warn";
           badge.textContent = "Saved Locally — Download Backup";
           statusEl.className = "alert alert-warn";
           statusEl.innerHTML =
-            `<strong>Local Receipt Generated (${deliveryStatus.reason}).</strong> ` +
-            `Please click <strong>Download JSON Backup</strong> or <strong>Download CSV Backup</strong> below and send it to ` +
-            `<a href="mailto:giduquioje@students.national-u.edu.ph">giduquioje@students.national-u.edu.ph</a> if live syncing is not yet enabled.`;
+            `Local Receipt Generated (${deliveryStatus.reason}). ` +
+            `Please click Download JSON Backup or Download CSV Backup below and send it to ` +
+            `<a href="mailto:giduquioje@students.national-u.edu.ph">giduquioje@students.national-u.edu.ph</a>.`;
         }
 
         const rows = cfg.INDICATORS.map((ind) => {
           const kp = ind.code.replace("-", "_");
           return `<tr>
-            <td><strong>${ind.code}</strong>: ${ind.name}</td>
-            <td><strong>${payload[`${kp}_Rel`]} / 5</strong></td>
+            <td>${ind.code}: ${ind.name}</td>
+            <td>${payload[`${kp}_Rel`]} / 5</td>
             <td>${payload[`${kp}_Thresh`]}</td>
             <td>${payload[`${kp}_Note`] || "—"}</td>
           </tr>`;
@@ -713,11 +714,11 @@
               <tbody>${rows}</tbody>
             </table>
           </div>
-          <p style="font-size:0.86rem; color:var(--text-muted); margin-top:0.65rem;">
-            <strong>Expert Code:</strong> ${payload.Expert_Code} &bull;
-            <strong>Discipline:</strong> ${payload.Discipline} &bull;
-            <strong>Access Veto:</strong> ${payload.Access_Veto_Agree}/5 &bull;
-            <strong>Safety Veto:</strong> ${payload.Safety_Veto_Agree}/5
+          <p style="font-size:0.87rem; color:var(--text-muted); margin-top:0.75rem;">
+            Expert Code: ${payload.Expert_Code} &middot;
+            Discipline: ${payload.Discipline} &middot;
+            Access Veto: ${payload.Access_Veto_Agree}/5 &middot;
+            Safety Veto: ${payload.Safety_Veto_Agree}/5
           </p>
         `;
 
