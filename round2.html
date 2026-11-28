@@ -129,6 +129,149 @@
         <p class="brief-title-line">
           Study Title: Spatial Multi-Criteria Evaluation of Transit-Oriented Development Suitability Within the NSCR–LRT-1 Blumentritt Catchment Across Tondo and Santa Cruz, Manila.
         </p>
+        <figure class="survey-intro-viz" aria-label="Round 2 AHP Weighting Workflow">
+          <svg class="survey-intro-svg" viewBox="0 0 860 166" role="img" aria-labelledby="r2-viz-title r2-viz-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="r2-viz-title">Round 2 AHP Weighting Workflow</title>
+            <desc id="r2-viz-desc">Three-stage Round 2 workflow: Part A Round 1 panel median and IQR stability review, Part B 13 pairwise AHP balances comparing Node Value and Place Value on a 9-1-9 scale, and a consistency gate requiring CR under 0.10 to output final TOD weights.</desc>
+            <defs>
+              <marker id="r2-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#353F96" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter"/>
+              </marker>
+            </defs>
+
+            <!-- STAGE 01: PART A STABILITY -->
+            <g>
+              <rect x="14" y="14" width="244" height="138" fill="#F6F7FB" stroke="#D9DCE8" stroke-width="1"/>
+              <rect x="14" y="14" width="244" height="2.5" fill="#353F96"/>
+              <text x="26" y="34" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#353F96">01 &#x00B7; R1 PANEL SUMMARY</text>
+              <line x1="26" y1="43" x2="246" y2="43" stroke="#D9DCE8" stroke-width="0.75"/>
+              <text x="26" y="56" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2" letter-spacing="0.05em" fill="#4F5678">PART A &#x00B7; STABILITY CHECK (1&#x2013;5)</text>
+
+              <!-- Boxplot / Whisker Diagram -->
+              <g aria-hidden="true">
+                <!-- Scale baseline -->
+                <line x1="34" y1="108" x2="238" y2="108" stroke="#BFC5DA" stroke-width="1"/>
+                <!-- Ticks 1..5 -->
+                <line x1="34" y1="104" x2="34" y2="112" stroke="#94A3B8" stroke-width="1"/>
+                <line x1="85" y1="104" x2="85" y2="112" stroke="#94A3B8" stroke-width="1"/>
+                <line x1="136" y1="104" x2="136" y2="112" stroke="#94A3B8" stroke-width="1"/>
+                <line x1="187" y1="104" x2="187" y2="112" stroke="#94A3B8" stroke-width="1"/>
+                <line x1="238" y1="104" x2="238" y2="112" stroke="#94A3B8" stroke-width="1"/>
+                <text x="34" y="122" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8" fill="#4F5678">1</text>
+                <text x="85" y="122" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8" fill="#4F5678">2</text>
+                <text x="136" y="122" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8" fill="#4F5678">3</text>
+                <text x="187" y="122" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8" fill="#4F5678">4</text>
+                <text x="238" y="122" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8" fill="#4F5678">5</text>
+
+                <!-- Whisker range 3.0 to 5.0 -->
+                <line x1="136" y1="81" x2="238" y2="81" stroke="#353F96" stroke-width="1.2"/>
+                <line x1="136" y1="74" x2="136" y2="88" stroke="#353F96" stroke-width="1.2"/>
+                <line x1="238" y1="74" x2="238" y2="88" stroke="#353F96" stroke-width="1.2"/>
+
+                <!-- Group IQR Box -->
+                <rect x="162" y="70" width="54" height="22" fill="rgba(53,63,150,0.18)" stroke="#353F96" stroke-width="1.2"/>
+                <!-- Group Median Line -->
+                <line x1="196" y1="70" x2="196" y2="92" stroke="#1E2662" stroke-width="2.4"/>
+
+                <!-- Panelist Rating Dot -->
+                <circle cx="187" cy="81" r="4.6" fill="#C9A936" stroke="#0B0F24" stroke-width="1.2"/>
+              </g>
+
+              <!-- Compact Legend -->
+              <rect x="26" y="134" width="9" height="7" fill="rgba(53,63,150,0.2)" stroke="#353F96" stroke-width="0.9"/>
+              <text x="40" y="140.5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8" fill="#4F5678">Group Median / IQR</text>
+              <circle cx="164" cy="137.5" r="3.5" fill="#C9A936" stroke="#0B0F24" stroke-width="0.9"/>
+              <text x="173" y="140.5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8" fill="#0F1433">Panelist</text>
+            </g>
+
+            <!-- CONNECTOR 1 (x=258..296) -->
+            <g aria-hidden="true">
+              <line x1="258" y1="83" x2="292" y2="83" stroke="#353F96" stroke-width="1.4" marker-end="url(#r2-arrow)"/>
+            </g>
+
+            <!-- STAGE 02: PART B 13 PAIRWISE BALANCES -->
+            <g>
+              <rect x="298" y="14" width="256" height="138" fill="#F6F7FB" stroke="#D9DCE8" stroke-width="1"/>
+              <rect x="298" y="14" width="256" height="2.5" fill="#C9A936"/>
+              <text x="310" y="34" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#8C7216">02 &#x00B7; 13 AHP BALANCES</text>
+              <line x1="310" y1="43" x2="542" y2="43" stroke="#D9DCE8" stroke-width="0.75"/>
+
+              <!-- Geometric Fulcrum Balance Beam -->
+              <g aria-hidden="true">
+                <!-- Left block: Node Value -->
+                <rect x="314" y="54" width="76" height="20" fill="#353F96"/>
+                <text x="352" y="67" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.4" font-weight="600" fill="#FFFFFF">NODE VALUE</text>
+
+                <!-- Right block: Place Value -->
+                <rect x="462" y="59" width="76" height="20" fill="#C9A936"/>
+                <text x="500" y="72" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.4" font-weight="600" fill="#0B0F24">PLACE VALUE</text>
+
+                <!-- Balance beam + pivot -->
+                <line x1="342" y1="77" x2="510" y2="83" stroke="#0B0F24" stroke-width="1.8"/>
+                <polygon points="426,80 417,95 435,95" fill="#0B0F24"/>
+                <circle cx="426" cy="80" r="2.6" fill="#FFFFFF" stroke="#0B0F24" stroke-width="1.2"/>
+
+                <!-- 9-1-9 Saaty Tick Scale -->
+                <line x1="322" y1="107" x2="530" y2="107" stroke="#BFC5DA" stroke-width="1"/>
+                <line x1="322" y1="103" x2="322" y2="110" stroke="#353F96" stroke-width="1.1"/>
+                <line x1="348" y1="104" x2="348" y2="110" stroke="#353F96" stroke-width="0.9"/>
+                <line x1="374" y1="104" x2="374" y2="110" stroke="#353F96" stroke-width="0.9"/>
+                <line x1="400" y1="104" x2="400" y2="110" stroke="#353F96" stroke-width="0.9"/>
+                <line x1="426" y1="102" x2="426" y2="111" stroke="#0B0F24" stroke-width="1.4"/>
+                <line x1="452" y1="104" x2="452" y2="110" stroke="#8C7216" stroke-width="0.9"/>
+                <line x1="478" y1="104" x2="478" y2="110" stroke="#8C7216" stroke-width="0.9"/>
+                <line x1="504" y1="104" x2="504" y2="110" stroke="#8C7216" stroke-width="0.9"/>
+                <line x1="530" y1="103" x2="530" y2="110" stroke="#8C7216" stroke-width="1.1"/>
+                <text x="322" y="120" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.8" font-weight="600" fill="#353F96">9</text>
+                <text x="348" y="120" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.8" fill="#4F5678">7</text>
+                <text x="374" y="120" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.8" fill="#4F5678">5</text>
+                <text x="400" y="120" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.8" fill="#4F5678">3</text>
+                <text x="426" y="120" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8" font-weight="600" fill="#0B0F24">1</text>
+                <text x="452" y="120" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.8" fill="#4F5678">3</text>
+                <text x="478" y="120" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.8" fill="#4F5678">5</text>
+                <text x="504" y="120" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.8" fill="#4F5678">7</text>
+                <text x="530" y="120" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="7.8" font-weight="600" fill="#8C7216">9</text>
+              </g>
+
+              <rect x="310" y="127" width="232" height="17" fill="#FFFFFF" stroke="#D9DCE8" stroke-width="0.9"/>
+              <text x="426" y="138.5" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2" font-weight="500" fill="#4F5678">1 Macro + 6 Node + 6 Place</text>
+            </g>
+
+            <!-- CONNECTOR 2 (x=554..592) -->
+            <g aria-hidden="true">
+              <line x1="554" y1="83" x2="588" y2="83" stroke="#353F96" stroke-width="1.4" marker-end="url(#r2-arrow)"/>
+            </g>
+
+            <!-- STAGE 03: CONSISTENCY GATE -->
+            <g>
+              <rect x="594" y="14" width="252" height="138" fill="#F6F7FB" stroke="#D9DCE8" stroke-width="1"/>
+              <rect x="594" y="14" width="252" height="2.5" fill="#0F5C2E"/>
+              <text x="606" y="34" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#0F5C2E">03 &#x00B7; CONSISTENCY GATE</text>
+              <line x1="606" y1="43" x2="834" y2="43" stroke="#D9DCE8" stroke-width="0.75"/>
+
+              <text x="606" y="57" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.2" letter-spacing="0.05em" fill="#4F5678">SAATY CONSISTENCY RATIO (CR)</text>
+
+              <!-- Horizontal CR Meter Bar -->
+              <rect x="606" y="66" width="136" height="18" fill="#EEF8F2" stroke="#16A34A" stroke-width="1"/>
+              <rect x="742" y="66" width="92" height="18" fill="#FCF3F3" stroke="#ECC1C3" stroke-width="1"/>
+              <!-- Filled sample bar & threshold line -->
+              <rect x="607" y="67" width="76" height="16" fill="rgba(22,163,74,0.22)"/>
+              <circle cx="683" cy="75" r="3.5" fill="#0F5C2E"/>
+              <line x1="742" y1="60" x2="742" y2="90" stroke="#0B0F24" stroke-width="1.4" stroke-dasharray="3 2"/>
+
+              <!-- Scale Labels -->
+              <text x="606" y="102" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8" fill="#4F5678">0.00</text>
+              <text x="674" y="102" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.6" font-weight="600" fill="#0F5C2E">CR &lt; 0.10 PASS</text>
+              <text x="742" y="102" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8" font-weight="600" fill="#0B0F24">0.10</text>
+              <text x="834" y="102" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8" fill="#8E1F24">RECHECK</text>
+
+              <!-- Output tag -->
+              <rect x="606" y="119" width="228" height="23" fill="#FFFFFF" stroke="#353F96" stroke-width="1"/>
+              <circle cx="619" cy="130.5" r="3" fill="#0F5C2E"/>
+              <text x="630" y="133.8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" letter-spacing="0.04em" fill="#0F1433">OUTPUT &#x00B7; Final TOD Weights</text>
+            </g>
+          </svg>
+        </figure>
         <div class="rationale-grid">
           <div class="rationale-box node-card">
             <h3>The Blumentritt Setting</h3>

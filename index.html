@@ -122,10 +122,225 @@
     <!-- 01 / Why Blumentritt (Clinical White) -->
     <section class="band band-white" id="overview" data-theme="light">
       <div class="band-inner">
-        <div class="nl-split">
+        <div class="nl-split nl-split--viz">
           <div class="nl-split-left">
             <div class="section-index">01 / Why Blumentritt</div>
             <h2>Stations alone do not build a walkable neighborhood</h2>
+
+            <figure class="arch-viz-frame" id="overview-interchange-fig" aria-label="Isometric cutaway of the Blumentritt dual-rail interchange">
+              <div class="viz-frame-head">
+                <span class="viz-frame-kicker">FIG 01 &middot; ISOMETRIC SECTION &middot; 14.6227&deg; N, 120.9829&deg; E</span>
+                <div class="viz-tabs" role="tablist" aria-label="Interchange Layer Filter">
+                  <button type="button" class="viz-tab is-active" data-layer="all" aria-pressed="true">All Layers</button>
+                  <button type="button" class="viz-tab" data-layer="node" aria-pressed="false">Node Value</button>
+                  <button type="button" class="viz-tab" data-layer="place" aria-pressed="false">Place Value</button>
+                  <button type="button" class="viz-tab" data-layer="safety" aria-pressed="false">Safety Rules</button>
+                </div>
+              </div>
+              <div class="viz-canvas">
+                <svg viewBox="0 0 640 370" class="arch-svg" id="interchange-iso-svg" style="max-width: 100%; height: auto;" role="img" aria-label="Isometric architectural section of the Blumentritt LRT-1 viaduct, 4-storey elevated NSCR station, 50 m skybridge, Blumentritt Public Market street plane, sidewalk pinch point, and monsoon flood zone">
+                  <defs>
+                    <pattern id="dot-grid-light" width="12" height="12" patternUnits="userSpaceOnUse">
+                      <circle cx="2" cy="2" r="0.85" fill="#CBD2E6" />
+                    </pattern>
+                    <linearGradient id="skybridge-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#353F96" stop-opacity="0.28" />
+                      <stop offset="50%" stop-color="#C9A936" stop-opacity="0.48" />
+                      <stop offset="100%" stop-color="#353F96" stop-opacity="0.28" />
+                    </linearGradient>
+                    <linearGradient id="flood-wash" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.30" />
+                      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.16" />
+                    </linearGradient>
+                    <marker id="nacto-tick" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+                      <path d="M4,0 L4,8" stroke="#353F96" stroke-width="1.3" />
+                    </marker>
+                  </defs>
+
+                  <!-- Dot-Matrix Architectural Drafting Field -->
+                  <rect x="0" y="0" width="640" height="370" fill="url(#dot-grid-light)" />
+
+                  <!-- Base Isometric Manila Ground Slab + 8px Extruded Bevels -->
+                  <g id="iso-base-ground">
+                    <polygon points="34,232 320,340 320,350 34,242" fill="#D3D7E4" stroke="#B6BED8" stroke-width="0.85" />
+                    <polygon points="320,340 606,232 606,242 320,350" fill="#C4CADF" stroke="#A7B1CE" stroke-width="0.85" />
+                    <polygon points="34,232 320,124 606,232 320,340" fill="#EAECEF" stroke="#C5CCDF" stroke-width="1" />
+
+                    <!-- Subtle Ground Grid Hairlines -->
+                    <line x1="177" y1="178" x2="463" y2="286" stroke="#D9DEE9" stroke-width="0.7" />
+                    <line x1="177" y1="286" x2="463" y2="178" stroke="#D9DEE9" stroke-width="0.7" />
+
+                    <!-- Rizal Avenue & Blumentritt Road Corridors -->
+                    <polygon points="134.1,265.5 408.7,161.8 443.0,174.8 168.4,278.4" fill="#DFE3EC" stroke="#C4CADB" stroke-width="0.75" />
+                    <polygon points="171.3,184.5 202.7,172.6 477.3,276.3 445.8,288.2" fill="#DFE3EC" stroke="#C4CADB" stroke-width="0.75" />
+                    <line x1="151" y1="272" x2="426" y2="168" stroke="#FFFFFF" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.85" />
+                    <line x1="187" y1="179" x2="462" y2="282" stroke="#FFFFFF" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.85" />
+
+                    <!-- Adjacent Tondo / Santa Cruz Shophouse Wireframe Context Blocks -->
+                    <g fill="#F4F6FA" stroke="#B6BED8" stroke-width="0.8">
+                      <polygon points="254.2,146.3 305.7,165.7 305.7,187.7 254.2,168.3" fill="#E6E9F2" />
+                      <polygon points="305.7,165.7 365.8,143.0 365.8,165.0 305.7,187.7" fill="#DCE1EE" />
+                      <polygon points="254.2,146.3 314.3,123.6 365.8,143.0 305.7,165.7" />
+
+                      <polygon points="408.7,197.8 460.1,217.2 460.1,235.2 408.7,215.8" fill="#E6E9F2" />
+                      <polygon points="460.1,217.2 514.5,196.7 514.5,214.7 460.1,235.2" fill="#DCE1EE" />
+                      <polygon points="408.7,197.8 463.0,177.3 514.5,196.7 460.1,217.2" />
+                    </g>
+
+                    <!-- Ground Corridor Labels -->
+                    <text x="116" y="294" font-family="JetBrains Mono, monospace" font-size="8.2" fill="#5E6687" letter-spacing="0.06em">RIZAL AVE</text>
+                    <text x="454" y="298" font-family="JetBrains Mono, monospace" font-size="8.2" fill="#5E6687" letter-spacing="0.06em">BLUMENTRITT RD</text>
+                  </g>
+
+                  <!-- LAYER 3: PLACE VALUE (Market Street Plane, Active Frontages, Shade, Feeder Bay) -->
+                  <g class="viz-layer-group" data-layer-group="place" data-viz-layer="place">
+                    <!-- Street-level Sidewalk Strip along Market & Crossing -->
+                    <polygon points="285.7,255.8 302.8,249.3 374.3,276.3 357.2,282.8" fill="rgba(201,169,54,0.22)" stroke="#8C7216" stroke-width="0.9" />
+                    <!-- Feeder Jeepney Stop Bay -->
+                    <polygon points="317.1,250.4 331.4,245.0 357.2,254.7 342.9,260.1" fill="#FDF8EC" stroke="#8C7216" stroke-width="0.9" stroke-dasharray="3 2" />
+
+                    <!-- Blumentritt Public Market Extruded Isometric Volume -->
+                    <polygon points="219.9,262.8 282.8,286.5 282.8,306.5 219.9,282.8" fill="#F2EAD0" stroke="#8C7216" stroke-width="0.9" />
+                    <polygon points="282.8,286.5 351.5,260.6 351.5,280.6 282.8,306.5" fill="#E7D8A8" stroke="#8C7216" stroke-width="0.9" />
+                    <polygon points="219.9,262.8 288.5,236.8 351.5,260.6 282.8,286.5" fill="#FCF9EE" stroke="#8C7216" stroke-width="1" />
+                    <!-- Market Sawtooth Roof Ticks & Active Storefront Facade Ticks -->
+                    <line x1="239.9" y1="270.3" x2="308.6" y2="244.4" stroke="#C9A936" stroke-width="0.85" />
+                    <line x1="262.8" y1="279.0" x2="331.4" y2="253.0" stroke="#C9A936" stroke-width="0.85" />
+                    <line x1="297" y1="296" x2="297" y2="283" stroke="#8C7216" stroke-width="0.8" />
+                    <line x1="312" y1="290" x2="312" y2="277" stroke="#8C7216" stroke-width="0.8" />
+                    <line x1="327" y1="284" x2="327" y2="271" stroke="#8C7216" stroke-width="0.8" />
+                    <line x1="341" y1="279" x2="341" y2="266" stroke="#8C7216" stroke-width="0.8" />
+
+                    <!-- Shade & Pocket Tree Canopy Circles -->
+                    <g fill="rgba(22,163,74,0.18)" stroke="#15803D" stroke-width="0.9">
+                      <circle cx="262.8" cy="258" r="5.5" />
+                      <circle cx="241" cy="266" r="4.8" />
+                      <circle cx="389" cy="276" r="5.2" />
+                      <circle cx="386" cy="217" r="4.8" />
+                    </g>
+
+                    <!-- Mapbox Dotted Vertical Drop-Lines from Transit Concourse to Street -->
+                    <line x1="298.6" y1="190.2" x2="298.6" y2="232" stroke="#8C7216" stroke-width="0.95" stroke-dasharray="2 2.5" />
+                    <line x1="365.8" y1="211.6" x2="365.8" y2="254" stroke="#8C7216" stroke-width="0.95" stroke-dasharray="2 2.5" />
+                    <circle cx="298.6" cy="232" r="2.4" fill="#8C7216" />
+                    <circle cx="365.8" cy="254" r="2.4" fill="#8C7216" />
+
+                    <!-- Callout & Pin 3: Blumentritt Public Market & Feeders -->
+                    <line x1="268" y1="299" x2="220" y2="338" stroke="#8C7216" stroke-width="0.85" />
+                    <circle cx="288.5" cy="249" r="9" fill="#8C7216" stroke="#FFFFFF" stroke-width="1.5" />
+                    <text x="288.5" y="252.2" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600" fill="#FFFFFF">3</text>
+                    <text x="216" y="348" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="600" fill="#6E5810">PUBLIC MARKET &amp; FEEDERS</text>
+                    <text x="216" y="359" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="7.6" fill="#5E6687">ACTIVE FRONTAGE &#183; SHADE</text>
+                  </g>
+
+                  <!-- LAYER 4: SAFETY RULES (Sidewalk Pinch Point < 1.20 m & Flood Zone >= 0.50 m) -->
+                  <g class="viz-layer-group" data-layer-group="safety" data-viz-layer="safety">
+                    <!-- Monsoon Flood-Hazard Wash along Old Antipolo Depression -->
+                    <polygon points="82.6,237.4 174.1,202.8 231.3,218.0 151.3,252.5" fill="url(#flood-wash)" stroke="#0284C7" stroke-width="1.15" stroke-dasharray="4 3" />
+                    <line x1="110" y1="234" x2="178" y2="212" stroke="#0284C7" stroke-width="0.8" stroke-dasharray="3 3" />
+                    <line x1="126" y1="242" x2="196" y2="218" stroke="#0284C7" stroke-width="0.8" stroke-dasharray="3 3" />
+
+                    <!-- Sidewalk Pinch-Point Indicator (< 1.20 m) along Blumentritt Market Edge -->
+                    <polygon points="298.6,259.5 311.4,254.7 362.9,274.1 350.0,279.0" fill="rgba(142,31,36,0.16)" stroke="#8E1F24" stroke-width="1.2" stroke-dasharray="3.5 2.5" />
+                    <line x1="358" y1="278" x2="418" y2="334" stroke="#8E1F24" stroke-width="0.85" stroke-dasharray="2 2" />
+                    <text x="424" y="336" font-family="JetBrains Mono, monospace" font-size="8.4" font-weight="600" fill="#8E1F24">&lt; 1.20 m PINCH POINT</text>
+                    <text x="424" y="347" font-family="JetBrains Mono, monospace" font-size="7.6" fill="#5E6687">NV-C3 ACCESS VETO</text>
+
+                    <!-- Callout & Pin 4: Flood Zone >= 0.50 m -->
+                    <line x1="138" y1="224" x2="100" y2="160" stroke="#0284C7" stroke-width="0.85" stroke-dasharray="2 2" />
+                    <circle cx="154" cy="218" r="9" fill="#8E1F24" stroke="#FFFFFF" stroke-width="1.5" />
+                    <text x="154" y="221.2" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600" fill="#FFFFFF">4</text>
+                    <text x="20" y="146" font-family="JetBrains Mono, monospace" font-size="8.4" font-weight="600" fill="#0369A1">&gt;= 0.50 m FLOOD ZONE</text>
+                    <text x="20" y="157" font-family="JetBrains Mono, monospace" font-size="7.6" fill="#5E6687">OLD ANTIPOLO &#183; PV-C4 VETO</text>
+                  </g>
+
+                  <!-- LAYER 1-2: NODE VALUE (LRT-1 Viaduct, 4-Storey NSCR Station, 50 m Skybridge) -->
+                  <g class="viz-layer-group" data-layer-group="node" data-viz-layer="node">
+                    <!-- Elevated LRT-1 Concrete Piers -->
+                    <g stroke="#26307A" stroke-width="1" fill="#C9D0E8">
+                      <rect x="178.3" y="222.6" width="6" height="38" />
+                      <rect x="231.2" y="202.6" width="6" height="38" />
+                      <rect x="339.9" y="161.6" width="6" height="38" />
+                      <rect x="392.8" y="141.6" width="6" height="38" />
+                    </g>
+
+                    <!-- LRT-1 Elevated Viaduct Deck -->
+                    <polygon points="165.6,229.0 428.7,129.7 428.7,135.7 165.6,235.0" fill="#26307A" stroke="#1E2662" stroke-width="0.8" />
+                    <polygon points="148.4,222.6 411.5,123.2 428.7,129.7 165.6,229.0" fill="#353F96" stroke="#1E2662" stroke-width="0.9" />
+                    <!-- Dual Rail Track Hairlines & Train Silhouette -->
+                    <line x1="156" y1="224" x2="418" y2="126" stroke="#A7B5FF" stroke-width="0.75" />
+                    <polygon points="178,214 218,199 224,202 184,217" fill="#FFFFFF" stroke="#1E2662" stroke-width="0.7" />
+                    <polygon points="184,217 224,202 224,208 184,223" fill="#D5DCFA" stroke="#1E2662" stroke-width="0.7" />
+
+                    <!-- LRT-1 Blumentritt Station Canopy Box -->
+                    <polygon points="224.2,170.5 255.6,182.4 255.6,200.4 224.2,188.5" fill="rgba(53,63,150,0.22)" stroke="#353F96" stroke-width="0.95" />
+                    <polygon points="255.6,182.4 352.9,145.7 352.9,163.7 255.6,200.4" fill="rgba(53,63,150,0.14)" stroke="#353F96" stroke-width="0.95" />
+                    <polygon points="224.2,170.5 321.4,133.8 352.9,145.7 255.6,182.4" fill="#EEF1FC" stroke="#353F96" stroke-width="1.1" />
+                    <line x1="256" y1="159" x2="288" y2="171" stroke="#353F96" stroke-width="0.7" opacity="0.55" />
+                    <line x1="288" y1="147" x2="320" y2="159" stroke="#353F96" stroke-width="0.7" opacity="0.55" />
+
+                    <!-- NSCR Elevated Approach Alignment Wireframe -->
+                    <polygon points="177.0,118.3 205.6,107.5 394.4,178.8 365.8,189.6" fill="rgba(53,63,150,0.08)" stroke="#353F96" stroke-width="0.85" stroke-dasharray="4 3" />
+                    <polygon points="420.1,210.1 448.7,199.3 480.2,211.2 451.6,222.0" fill="rgba(53,63,150,0.12)" stroke="#353F96" stroke-width="0.85" stroke-dasharray="4 3" />
+
+                    <!-- 50 m Elevated Skybridge Linking LRT-1 & NSCR -->
+                    <polygon points="298.6,180.2 365.8,201.6 365.8,211.6 298.6,190.2" fill="rgba(201,169,54,0.34)" stroke="#8C7216" stroke-width="1" />
+                    <polygon points="298.6,180.2 318.6,172.7 385.8,194.0 365.8,201.6" fill="url(#skybridge-glow)" stroke="#353F96" stroke-width="1.05" />
+                    <!-- Animated Dashed Pedestrian Flow Thread -->
+                    <line x1="308" y1="179" x2="376" y2="200" class="viz-dash-flow pedestrian-flow-line" stroke="#C9A936" stroke-width="2" stroke-dasharray="5 4" stroke-linecap="round" />
+
+                    <!-- 4-Storey Elevated NSCR Station Box (km 2+205) Multi-Level KPF Wireframe -->
+                    <g id="nscr-4f-wireframe">
+                      <!-- Vertical Structural Columns -->
+                      <line x1="354.3" y1="257.9" x2="354.3" y2="161.9" stroke="#353F96" stroke-width="1" />
+                      <line x1="405.8" y1="238.5" x2="405.8" y2="142.5" stroke="#353F96" stroke-width="0.8" stroke-dasharray="2 2" opacity="0.6" />
+                      <line x1="460.1" y1="259.0" x2="460.1" y2="163.0" stroke="#353F96" stroke-width="1" />
+                      <line x1="408.7" y1="278.4" x2="408.7" y2="182.4" stroke="#353F96" stroke-width="1.15" />
+
+                      <!-- 4 Stacked Isometric Floor Plates (1F-4F) -->
+                      <polygon points="354.3,257.9 405.8,238.5 460.1,259.0 408.7,278.4" fill="rgba(53,63,150,0.06)" stroke="#353F96" stroke-width="0.8" />
+                      <polygon points="354.3,235.9 405.8,216.5 460.1,237.0 408.7,256.4" fill="rgba(53,63,150,0.08)" stroke="#353F96" stroke-width="0.8" />
+                      <polygon points="354.3,213.9 405.8,194.5 460.1,215.0 408.7,234.4" fill="rgba(201,169,54,0.16)" stroke="#8C7216" stroke-width="0.95" />
+                      <polygon points="354.3,191.9 405.8,172.5 460.1,193.0 408.7,212.4" fill="rgba(53,63,150,0.12)" stroke="#353F96" stroke-width="0.9" />
+                      <polygon points="354.3,169.9 405.8,150.5 460.1,171.0 408.7,190.4" fill="rgba(53,63,150,0.15)" stroke="#353F96" stroke-width="0.95" />
+                      <!-- Canopy Roof -->
+                      <polygon points="347.2,162.5 407.2,139.8 467.3,162.5 407.2,185.1" fill="#F2F4FC" stroke="#353F96" stroke-width="1.2" />
+                      <line x1="377" y1="151" x2="437" y2="174" stroke="#C9A936" stroke-width="1" />
+                    </g>
+
+                    <!-- NACTO 1px Perpendicular-Tick Dimension Line: 50 m Skybridge -->
+                    <line x1="316" y1="154" x2="383" y2="175" stroke="#353F96" stroke-width="1" marker-start="url(#nacto-tick)" marker-end="url(#nacto-tick)" />
+                    <line x1="316" y1="154" x2="316" y2="173" stroke="#353F96" stroke-width="0.65" stroke-dasharray="2 2" opacity="0.6" />
+                    <line x1="383" y1="175" x2="383" y2="194" stroke="#353F96" stroke-width="0.65" stroke-dasharray="2 2" opacity="0.6" />
+                    <text x="352" y="121" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.4" font-weight="600" fill="#353F96">50 m SKYBRIDGE</text>
+                    <line x1="352" y1="125" x2="352" y2="165" stroke="#353F96" stroke-width="0.75" stroke-dasharray="2 2" />
+
+                    <!-- Pin 1: LRT-1 Viaduct -->
+                    <line x1="214" y1="184" x2="184" y2="62" stroke="#353F96" stroke-width="0.85" />
+                    <circle cx="214" cy="192" r="9" fill="#353F96" stroke="#FFFFFF" stroke-width="1.5" />
+                    <text x="214" y="195.2" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600" fill="#FFFFFF">1</text>
+                    <text x="20" y="54" font-family="JetBrains Mono, monospace" font-size="8.6" font-weight="600" fill="#1E2662">LRT-1 BLUMENTRITT</text>
+                    <text x="20" y="65" font-family="JetBrains Mono, monospace" font-size="7.6" fill="#5E6687">ELEVATED RIZAL AVE VIADUCT</text>
+
+                    <!-- Pin 2: 4-Storey NSCR Station -->
+                    <line x1="416" y1="148" x2="482" y2="68" stroke="#353F96" stroke-width="0.85" />
+                    <circle cx="407.2" cy="150.5" r="9" fill="#353F96" stroke="#FFFFFF" stroke-width="1.5" />
+                    <text x="407.2" y="153.7" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600" fill="#FFFFFF">2</text>
+                    <text x="620" y="54" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.6" font-weight="600" fill="#1E2662">4-STOREY NSCR STATION</text>
+                    <text x="620" y="65" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="7.6" fill="#5E6687">KM 2+205 &#183; ELEVATED RAIL</text>
+                  </g>
+                </svg>
+              </div>
+              <div class="viz-legend-strip" aria-label="Interchange Diagram Key">
+                <div class="viz-legend-item"><span class="viz-legend-num">01</span><span class="viz-legend-text">LRT-1 Rizal Ave</span></div>
+                <div class="viz-legend-item"><span class="viz-legend-num">02</span><span class="viz-legend-text">NSCR 4F + 50 m Bridge</span></div>
+                <div class="viz-legend-item"><span class="viz-legend-num">03</span><span class="viz-legend-text">Sidewalks &amp; Market</span></div>
+                <div class="viz-legend-item"><span class="viz-legend-num">04</span><span class="viz-legend-text">Access &amp; Flood Vetoes</span></div>
+              </div>
+              <div class="viz-readout" id="interchange-readout" aria-live="polite">
+                ALL LAYERS &middot; Dual-rail viaducts, 50 m skybridge, market sidewalks, and safety safeguards.
+              </div>
+            </figure>
           </div>
           <div class="nl-split-right">
             <p>
@@ -143,21 +358,288 @@
         <div class="nl-spec-grid" aria-label="Catchment Key Figures">
           <div class="nl-spec-col">
             <div class="nl-spec-label">Walking Radius</div>
+            <div class="spec-viz-box">
+              <svg viewBox="0 0 240 144" class="spec-svg" style="max-width: 100%; height: auto;" role="img" aria-label="Concentric 400 m five-minute core and 800 m ten-minute walking catchment buffer">
+                <!-- Faint 10% Street Crosshairs -->
+                <g stroke="#CBD2E6" stroke-width="0.7" opacity="0.75">
+                  <line x1="22" y1="62" x2="218" y2="62" />
+                  <line x1="120" y1="6" x2="120" y2="118" />
+                  <line x1="76" y1="18" x2="164" y2="106" stroke-dasharray="2 3" />
+                  <line x1="164" y1="18" x2="76" y2="106" stroke-dasharray="2 3" />
+                </g>
+                <!-- 800 m Outer Ring (10-min) -->
+                <circle cx="120" cy="62" r="54" fill="rgba(201,169,54,0.05)" stroke="#C9A936" stroke-width="1.35" stroke-dasharray="4.5 3" />
+                <!-- 400 m Core Ring (5-min) -->
+                <circle cx="120" cy="62" r="27" fill="rgba(53,63,150,0.09)" stroke="#353F96" stroke-width="1.45" />
+                <!-- Central Interchange Crosshair -->
+                <line x1="115" y1="62" x2="125" y2="62" stroke="#1E2662" stroke-width="1.1" />
+                <line x1="120" y1="57" x2="120" y2="67" stroke="#1E2662" stroke-width="1.1" />
+                <circle cx="120" cy="62" r="2.8" fill="#353F96" />
+                <!-- Clean Non-Overlapping Ring Tags -->
+                <text x="150" y="42" font-family="JetBrains Mono, monospace" font-size="7.8" font-weight="600" fill="#353F96">400 m</text>
+                <text x="150" y="51" font-family="JetBrains Mono, monospace" font-size="6.8" fill="#5E6687">5-MIN CORE</text>
+                <text x="178" y="21" font-family="JetBrains Mono, monospace" font-size="7.8" font-weight="600" fill="#8C7216">800 m</text>
+                <text x="178" y="30" font-family="JetBrains Mono, monospace" font-size="6.8" fill="#5E6687">10-MIN ZONE</text>
+                <!-- NACTO Horizontal CAD Scale Ticks -->
+                <line x1="120" y1="127" x2="174" y2="127" stroke="#353F96" stroke-width="1" />
+                <line x1="120" y1="123" x2="120" y2="131" stroke="#353F96" stroke-width="1" />
+                <line x1="147" y1="124" x2="147" y2="130" stroke="#353F96" stroke-width="1" />
+                <line x1="174" y1="123" x2="174" y2="131" stroke="#8C7216" stroke-width="1" />
+                <text x="120" y="140" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" fill="#4F5678">0</text>
+                <text x="147" y="140" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" fill="#353F96">400 m</text>
+                <text x="174" y="140" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" fill="#8C7216">800 m</text>
+                <text x="24" y="139" font-family="JetBrains Mono, monospace" font-size="7" fill="#5E6687">ST_BUFFER</text>
+              </svg>
+            </div>
             <div class="nl-spec-num">400 m / 800 m</div>
             <p class="nl-spec-desc">Five-minute core (~50 ha) and ten-minute catchment (~201 ha) centered on the dual-rail crossing.</p>
           </div>
+
           <div class="nl-spec-col">
             <div class="nl-spec-label">Micro-Scale Grid</div>
+            <div class="spec-viz-box">
+              <svg viewBox="0 0 240 144" class="spec-svg" style="max-width: 100%; height: auto;" role="img" aria-label="Interactive 52-block 200 m by 200 m micro-scale audit grid inside the 800 m catchment">
+                <circle cx="120" cy="68" r="56.5" fill="none" stroke="#B6BED8" stroke-width="1" stroke-dasharray="3.5 3" />
+                <g id="grid-cells-interactive" stroke="#353F96" stroke-width="0.75">
+                  <!-- Row -4 (4 cells) -->
+                  <rect class="grid-block-cell" tabindex="0" x="92.75" y="12.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-01" data-zone="800 m zone" aria-label="Block B-01, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="106.75" y="12.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-02" data-zone="800 m zone" aria-label="Block B-02, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="120.75" y="12.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-03" data-zone="800 m zone" aria-label="Block B-03, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="134.75" y="12.75" width="12.5" height="12.5" fill="rgba(201,169,54,0.34)" stroke="#8C7216" stroke-width="1.15" data-block="B-04" data-zone="800 m zone" aria-label="Block B-04, highlighted 200 m cell" />
+                  <!-- Row -3 (6 cells) -->
+                  <rect class="grid-block-cell" tabindex="0" x="78.75" y="26.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-05" data-zone="800 m zone" aria-label="Block B-05, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="92.75" y="26.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-06" data-zone="800 m zone" aria-label="Block B-06, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="106.75" y="26.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-07" data-zone="800 m zone" aria-label="Block B-07, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="120.75" y="26.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-08" data-zone="800 m zone" aria-label="Block B-08, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="134.75" y="26.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-09" data-zone="800 m zone" aria-label="Block B-09, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="148.75" y="26.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-10" data-zone="800 m zone" aria-label="Block B-10, 200 m by 200 m" />
+                  <!-- Row -2 (8 cells) -->
+                  <rect class="grid-block-cell" tabindex="0" x="64.75" y="40.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-11" data-zone="800 m zone" aria-label="Block B-11, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="78.75" y="40.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-12" data-zone="800 m zone" aria-label="Block B-12, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="92.75" y="40.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-13" data-zone="800 m zone" aria-label="Block B-13, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="106.75" y="40.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.18)" data-block="B-14" data-zone="400 m core" aria-label="Block B-14, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="120.75" y="40.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.18)" data-block="B-15" data-zone="400 m core" aria-label="Block B-15, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="134.75" y="40.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-16" data-zone="800 m zone" aria-label="Block B-16, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="148.75" y="40.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-17" data-zone="800 m zone" aria-label="Block B-17, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="162.75" y="40.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-18" data-zone="800 m zone" aria-label="Block B-18, 200 m by 200 m" />
+                  <!-- Row -1 (8 cells) -->
+                  <rect class="grid-block-cell" tabindex="0" x="64.75" y="54.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-19" data-zone="800 m zone" aria-label="Block B-19, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="78.75" y="54.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-20" data-zone="800 m zone" aria-label="Block B-20, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="92.75" y="54.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.18)" data-block="B-21" data-zone="400 m core" aria-label="Block B-21, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="106.75" y="54.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.18)" data-block="B-22" data-zone="400 m core" aria-label="Block B-22, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="120.75" y="54.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.18)" data-block="B-23" data-zone="400 m core" aria-label="Block B-23, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="134.75" y="54.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.18)" data-block="B-24" data-zone="400 m core" aria-label="Block B-24, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="148.75" y="54.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-25" data-zone="800 m zone" aria-label="Block B-25, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="162.75" y="54.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-26" data-zone="800 m zone" aria-label="Block B-26, 200 m by 200 m" />
+                  <!-- Row 0 (8 cells) -->
+                  <rect class="grid-block-cell" tabindex="0" x="64.75" y="68.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-27" data-zone="800 m zone" aria-label="Block B-27, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="78.75" y="68.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-28" data-zone="800 m zone" aria-label="Block B-28, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="92.75" y="68.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.18)" data-block="B-29" data-zone="400 m core" aria-label="Block B-29, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="106.75" y="68.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.18)" data-block="B-30" data-zone="400 m core" aria-label="Block B-30, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="120.75" y="68.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.18)" data-block="B-31" data-zone="400 m core" aria-label="Block B-31, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="134.75" y="68.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.18)" data-block="B-32" data-zone="400 m core" aria-label="Block B-32, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="148.75" y="68.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-33" data-zone="800 m zone" aria-label="Block B-33, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="162.75" y="68.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-34" data-zone="800 m zone" aria-label="Block B-34, 200 m by 200 m" />
+                  <!-- Row 1 (8 cells) -->
+                  <rect class="grid-block-cell" tabindex="0" x="64.75" y="82.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-35" data-zone="800 m zone" aria-label="Block B-35, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="78.75" y="82.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-36" data-zone="800 m zone" aria-label="Block B-36, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="92.75" y="82.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-37" data-zone="800 m zone" aria-label="Block B-37, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="106.75" y="82.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.18)" data-block="B-38" data-zone="400 m core" aria-label="Block B-38, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="120.75" y="82.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.18)" data-block="B-39" data-zone="400 m core" aria-label="Block B-39, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="134.75" y="82.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-40" data-zone="800 m zone" aria-label="Block B-40, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="148.75" y="82.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-41" data-zone="800 m zone" aria-label="Block B-41, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="162.75" y="82.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-42" data-zone="800 m zone" aria-label="Block B-42, 200 m by 200 m" />
+                  <!-- Row 2 (6 cells) -->
+                  <rect class="grid-block-cell" tabindex="0" x="78.75" y="96.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-43" data-zone="800 m zone" aria-label="Block B-43, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="92.75" y="96.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-44" data-zone="800 m zone" aria-label="Block B-44, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="106.75" y="96.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-45" data-zone="800 m zone" aria-label="Block B-45, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="120.75" y="96.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-46" data-zone="800 m zone" aria-label="Block B-46, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="134.75" y="96.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-47" data-zone="800 m zone" aria-label="Block B-47, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="148.75" y="96.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-48" data-zone="800 m zone" aria-label="Block B-48, 200 m by 200 m" />
+                  <!-- Row 3 (4 cells) -->
+                  <rect class="grid-block-cell" tabindex="0" x="92.75" y="110.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-49" data-zone="800 m zone" aria-label="Block B-49, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="106.75" y="110.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-50" data-zone="800 m zone" aria-label="Block B-50, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="120.75" y="110.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-51" data-zone="800 m zone" aria-label="Block B-51, 200 m by 200 m" />
+                  <rect class="grid-block-cell" tabindex="0" x="134.75" y="110.75" width="12.5" height="12.5" fill="rgba(53,63,150,0.07)" data-block="B-52" data-zone="800 m zone" aria-label="Block B-52, 200 m by 200 m" />
+                </g>
+                <!-- NACTO Perpendicular-Tick Dimension Callout for Corner Cell (200 m) -->
+                <g stroke="#8C7216" stroke-width="0.9">
+                  <line x1="149" y1="12.75" x2="188" y2="12.75" stroke-dasharray="2 2" />
+                  <line x1="149" y1="25.25" x2="188" y2="25.25" stroke-dasharray="2 2" />
+                  <line x1="184" y1="12.75" x2="184" y2="25.25" />
+                  <line x1="181" y1="12.75" x2="187" y2="12.75" />
+                  <line x1="181" y1="25.25" x2="187" y2="25.25" />
+                </g>
+                <text x="191" y="21.5" font-family="JetBrains Mono, monospace" font-size="7.6" font-weight="600" fill="#8C7216">200 m</text>
+                <text x="191" y="31" font-family="JetBrains Mono, monospace" font-size="6.8" fill="#5E6687">4.0 HA</text>
+              </svg>
+              <div class="spec-viz-caption" id="grid-hover-readout">52 CELLS &middot; 200 m &times; 200 m</div>
+            </div>
             <div class="nl-spec-num">52 Blocks</div>
             <p class="nl-spec-desc">Uniform 200 m &times; 200 m squares calibrated for street-by-street physical fieldwork.</p>
           </div>
+
           <div class="nl-spec-col">
             <div class="nl-spec-label">Manila Coverage</div>
+            <div class="spec-viz-box">
+              <svg viewBox="0 0 240 144" class="spec-svg" style="max-width: 100%; height: auto;" role="img" aria-label="Jurisdictional split of 25 Eastern Tondo blocks and 27 Santa Cruz blocks divided by Rizal Avenue">
+                <g stroke-width="0.75">
+                  <!-- Row -4: 1 Tondo, 3 Santa Cruz -->
+                  <rect class="cov-tondo" x="94.7" y="10.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-sc" x="107.7" y="10.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="120.7" y="10.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="133.7" y="10.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <!-- Row -3: 3 Tondo, 3 Santa Cruz -->
+                  <rect class="cov-tondo" x="81.7" y="23.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="94.7" y="23.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="107.7" y="23.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-sc" x="120.7" y="23.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="133.7" y="23.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="146.7" y="23.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <!-- Row -2: 4 Tondo, 4 Santa Cruz -->
+                  <rect class="cov-tondo" x="68.7" y="36.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="81.7" y="36.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="94.7" y="36.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="107.7" y="36.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-sc" x="120.7" y="36.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="133.7" y="36.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="146.7" y="36.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="159.7" y="36.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <!-- Row -1: 4 Tondo, 4 Santa Cruz -->
+                  <rect class="cov-tondo" x="68.7" y="49.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="81.7" y="49.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="94.7" y="49.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="107.7" y="49.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-sc" x="120.7" y="49.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="133.7" y="49.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="146.7" y="49.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="159.7" y="49.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <!-- Row 0: 4 Tondo, 4 Santa Cruz -->
+                  <rect class="cov-tondo" x="68.7" y="62.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="81.7" y="62.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="94.7" y="62.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="107.7" y="62.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-sc" x="120.7" y="62.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="133.7" y="62.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="146.7" y="62.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="159.7" y="62.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <!-- Row 1: 4 Tondo, 4 Santa Cruz -->
+                  <rect class="cov-tondo" x="68.7" y="75.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="81.7" y="75.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="94.7" y="75.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="107.7" y="75.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-sc" x="120.7" y="75.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="133.7" y="75.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="146.7" y="75.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="159.7" y="75.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <!-- Row 2: 3 Tondo, 3 Santa Cruz -->
+                  <rect class="cov-tondo" x="81.7" y="88.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="94.7" y="88.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="107.7" y="88.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-sc" x="120.7" y="88.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="133.7" y="88.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="146.7" y="88.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <!-- Row 3: 2 Tondo, 2 Santa Cruz -->
+                  <rect class="cov-tondo" x="94.7" y="101.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-tondo" x="107.7" y="101.7" width="11.6" height="11.6" fill="rgba(53,63,150,0.22)" stroke="#353F96" />
+                  <rect class="cov-sc" x="120.7" y="101.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                  <rect class="cov-sc" x="133.7" y="101.7" width="11.6" height="11.6" fill="rgba(201,169,54,0.26)" stroke="#8C7216" />
+                </g>
+                <!-- Rizal Ave Spine Dividing Eastern Tondo & Santa Cruz -->
+                <polyline points="107,6 107,23 120,23 120,117" fill="none" stroke="#1E2662" stroke-width="1.8" stroke-linejoin="round" />
+                <text x="20" y="20" font-family="JetBrains Mono, monospace" font-size="6.8" fill="#353F96">DIST. II</text>
+                <text x="220" y="20" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="6.8" fill="#8C7216">DIST. III</text>
+                <!-- Clean Proportional Split Bar -->
+                <rect x="24" y="123" width="92.3" height="5" fill="#353F96" />
+                <rect x="116.3" y="123" width="99.7" height="5" fill="#C9A936" />
+                <text x="24" y="139" font-family="JetBrains Mono, monospace" font-size="7.4" font-weight="600" fill="#353F96">25 TONDO</text>
+                <text x="216" y="139" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="7.4" font-weight="600" fill="#8C7216">27 SANTA CRUZ</text>
+              </svg>
+            </div>
             <div class="nl-spec-num">25 vs 27</div>
             <p class="nl-spec-desc">Eastern Tondo District II (25 blocks) and Santa Cruz District III (27 blocks).</p>
           </div>
+
           <div class="nl-spec-col">
             <div class="nl-spec-label">Physical Scope</div>
+            <div class="spec-viz-box">
+              <svg viewBox="0 0 240 144" class="spec-svg" style="max-width: 100%; height: auto;" role="img" aria-label="Bilateral eight-ray polar compass showing four Node Value and four Place Value criteria plus two safety veto guardrails">
+                <!-- Concentric Reference Rings & Vertical Axis -->
+                <circle cx="120" cy="70" r="18" fill="none" stroke="#D5DAE8" stroke-width="0.9" />
+                <circle cx="120" cy="70" r="34" fill="none" stroke="#D5DAE8" stroke-width="0.9" />
+                <circle cx="120" cy="70" r="48" fill="none" stroke="#D5DAE8" stroke-width="0.9" stroke-dasharray="3 3" />
+                <line x1="120" y1="14" x2="120" y2="124" stroke="#B6BED8" stroke-width="1" />
+                <text x="58" y="14" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" font-weight="600" fill="#353F96">NODE VALUE</text>
+                <text x="182" y="14" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.2" font-weight="600" fill="#8C7216">PLACE VALUE</text>
+
+                <!-- Left 4 Rays: Node Value (#353F96) -->
+                <g stroke="#353F96" stroke-width="1.2">
+                  <line x1="120" y1="70" x2="91.7" y2="33.8" />
+                  <line x1="120" y1="70" x2="76.3" y2="55.8" />
+                  <line x1="120" y1="70" x2="76.3" y2="84.2" />
+                  <line x1="120" y1="70" x2="91.7" y2="106.2" />
+                </g>
+
+                <!-- Right 4 Rays: Place Value (#8C7216) -->
+                <g stroke="#8C7216" stroke-width="1.2">
+                  <line x1="120" y1="70" x2="148.3" y2="33.8" />
+                  <line x1="120" y1="70" x2="163.7" y2="55.8" />
+                  <line x1="120" y1="70" x2="163.7" y2="84.2" />
+                  <line x1="120" y1="70" x2="148.3" y2="106.2" />
+                </g>
+
+                <!-- Crimson Dashed Safety Guardrail Rings on NV-C3 & PV-C4 -->
+                <circle cx="76.3" cy="84.2" r="8.5" fill="rgba(142,31,36,0.08)" stroke="#8E1F24" stroke-width="1.15" stroke-dasharray="2.5 2" />
+                <circle cx="148.3" cy="106.2" r="8.5" fill="rgba(142,31,36,0.08)" stroke="#8E1F24" stroke-width="1.15" stroke-dasharray="2.5 2" />
+
+                <!-- Interactive Node Points -->
+                <g class="scope-crit-node" tabindex="0" data-crit="NV-C1 · Rail Portal Walking Distance" aria-label="NV-C1 Rail Portal Walking Distance">
+                  <circle cx="91.7" cy="33.8" r="10" fill="transparent" />
+                  <circle cx="91.7" cy="33.8" r="4" fill="#353F96" stroke="#FFFFFF" stroke-width="1" />
+                  <text x="82" y="36" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="600" fill="#1E2662">NV-C1</text>
+                </g>
+                <g class="scope-crit-node" tabindex="0" data-crit="NV-C2 · Feeder Public Transport Stops" aria-label="NV-C2 Feeder Public Transport Stops">
+                  <circle cx="76.3" cy="55.8" r="10" fill="transparent" />
+                  <circle cx="76.3" cy="55.8" r="4" fill="#353F96" stroke="#FFFFFF" stroke-width="1" />
+                  <text x="66" y="58.5" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="600" fill="#1E2662">NV-C2</text>
+                </g>
+                <g class="scope-crit-node" tabindex="0" data-crit="NV-C3 · Clear Sidewalk Width (Access Veto)" aria-label="NV-C3 Clear Sidewalk Width Access Veto">
+                  <circle cx="76.3" cy="84.2" r="10" fill="transparent" />
+                  <circle cx="76.3" cy="84.2" r="4" fill="#8E1F24" stroke="#FFFFFF" stroke-width="1" />
+                  <text x="64" y="87" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="600" fill="#8E1F24">NV-C3</text>
+                </g>
+                <g class="scope-crit-node" tabindex="0" data-crit="NV-C4 · Vertical Transfer &amp; PWD Access" aria-label="NV-C4 Vertical Transfer and PWD Access">
+                  <circle cx="91.7" cy="106.2" r="10" fill="transparent" />
+                  <circle cx="91.7" cy="106.2" r="4" fill="#353F96" stroke="#FFFFFF" stroke-width="1" />
+                  <text x="82" y="109" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="600" fill="#1E2662">NV-C4</text>
+                </g>
+
+                <g class="scope-crit-node" tabindex="0" data-crit="PV-C1 · Land-Use Mix Balance (LUMi)" aria-label="PV-C1 Land-Use Mix Balance">
+                  <circle cx="148.3" cy="33.8" r="10" fill="transparent" />
+                  <circle cx="148.3" cy="33.8" r="4" fill="#C9A936" stroke="#FFFFFF" stroke-width="1" />
+                  <text x="158" y="36" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="600" fill="#6E5810">PV-C1</text>
+                </g>
+                <g class="scope-crit-node" tabindex="0" data-crit="PV-C2 · Active Ground-Floor Frontage" aria-label="PV-C2 Active Ground-Floor Frontage">
+                  <circle cx="163.7" cy="55.8" r="10" fill="transparent" />
+                  <circle cx="163.7" cy="55.8" r="4" fill="#C9A936" stroke="#FFFFFF" stroke-width="1" />
+                  <text x="174" y="58.5" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="600" fill="#6E5810">PV-C2</text>
+                </g>
+                <g class="scope-crit-node" tabindex="0" data-crit="PV-C3 · Public Open &amp; Pervious Space" aria-label="PV-C3 Public Open and Pervious Space">
+                  <circle cx="163.7" cy="84.2" r="10" fill="transparent" />
+                  <circle cx="163.7" cy="84.2" r="4" fill="#C9A936" stroke="#FFFFFF" stroke-width="1" />
+                  <text x="174" y="87" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="600" fill="#6E5810">PV-C3</text>
+                </g>
+                <g class="scope-crit-node" tabindex="0" data-crit="PV-C4 · Monsoon Flood Exposure (Safety Veto)" aria-label="PV-C4 Monsoon Flood Exposure Safety Veto">
+                  <circle cx="148.3" cy="106.2" r="10" fill="transparent" />
+                  <circle cx="148.3" cy="106.2" r="4" fill="#8E1F24" stroke="#FFFFFF" stroke-width="1" />
+                  <text x="160" y="109" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="600" fill="#8E1F24">PV-C4</text>
+                </g>
+
+                <circle cx="120" cy="70" r="3.2" fill="#1E2662" />
+                <text x="120" y="138" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="6.9" fill="#8E1F24">DASHED RING = SAFETY VETO</text>
+              </svg>
+              <div class="spec-viz-caption" id="scope-hover-readout">4 NODE + 4 PLACE + 2 SAFETY RULES</div>
+            </div>
             <div class="nl-spec-num">8 Criteria</div>
             <p class="nl-spec-desc">Four Node Value and four Place Value built-environment indicators, plus safety safeguards.</p>
           </div>
@@ -178,6 +660,269 @@
               Within a ten-minute walk of Blumentritt, major regional transit infrastructure meets tightly packed residential alleys, public market frontages, feeder jeepney terminals, and low-lying estero drainage corridors.
             </p>
           </div>
+        </div>
+
+        <div class="site-map-shell" id="site-location-map" aria-label="Exact Blumentritt Site Location Cartographic Plan">
+          <div class="site-map-stage" data-active-mode="base">
+            <div class="site-map-toolbar">
+              <span class="viz-frame-kicker">EXACT SITE LOCATION &middot; 14&deg;37&prime;21.82&Prime; N, 120&deg;58&prime;58.4&Prime; E &middot; PRS92 / EPSG:3123</span>
+              <div class="viz-tabs" role="tablist" aria-label="Site Cartographic Layers">
+                <button type="button" class="viz-tab is-active" data-map-mode="base" aria-pressed="true">Base Plan</button>
+                <button type="button" class="viz-tab" data-map-mode="grid" aria-pressed="false">52-Block Grid</button>
+                <button type="button" class="viz-tab" data-map-mode="flood" aria-pressed="false">Flood Corridor</button>
+              </div>
+            </div>
+            <div class="site-map-canvas">
+              <svg id="blumentritt-site-svg" viewBox="0 0 760 480" style="max-width: 100%; height: auto;" role="img" aria-label="Obsidian cartographic architectural plan of the Blumentritt dual-rail catchment across Eastern Tondo and Santa Cruz, Manila">
+                <defs>
+                  <pattern id="dark-graticule" width="51" height="51" patternUnits="userSpaceOnUse" x="360" y="240">
+                    <path d="M51 0 L0 0 0 51" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="0.7" />
+                  </pattern>
+                  <pattern id="market-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                    <line x1="0" y1="0" x2="0" y2="6" stroke="rgba(227,197,84,0.42)" stroke-width="1.2" />
+                  </pattern>
+                  <linearGradient id="dark-flood-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.36" />
+                    <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.14" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Dark Navy Ground & Coordinate Graticule -->
+                <rect x="0" y="0" width="760" height="480" fill="#0E132D" />
+                <rect x="0" y="0" width="760" height="480" fill="url(#dark-graticule)" />
+
+                <!-- Soft District Washes Separated Along NNW-SSE Rizal Ave Axis -->
+                <polygon points="0,0 342,0 374,480 0,480" fill="rgba(107,124,255,0.055)" />
+                <polygon points="342,0 760,0 760,480 374,480" fill="rgba(227,197,84,0.045)" />
+
+                <!-- Manila Background Street Hairlines -->
+                <g stroke="rgba(255,255,255,0.08)" stroke-width="0.9">
+                  <line x1="24" y1="120" x2="560" y2="86" />
+                  <line x1="36" y1="184" x2="572" y2="148" />
+                  <line x1="28" y1="368" x2="620" y2="314" />
+                  <line x1="60" y1="422" x2="590" y2="376" />
+                  <line x1="168" y1="24" x2="196" y2="456" />
+                  <line x1="252" y1="24" x2="280" y2="456" />
+                  <line x1="454" y1="24" x2="482" y2="456" />
+                  <line x1="538" y1="140" x2="564" y2="456" />
+                </g>
+
+                <!-- 52-Block Micro-Scale Grid Layer (51px = 200 m at 204px = 800 m scale) -->
+                <g id="map-layer-grid" stroke-width="0.85">
+                  <!-- Row -4 (4 cells: 1 Tondo, 3 Santa Cruz) -->
+                  <rect x="258" y="36" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="309" y="36" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="360" y="36" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="411" y="36" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <!-- Row -3 (6 cells: 3 Tondo, 3 Santa Cruz) -->
+                  <rect x="207" y="87" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="258" y="87" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="309" y="87" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="360" y="87" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="411" y="87" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="462" y="87" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <!-- Row -2 (8 cells: 4 Tondo, 4 Santa Cruz) -->
+                  <rect x="156" y="138" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="207" y="138" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="258" y="138" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="309" y="138" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="360" y="138" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="411" y="138" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="462" y="138" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="513" y="138" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <!-- Row -1 (8 cells: 4 Tondo, 4 Santa Cruz) -->
+                  <rect x="156" y="189" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="207" y="189" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="258" y="189" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="309" y="189" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="360" y="189" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="411" y="189" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="462" y="189" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="513" y="189" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <!-- Row 0 (8 cells: 4 Tondo, 4 Santa Cruz) -->
+                  <rect x="156" y="240" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="207" y="240" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="258" y="240" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="309" y="240" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="360" y="240" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="411" y="240" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="462" y="240" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="513" y="240" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <!-- Row 1 (8 cells: 4 Tondo, 4 Santa Cruz) -->
+                  <rect x="156" y="291" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="207" y="291" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="258" y="291" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="309" y="291" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="360" y="291" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="411" y="291" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="462" y="291" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="513" y="291" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <!-- Row 2 (6 cells: 3 Tondo, 3 Santa Cruz) -->
+                  <rect x="207" y="342" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="258" y="342" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="309" y="342" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="360" y="342" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="411" y="342" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="462" y="342" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <!-- Row 3 (4 cells: 2 Tondo, 2 Santa Cruz) -->
+                  <rect x="258" y="393" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="309" y="393" width="51" height="51" fill="rgba(107,124,255,0.12)" stroke="rgba(107,124,255,0.52)" />
+                  <rect x="360" y="393" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                  <rect x="411" y="393" width="51" height="51" fill="rgba(227,197,84,0.10)" stroke="rgba(227,197,84,0.48)" />
+                </g>
+
+                <!-- Monsoon Flood Hazard Corridor Layer (Old Antipolo St. Culvert -> Estero de Sunog Apog) -->
+                <g id="map-layer-flood">
+                  <path d="M98,354 C146,342 198,324 252,312 C294,302 336,294 388,284 L394,308 C340,318 298,326 256,336 C202,349 152,364 106,376 Z" fill="url(#dark-flood-grad)" stroke="#38BDF8" stroke-width="1.35" stroke-dasharray="5 3.5" />
+                  <path d="M116,362 L248,324 L376,296" fill="none" stroke="#7DD3FC" stroke-width="1" stroke-dasharray="3 4" />
+                  <text x="26" y="398" font-family="JetBrains Mono, monospace" font-size="8.4" font-weight="600" fill="#38BDF8">ESTERO DE SUNOG APOG &#8592; OLD ANTIPOLO CULVERT</text>
+                  <text x="26" y="410" font-family="JetBrains Mono, monospace" font-size="7.6" fill="#93C5FD">&gt;= 0.50 m MONSOON FLOOD CORRIDOR (UP-NOAH)</text>
+                </g>
+
+                <!-- Catchment Concentric Buffers (400 m Core & 800 m Zone) -->
+                <circle cx="360" cy="240" r="204" fill="none" stroke="#E3C554" stroke-width="1.4" stroke-dasharray="6 4" />
+                <circle cx="360" cy="240" r="102" fill="rgba(107,124,255,0.06)" stroke="#6B7CFF" stroke-width="1.5" />
+                <text x="454" y="168" font-family="JetBrains Mono, monospace" font-size="8.2" font-weight="600" fill="#A5B4FC">400 m CORE</text>
+                <text x="530" y="96" font-family="JetBrains Mono, monospace" font-size="8.2" font-weight="600" fill="#E3C554">800 m ZONE</text>
+
+                <!-- Arterial Corridors: Blumentritt Rd / Aurora Blvd & Old Antipolo St. -->
+                <g stroke="rgba(255,255,255,0.44)" stroke-width="2" fill="none">
+                  <line x1="76" y1="296" x2="578" y2="196" />
+                  <line x1="104" y1="346" x2="554" y2="254" stroke="rgba(255,255,255,0.28)" stroke-width="1.4" />
+                </g>
+                <text x="582" y="190" font-family="JetBrains Mono, monospace" font-size="8.2" fill="#E2E8F0">&#8599; CHINESE GEN. HOSPITAL</text>
+                <text x="582" y="201" font-family="JetBrains Mono, monospace" font-size="7.4" fill="#A7AEC8">BLUMENTRITT RD / AURORA BLVD</text>
+                <text x="470" y="282" font-family="JetBrains Mono, monospace" font-size="7.4" fill="#A7AEC8">OLD ANTIPOLO ST.</text>
+
+                <!-- Corridor 1: Rizal Avenue / LRT-1 Elevated Viaduct (#6B7CFF Double Rail) -->
+                <g id="corridor-lrt1">
+                  <line x1="344" y1="14" x2="371" y2="466" stroke="#6B7CFF" stroke-width="4.2" opacity="0.22" />
+                  <line x1="342.5" y1="14" x2="369.5" y2="466" stroke="#6B7CFF" stroke-width="1.35" />
+                  <line x1="345.5" y1="14" x2="372.5" y2="466" stroke="#6B7CFF" stroke-width="1.35" />
+                  <text x="358" y="24" font-family="JetBrains Mono, monospace" font-size="8.4" font-weight="600" fill="#93A3FF">&#8593; ABAD SANTOS (LRT-1)</text>
+                  <text x="382" y="466" font-family="JetBrains Mono, monospace" font-size="8.4" font-weight="600" fill="#93A3FF">&#8595; TAYUMAN (LRT-1)</text>
+                </g>
+
+                <!-- Corridor 2: PNR / Elevated NSCR Diagonal NW-SE (#E3C554 Double Rail) -->
+                <g id="corridor-nscr">
+                  <line x1="124" y1="42" x2="624" y2="416" stroke="#E3C554" stroke-width="4.5" opacity="0.2" />
+                  <line x1="125.5" y1="40.5" x2="625.5" y2="414.5" stroke="#E3C554" stroke-width="1.35" />
+                  <line x1="122.5" y1="43.5" x2="622.5" y2="417.5" stroke="#E3C554" stroke-width="1.35" />
+                  <text x="24" y="34" font-family="JetBrains Mono, monospace" font-size="8.4" font-weight="600" fill="#E3C554">&#8598; SOLIS / BULACAN</text>
+                  <text x="24" y="45" font-family="JetBrains Mono, monospace" font-size="7.4" fill="#A7AEC8">ELEVATED NSCR CORRIDOR</text>
+                  <text x="536" y="428" font-family="JetBrains Mono, monospace" font-size="8.4" font-weight="600" fill="#E3C554">&#8600; ESPA&#209;A / LAGUNA</text>
+                </g>
+
+                <!-- Interchange Core: LRT-1 Box, 50 m Skybridge, 4F NSCR Box & Blumentritt Market -->
+                <g id="interchange-plan-core">
+                  <!-- Blumentritt Public Market Architectural Block -->
+                  <rect x="366" y="254" width="44" height="28" fill="url(#market-hatch)" stroke="#E3C554" stroke-width="1" />
+                  <text x="416" y="272" font-family="JetBrains Mono, monospace" font-size="7.6" fill="#FDE68A">BLUMENTRITT MARKET</text>
+
+                  <!-- LRT-1 Blumentritt Station Platform Box -->
+                  <rect x="349" y="216" width="14" height="46" fill="#182047" stroke="#6B7CFF" stroke-width="1.6" />
+
+                  <!-- 50 m Elevated Skybridge Link -->
+                  <line x1="363" y1="238" x2="386" y2="236" stroke="#FFFFFF" stroke-width="3.6" />
+                  <line x1="363" y1="238" x2="386" y2="236" stroke="#E3C554" stroke-width="1.6" stroke-dasharray="3 2" />
+
+                  <!-- 4-Storey Elevated NSCR Station Box (km 2+205) -->
+                  <g transform="translate(396,236) rotate(36.8)">
+                    <rect x="-15" y="-9" width="30" height="18" fill="#182047" stroke="#E3C554" stroke-width="1.6" />
+                  </g>
+
+                  <!-- Crisp Core Callout Labels -->
+                  <text x="342" y="227" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.2" font-weight="600" fill="#FFFFFF">LRT-1</text>
+                  <text x="342" y="238" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="7.4" fill="#A5B4FC">STATION</text>
+                  <text x="415" y="226" font-family="JetBrains Mono, monospace" font-size="8.2" font-weight="600" fill="#FFFFFF">NSCR KM 2+205</text>
+                  <text x="415" y="237" font-family="JetBrains Mono, monospace" font-size="7.4" fill="#E3C554">4F + 50 m SKYBRIDGE</text>
+                </g>
+
+                <!-- District Watermark Labels -->
+                <text x="26" y="138" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="600" fill="rgba(165,180,252,0.88)" letter-spacing="0.08em">EASTERN TONDO</text>
+                <text x="26" y="150" font-family="JetBrains Mono, monospace" font-size="7.6" fill="rgba(167,174,200,0.8)">DISTRICT II &#183; 25 BLOCKS</text>
+
+                <text x="582" y="150" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="600" fill="rgba(227,197,84,0.9)" letter-spacing="0.08em">SANTA CRUZ</text>
+                <text x="582" y="162" font-family="JetBrains Mono, monospace" font-size="7.6" fill="rgba(167,174,200,0.8)">DISTRICT III &#183; 27 BLOCKS</text>
+
+                <!-- Metro Manila Locator Inset (Top-Right: x=590 y=16 w=154 h=116) -->
+                <g id="metro-manila-inset">
+                  <rect x="590" y="16" width="154" height="116" fill="#0B0F24" stroke="rgba(255,255,255,0.22)" stroke-width="1" />
+                  <rect x="590" y="16" width="154" height="18" fill="rgba(255,255,255,0.06)" />
+                  <text x="598" y="28" font-family="JetBrains Mono, monospace" font-size="7.2" font-weight="600" fill="#E3C554" letter-spacing="0.07em">METRO MANILA INSET</text>
+
+                  <!-- Simplified Manila Bay Coastline (West) -->
+                  <path d="M590,34 L636,34 L632,54 L639,76 L635,102 L646,132 L590,132 Z" fill="rgba(56,189,248,0.14)" stroke="rgba(125,211,252,0.45)" stroke-width="0.9" />
+                  <text x="596" y="88" font-family="JetBrains Mono, monospace" font-size="6.4" fill="#7DD3FC">MANILA</text>
+                  <text x="596" y="96" font-family="JetBrains Mono, monospace" font-size="6.4" fill="#7DD3FC">BAY</text>
+
+                  <!-- Simplified Pasig River Hairline -->
+                  <path d="M636,96 C658,92 678,101 704,97 C718,95 732,102 744,104" fill="none" stroke="rgba(125,211,252,0.58)" stroke-width="1.2" />
+                  <text x="706" y="92" font-family="JetBrains Mono, monospace" font-size="6.2" fill="#93C5FD">PASIG R.</text>
+
+                  <!-- North-South NSCR / LRT-1 Spine -->
+                  <line x1="654" y1="36" x2="674" y2="128" stroke="#6B7CFF" stroke-width="1.35" />
+                  <line x1="646" y1="36" x2="682" y2="128" stroke="#E3C554" stroke-width="1" stroke-dasharray="2.5 2" />
+
+                  <!-- Blumentritt Pin -->
+                  <circle cx="662" cy="70" r="6.5" fill="rgba(227,197,84,0.22)" stroke="#E3C554" stroke-width="1" />
+                  <circle cx="662" cy="70" r="2.4" fill="#E3C554" />
+                  <text x="672" y="72.5" font-family="JetBrains Mono, monospace" font-size="7" font-weight="600" fill="#FFFFFF">BLUMENTRITT</text>
+                  <text x="664" y="45" font-family="JetBrains Mono, monospace" font-size="6.2" fill="#A7AEC8">BULACAN &#8593;</text>
+                  <text x="652" y="125" font-family="JetBrains Mono, monospace" font-size="6.2" fill="#A7AEC8">MANILA &#8595;</text>
+                </g>
+
+                <!-- Formal Cartographic North Arrow -->
+                <g id="map-north-arrow" transform="translate(716,388)">
+                  <circle cx="0" cy="0" r="15" fill="rgba(11,15,36,0.75)" stroke="rgba(255,255,255,0.25)" stroke-width="0.9" />
+                  <polygon points="0,-11 4.5,6 0,2.5 -4.5,6" fill="#E3C554" />
+                  <text x="0" y="-19" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.6" font-weight="600" fill="#FFFFFF">N</text>
+                </g>
+
+                <!-- Crisp True-Scale Metric Scale Bar (51px = 200 m, 204px = 800 m) -->
+                <g id="map-scale-bar" transform="translate(538,446)">
+                  <rect x="0" y="0" width="51" height="4" fill="#FFFFFF" />
+                  <rect x="51" y="0" width="51" height="4" fill="#6B7CFF" />
+                  <rect x="102" y="0" width="102" height="4" fill="#E3C554" />
+                  <line x1="0" y1="-4" x2="0" y2="7" stroke="#FFFFFF" stroke-width="1" />
+                  <line x1="51" y1="-3" x2="51" y2="6" stroke="#FFFFFF" stroke-width="0.9" />
+                  <line x1="102" y1="-4" x2="102" y2="7" stroke="#FFFFFF" stroke-width="1" />
+                  <line x1="204" y1="-4" x2="204" y2="7" stroke="#E3C554" stroke-width="1" />
+                  <text x="0" y="18" font-family="JetBrains Mono, monospace" font-size="7.4" fill="#E2E8F0">0</text>
+                  <text x="51" y="18" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.4" fill="#E2E8F0">200 m</text>
+                  <text x="102" y="18" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.4" fill="#A5B4FC">400 m</text>
+                  <text x="204" y="18" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="7.4" fill="#E3C554">800 m</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <aside class="site-map-ledger" aria-label="Blumentritt Site Cartographic Specifications">
+            <div class="ledger-spec">
+              <div class="ledger-spec-label">Coordinates</div>
+              <div class="ledger-spec-val">14&deg;37&prime;21.82&Prime; N, 120&deg;58&prime;58.4&Prime; E</div>
+            </div>
+            <div class="ledger-spec">
+              <div class="ledger-spec-label">Projection</div>
+              <div class="ledger-spec-val">PRS92 / Philippines Zone III (EPSG:3123)</div>
+            </div>
+            <div class="ledger-spec">
+              <div class="ledger-spec-label">Rail Junction</div>
+              <div class="ledger-spec-val">LRT-1 Blumentritt &amp; 4-Storey NSCR km 2+205 (50 m Skybridge)</div>
+            </div>
+            <div class="ledger-spec">
+              <div class="ledger-spec-label">Jurisdictions</div>
+              <div class="ledger-spec-val">Eastern Tondo Dist. II (25 blocks) &amp; Santa Cruz Dist. III (27 blocks)</div>
+            </div>
+            <div class="ledger-spec">
+              <div class="ledger-spec-label">Catchment Area</div>
+              <div class="ledger-spec-val">400 m Core (~50 ha) &amp; 800 m Zone (~201 ha &middot; 52 Blocks)</div>
+            </div>
+            <div class="ledger-spec">
+              <div class="ledger-spec-label">Drainage Spine</div>
+              <div class="ledger-spec-val">Old Antipolo St. Culvert to Estero de Sunog Apog (&ge; 0.50 m flood zone)</div>
+            </div>
+          </aside>
         </div>
 
         <div class="photo-gallery" aria-label="Blumentritt Site Photography">
@@ -661,6 +1406,103 @@
       }
 
       updateScrollProgress();
+
+      // Interactive Visualization Controls (Interchange Cutaway, 52-Block Grid, Scope Compass, Site Map)
+      const isoFig = document.getElementById("overview-interchange-fig");
+      if (isoFig) {
+        const isoSvg = isoFig.querySelector(".arch-svg");
+        const isoTabs = Array.from(isoFig.querySelectorAll(".viz-tab[data-layer]"));
+        const isoGroups = Array.from(isoFig.querySelectorAll("g[data-viz-layer]"));
+        const isoReadout = document.getElementById("interchange-readout");
+        const isoCopy = {
+          all: "ALL LAYERS · Dual-rail viaducts, 50 m skybridge, market sidewalks, and safety safeguards.",
+          node: "NODE VALUE · LRT-1 viaduct, 4-storey NSCR station (km 2+205), and 50 m elevated skybridge.",
+          place: "PLACE VALUE · Blumentritt Public Market street plane, active storefronts, shade, and feeder jeepneys.",
+          safety: "SAFETY RULES · Clear sidewalks < 1.20 m (Access Veto) and >= 0.50 m flood zone (Safety Veto).",
+        };
+
+        isoTabs.forEach((tab) => {
+          tab.addEventListener("click", () => {
+            const layer = tab.dataset.layer || "all";
+            isoTabs.forEach((btn) => {
+              const active = btn === tab;
+              btn.classList.toggle("is-active", active);
+              btn.setAttribute("aria-pressed", active ? "true" : "false");
+            });
+
+            if (isoSvg) {
+              isoSvg.classList.toggle("is-filtered", layer !== "all");
+            }
+            isoGroups.forEach((grp) => {
+              const match = grp.dataset.vizLayer === layer;
+              grp.classList.toggle("is-active-layer", layer !== "all" && match);
+              grp.classList.toggle("is-highlighted", layer !== "all" && match);
+              grp.classList.toggle("is-dimmed", layer !== "all" && !match);
+            });
+            if (isoReadout) {
+              isoReadout.textContent = isoCopy[layer] || isoCopy.all;
+            }
+          });
+        });
+      }
+
+      const gridInteractive = document.getElementById("grid-cells-interactive");
+      const gridReadout = document.getElementById("grid-hover-readout");
+      if (gridInteractive && gridReadout) {
+        const gridDefault = "52 CELLS · 200 m × 200 m";
+        const cells = Array.from(gridInteractive.querySelectorAll("rect[data-block]"));
+        cells.forEach((cell) => {
+          const showCell = () => {
+            const code = cell.dataset.block || "B-01";
+            const zone = cell.dataset.zone || "800 m zone";
+            gridReadout.textContent = `${code} · 4.0 HA · ${zone.toUpperCase()}`;
+          };
+          const resetCell = () => {
+            gridReadout.textContent = gridDefault;
+          };
+          cell.addEventListener("mouseenter", showCell);
+          cell.addEventListener("focus", showCell);
+          cell.addEventListener("mouseleave", resetCell);
+          cell.addEventListener("blur", resetCell);
+        });
+      }
+
+      const scopeReadout = document.getElementById("scope-hover-readout");
+      if (scopeReadout) {
+        const scopeDefault = "4 NODE + 4 PLACE + 2 SAFETY RULES";
+        const nodes = Array.from(document.querySelectorAll(".scope-crit-node[data-crit]"));
+        nodes.forEach((node) => {
+          const showCrit = () => {
+            scopeReadout.textContent = (node.dataset.crit || scopeDefault).toUpperCase();
+          };
+          const resetCrit = () => {
+            scopeReadout.textContent = scopeDefault;
+          };
+          node.addEventListener("mouseenter", showCrit);
+          node.addEventListener("focus", showCrit);
+          node.addEventListener("mouseleave", resetCrit);
+          node.addEventListener("blur", resetCrit);
+        });
+      }
+
+      const siteMap = document.getElementById("site-location-map");
+      if (siteMap) {
+        const stage = siteMap.querySelector(".site-map-stage");
+        const modeBtns = Array.from(siteMap.querySelectorAll("[data-map-mode]"));
+        modeBtns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const mode = btn.dataset.mapMode || "base";
+            if (stage) {
+              stage.setAttribute("data-active-mode", mode);
+            }
+            modeBtns.forEach((item) => {
+              const active = item === btn;
+              item.classList.toggle("is-active", active);
+              item.setAttribute("aria-pressed", active ? "true" : "false");
+            });
+          });
+        });
+      }
     })();
   </script>
 </body>
